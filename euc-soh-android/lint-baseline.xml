@@ -1422,6 +1422,17 @@
 
     <issue
         id="MissingTranslation"
+        message="&quot;info_req_proxy_note&quot; is not translated in &quot;no&quot; (Norwegian), &quot;fi&quot; (Finnish), &quot;ru&quot; (Russian), &quot;pt&quot; (Portuguese), &quot;bg&quot; (Bulgarian), &quot;lt&quot; (Lithuanian), &quot;gsw&quot; (Swiss German; Alemannic; Alsatian), &quot;hu&quot; (Hungarian), &quot;br&quot; (Breton), &quot;pcd&quot;, &quot;hy&quot; (Armenian), &quot;oc&quot; (Occitan (post 1500)), &quot;uk&quot; (Ukrainian), &quot;wo&quot; (Wolof), &quot;ga&quot; (Irish), &quot;mg&quot; (Malagasy), &quot;gd&quot; (Scottish Gaelic), &quot;mk&quot; (Macedonian), &quot;sv&quot; (Swedish), &quot;qu&quot; (Quechua), &quot;sw&quot; (Swahili), &quot;ms&quot; (Malay), &quot;el&quot; (Greek), &quot;is&quot; (Icelandic), &quot;it&quot; (Italian), &quot;am&quot; (Amharic), &quot;co&quot; (Corsican), &quot;es&quot; (Spanish), &quot;zh&quot; (Chinese), &quot;et&quot; (Estonian), &quot;cs&quot; (Czech), &quot;eu&quot; (Basque), &quot;ar&quot; (Arabic), &quot;th&quot; (Thai), &quot;ja&quot; (Japanese), &quot;ha&quot; (Hausa), &quot;pl&quot; (Polish), &quot;da&quot; (Danish), &quot;ro&quot; (Romanian)"
+        errorLine1="    &lt;string name=&quot;info_req_proxy_note&quot;>R_eq is not a resistance you could measure with a multimeter. It is inferred from how far the pack voltage dips while the wheel is drawing current, so it bundles the cells, the power transistors, the wiring and the connectors into a single number — and it also moves with temperature, state of charge and how hard you rode. The paper this app is based on calls it the Equivalent Load Proxy (ELP) for exactly this reason. Treat it as an index you track against your own history, not as an absolute resistance in ohms.&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="252"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="MissingTranslation"
         message="&quot;info_s6_arrhenius_title&quot; is not translated in &quot;no&quot; (Norwegian), &quot;fi&quot; (Finnish), &quot;ru&quot; (Russian), &quot;pt&quot; (Portuguese), &quot;bg&quot; (Bulgarian), &quot;lt&quot; (Lithuanian), &quot;gsw&quot; (Swiss German; Alemannic; Alsatian), &quot;hu&quot; (Hungarian), &quot;br&quot; (Breton), &quot;pcd&quot;, &quot;hy&quot; (Armenian), &quot;oc&quot; (Occitan (post 1500)), &quot;uk&quot; (Ukrainian), &quot;wo&quot; (Wolof), &quot;ga&quot; (Irish), &quot;mg&quot; (Malagasy), &quot;gd&quot; (Scottish Gaelic), &quot;mk&quot; (Macedonian), &quot;sv&quot; (Swedish), &quot;qu&quot; (Quechua), &quot;sw&quot; (Swahili), &quot;ms&quot; (Malay), &quot;el&quot; (Greek), &quot;is&quot; (Icelandic), &quot;it&quot; (Italian), &quot;am&quot; (Amharic), &quot;co&quot; (Corsican), &quot;es&quot; (Spanish), &quot;zh&quot; (Chinese), &quot;et&quot; (Estonian), &quot;cs&quot; (Czech), &quot;eu&quot; (Basque), &quot;ar&quot; (Arabic), &quot;th&quot; (Thai), &quot;ja&quot; (Japanese), &quot;ha&quot; (Hausa), &quot;pl&quot; (Polish), &quot;da&quot; (Danish), &quot;ro&quot; (Romanian)"
         errorLine1="    &lt;string name=&quot;info_s6_arrhenius_title&quot;>Temperature correction to 25°C&lt;/string>"
         errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
