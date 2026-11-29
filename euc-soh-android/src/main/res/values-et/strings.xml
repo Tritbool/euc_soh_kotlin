@@ -113,4 +113,149 @@
     <string name="mosfet_current_nparallel">Paralleelselt: %1$dP</string>
     <string name="analyzing_phase">Analüüsimine</string>
     <string name="calibrating_phase">Kalibreerimine</string>
+
+    <!-- Translations of the info screen, onboarding and import texts -->
+    <string name="analyze_button_mock">Analüüsi</string>
+    <string name="info_title">Teave: EUC SoH</string>
+    <string name="offline_claim">Eraline esikohal</string>
+    <string name="offline_claim_exlain">EUC SoH on keskendunud statistika arvutamisele EUC logide kohalikul lugemisel. Kõik toimib ja püsib sinu seadmes.</string>
+    <string name="offline_claim_text" formatted="false">EUC SoH töötab 100% võrguühenduseta</string>
+    <string name="offline_claim_b1">Andmeid ei koguta</string>
+    <string name="offline_claim_b2">Võrgus andmeid ei edastata</string>
+    <string name="offline_claim_b3">Suletud lähtekoodiga tarkvara pole </string>
+    <string name="offline_claim_b4">Kolmandaid osapooli pole</string>
+    <string name="info_s1_title">Mida see tööriist teeb — ja mida ta ei tee</string>
+    <string name="info_s1_does">EUC SoH loeb WheelLogi või EUC Worldi loodud CSV-logisid ja jälgib, kuidas sinu akupakk käitub tuhandete kilomeetrite jooksul. Põhiküsimus: kas akupakil on üha raskem voolu läbi juhtida? Täpselt nagu vana AA-patarei, mis näitab endiselt 1,5 V, kuid ei suuda enam võimsat LED-lampi süütada, kaotab vana EUC-pakk võime voolu puhtalt anda — pinge langeb koormuse all rohkem, soojus kasvab. EUC SoH mõõdab seda kõrvalekallet pärast iga sõitu ja hoiatab, kui see ületab mõttekad läved.</string>
+    <string name="info_s1_does_not_title">Mida ta EI tee:</string>
+    <string name="info_s1_limit1">Ta ei ennusta täpset allesolevat kasutusaega.</string>
+    <string name="info_s1_limit2">Ta ei asenda päris teste (ostsilloskoop, juhitud laadimise/tühjenemise tsükkel või BMS-i — akuhaldussüsteemi — diagnostikatööriista).</string>
+    <string name="info_s1_limit3">Ta ei võrdle sinu ratast teiste sõitjate ratastega — iga ratas on oma mõõdupuu.</string>
+    <string name="info_s1_limit4">Näitajad on suhtelised, mitte absoluutsed: kõrge R_eq ei tähenda, et aku iseenesest halb oleks — ainult seda, et ta on oma varasemast lähtjoonest eemale liikunud. Ja R_eq on esindusväärtus, mitte mõõdetud takistus: ta tuletatakse sellest, kui palju paki pinge koormuse all langeb, seega lugge seda kui indeksit sellest, kui raske on voolu läbi kogu võimsusahela suruda, mitte kui oome, mida saaks multimeetriga järgi mõõta.</string>
+    <string name="info_s2_title">Kuidas tulemustele reageerida</string>
+    <string name="info_s2_intro">Häired võrdlevad iga uut sõitu sama ratase ajalooga. Rakendus arvutab keskmise ja iseloomuliku hajuvuse kõigi varasemate sõitude pealt ning märgib, kui kaugel viimased väärtused sellest lähtjoonest on:</string>
+    <string name="info_s2_alarm_danger_label">Oht — selgelt ebanormaalne</string>
+    <string name="info_s2_alarm_danger_desc">Väärtus on palju väljaspool selle ratase tavapärast vahemikku. Sõida vähem agressiivselt (järsud kiirendused, sõit tühja akuga), kontrolli oma pistikuid ja kaalu enne pikki sõite spetsialisti ülevaatus.</string>
+    <string name="info_s2_alarm_orange_label">Hoiatus — varajane kõrvalekalle</string>
+    <string name="info_s2_alarm_orange_desc">Väärtus liigub oma lähtjoonest eemale. Midagi kiireloomulist pole, kuid tasub silma all hoida. Kontrolli sagedamini.</string>
+    <string name="info_s2_alarm_green_label">Normaalne — ootuspärases vahemikus</string>
+    <string name="info_s2_alarm_green_desc">Näitajad on selle ratase ajaloo ootuspärases vahemikus.</string>
+    <string name="info_s2_action">Kui R_eq või R_batt näitab ohuhäiret: ära sõida peaaegu tühja akuga, väldi pidevat ranget sõitu (järsud tõusud, raske koormus). Kasuta trendi- ja CUSUM-graafikuid (statistiline algoritm, mis tuvastab, aeg aeglane kõrvalekalle muutub oluliseks), et leida, millal halvenemine algas.</string>
+    <string name="info_s3_title">Kuidas rakendus teab, milline „normaalne“ takistus välja näeb</string>
+    <string name="info_s3_intro">Et teada, kas mõõdetud takistus on murettekitav, vajab rakendus võrdluspunkti: mida mõõdaks terve uus sama tüüpi pakk? Ta hindab seda automaatselt sinu logides nähtud kõrgeima pinge põhjal — sa ei pea rakendusse mudelit käsitsi sisestama. Kõrgem pinge tähendab rohkem jadamisi ühendatud elemente, mis tähendab suuremat kogutakistust.\n\nSelle kõrgeima pinge põhjal tuletab rakendus jadaharude arvu ja otsib selle keemia (18650 või 21700 formaat) uue elemendi iseloomuliku sisetakistuse avalike andmelehtede hulgast.</string>
+    <string name="info_s3_formula">R_pack_nominal = S × r_cell / P\n\nkus S = jadamisi ühendatud elementide arv, P = rööpharude arv (seadistatav, vaike 1)</string>
+    <string name="info_s3_detail">See võrdlusväärtus töötab absoluutse turvavõrguna: isegi kui sinu ratas on alati kõrgelt mõõtnud (st statistiline lähtjoon on juba nihkes), kõlab häire, kui R_eq ületab uue pakki oodatava väärtuse seadistatava kordse (vaike 1,8×). See püüab kinni rattad, olid juba halvenenud, kui sa salvestama asusid.</string>
+    <string name="info_s3_example_title">Näide</string>
+    <string name="info_s3_example">100 V rattal on tavaliselt 24S elemendid. Kui r_cell = 80 mΩ (uued 21700) ja P = 1: R_nominal = 24 × 0,080 / 1 = 1,92 Ω. Mõõdetud R_eq_median 3,5 Ω oleks ~1,8× nimiväärtusest ja põhjustaks absoluutse häire.</string>
+    <string name="info_s3_note">P väärtuse seadistatakse MOSFET-i konfiguratsiooniaknas (väli „N rööpelementi“). Tal ei ole mõju takistuse arvutusele — ainult häireläve R_nominal kordsele.</string>
+    <string name="info_s4_title">Põhinäitajad ja kuidas neid lugeda</string>
+    <string name="info_m1_name">R_eq_median (mΩ)</string>
+    <string name="info_m1_desc">Peamine tervisenäitaja — esindusindeks, mitte takistus, mida saaks multimeetriga mõõta. Ta jälgib, kui palju kogu võimsusahel sõidu ajal voolu taotleb vastust — nagu hõõrdumine torus. Kõrgem = rohkem takistust = rohkem kaotatud pinget koormuse all = vähem turvaruumi.\n\nArvutatakse keskmisena kõigidest kiiretest ja koormatud sõitude proovidest.</string>
+    <string name="info_m1_interp">R_eq_median on peamine häire vallandaja. Ta püüab halvenemise sõltumata allikast — elemendid, võimsustransistorid (MOSFET) või juhtmestik — aga ei ütle, mis katki on.\n\nKõrvalekalde allika kindlakstegemiseks: kasvav SAG ja R_batt viitavad elementidele; kasvav temp_board_max, kui SAG on stabiilne, viitab MOSFET-ile. Ülejäänud näitajad selgitavad, mida R_eq_median kokku võtab.</string>
+    <string name="info_m2_name">R_batt_median_25C (mΩ)</string>
+    <string name="info_m2_desc">Ainult elementide takistus — võimsustransistorite (MOSFET) ja juhtmese panus maha lahutatud. Termiliselt parandatud 25°C juurde, et talve- ja suvesõidud oleks võrreldavad.\n\nSaadaolev ainult siis, kui sisestasid MOSFET-i parameetrid seadetes. Ilma selleta näidatakse R_eq_median_25C — mis hõlmab kogu ahelat.</string>
+    <string name="info_m2_interp">Aeglane kasv sadade sõitude jooksul = normaalne elementide vananemine. Järsk hüpe = võimalik vigane element, halb pistik või BMS-i (akuhaldussüsteemi) rike. Tasane, samal ajal kui R_eq kasvab = elemendid korras, vaata MOSFET-i või juhtmest.</string>
+    <string name="info_m3_name">R_mosfet_hot (mΩ)</string>
+    <string name="info_m3_desc">Võimsustransistorite (MOSFET) hinnanguline takistus nende töötemperatuuril. Arvutatakse sisselülitustakistusest andmelehel, mille sisestasid, skaleerituna vastavalt sellele, kui palju takistus soojusega kasvab. See on fikseeritud mudel — seda ei uuendata transistorite vananedes.</string>
+    <string name="info_m3_interp">Kuna R_ds(on)_25°C on mudelis fikseeritud konstant, ei jälgi R_mosfet_hot MOSFET-i vananemist otse. Tema püütav on termiline kõikumine ümber selle fikseeritud lähtjoone.\n\nTegelik MOSFET-i halvenemine (suurem sisselülitustakistus oksiidi kulumise, sidemete väsimuse jms tõttu) ilmneb kasvava R_eq_medianina ajas — mitte R_mosfet_hotis endas.\n\nDiagnostiline muster MOSFET-i rikke jaoks on: R_eq_median kasvab + temp_board_max kasvab võrreldavatel võimsustingimustel + SAG püsib suhteliselt stabiilne (elemendid on veel terved). Kui SAG ja R_batt samuti kasvavad, on halvenem laiem.</string>
+    <string name="info_m4_name">sag_95p / sag_max (V)</string>
+    <string name="info_m4_desc">Kui palju pinge raskel koormusel langeb. Nagu tugeva veepudeli pigistamine: vana pakk peab rohkem vaeva nägema, et sama vool läbi lüüa, ja pinge variseb rohkem. Mõõdetakse vahena puhkepinge ja tegeliku pinge vahel suure nõudluse hetkedel.</string>
+    <string name="info_m4_interp">Suur sag vähendab vahemaad tegeliku pinge ja püsivara väljalülitusläve vahel. Eriti ohtlik tühja aku või külma ilmaga — püsivara võib järsul kiirendusel ootamatult voolu katkestada.</string>
+    <string name="info_m5_name">v_min_strong (V)</string>
+    <string name="info_m5_desc">Kõrgeim pinge, milleni pakk raskel koormusel jõudis. Mida lähemal see väärtus sinu püsivara väljalülituspingele, seda väiksem on sinu turvaruum enne järsku voolukatkest.</string>
+    <string name="info_m5_interp">Ajaga langev = turvaruum väheneb. Väärtus alla sinu püsivara väljalülitusläve tähendab, et järsk voolukatkestus on järsul kiirendusel võimalik.</string>
+    <string name="info_m6_name">temp_board_max (°C)</string>
+    <string name="info_m6_desc">Kõrgeim temperatuur, milleni juhtplaatz sõidu ajal jõudis. Kasutatud esindusväärtusena temperatuurile võimsustransistoride sees, mis töötavad kuumemalt kui plaadi pind, aga mida ei saa logidest otse mõõta.</string>
+    <string name="info_m6_interp">Tõusev trend sarnase sõidutiheduse juures tähendab, et soojust koguneb kiiremini kui varem — märk halvenenud soojusjuhtivusest (kuivanud termopasta, vanad transistorid). Kõrged püsivad temperatuurid kiirendavad rikkeid.</string>
+    <string name="info_m7_name">i_95p / i_max (A)</string>
+    <string name="info_m7_desc">Kui tugevalt akupakki elektriliselt koormatakse. Kõrge vool = suur pinge nii elementidele kui ka võimsustransistoridele.</string>
+    <string name="info_m7_interp">Häired neil näitajatel näitavad ebatavaliselt agressiivseid sõidusessioone (kõrge kiirendus, järsk maastik). Kõrged voolud kiirendavad nii aku kui ka MOSFET-i halvenemist.</string>
+    <string name="info_footer">EUC SoH on avatud lähtekoodiga uurimistarkvara. Tulemused on ainult orienteeruvad. Sea alati turvalisus esikohale ja konsulteeri hooldusotsuste tegemisel pädeva tehnikuga.</string>
+    <string name="info_m8_name">I_phase2_Int (A²·s/km)</string>
+    <string name="info_m8_desc">Mõõt kogu soojuskoormusest, mis sõidu ajal võimsusastmest läbi läks. Voolu kahekordistamine neljakordistab soojuse (vool² efekt) — seega võib lühike agressiivne sessioon kanda rohkem soojuskoormust kui pikk rahulik. Normeeritud kilomeetri kohta, et sõite õiglaselt võrrelda.</string>
+    <string name="info_m8_interp">Iga punkt on üks sõit. Tipp tähendab, et sessioon oli elektriliselt intensiivne. Katkestatud joon (parem telg) liidab kogusoojusdoosi sõidust 1 kuni tänapäevani — kasuta seda oma ratase üldise pingutusloo hindamiseks.\n\nSaadaolev ainult siis, kui sinu salvestusrakendus salvestab faasivoolu (EUC World või WheelLog selle veoga lubatuna).</string>
+    <string name="info_s5_title">Graafikute lugemine: näited</string>
+    <string name="info_graph_ok_title">Normaalne kuju — stabiilne ratas</string>
+    <string name="info_graph_ok_desc">R_eq_median võnkub ümber tasase lähtjoone tuhandete kilomeetrite jooksul. Punktid püsivad rohe-oranži ribadi sees ilma tõusva trendita. Nii välja näeb terve ja stabiilne pakk.</string>
+    <string name="info_graph_ko_title">Ebanormaalne kuju — selge kõrvalekalle</string>
+    <string name="info_graph_ko_desc">R_eq_median kasvab ühtlaselt ~0,12 Ω pealt üle 0,40 Ω 27 000 km jooksul, läbib hoiatusalad ja lõpuks ohuläve. Viimased sessioonid tõusevad järsult. See on kiirenev halvenemine — kasvu kiirus loeb sama palju kui absoluutväärtus.</string>
+    <string name="info_graph_legend_green">Roheline joon: −1σ riba (alla keskmise)</string>
+    <string name="info_graph_legend_orange">Oranž joon: +1σ lävi (varajane hoiatus)</string>
+    <string name="info_graph_legend_red">Punane katkestatud joon: ohulävi (µ + 2σ või absoluutne)</string>
+    <string name="files_open_with">Ava rakendusega…</string>
+    <string name="darknessbot_toggle_label">Luba DarknessBoti failid (.dbb)</string>
+    <string name="darknessbot_warning_title">DarknessBoti andmed — piiratud täpsus</string>
+    <string name="darknessbot_warning_body">DarknessBot ei erista faasivoolu akuvoost. Kui sinu ratas annab faasivoolu (eriti Gotway/Begode), on R_eq ja R_batt arvutused füüsikaliselt valed.\n\nLuba ainult uurimiseks — ära kasuta aku tegeliku tervise diagnoosimiseks.</string>
+    <string name="darknessbot_warning_confirm">Luba ikkagi</string>
+    <string name="darknessbot_warning_cancel">Tühista</string>
+    <string name="import_archive_button">Impordi arhiiv</string>
+    <string name="import_confirm_title">Impordi arhiiv</string>
+    <string name="import_confirm_file">Fail: %1$s</string>
+    <string name="import_confirm_wheel_mac">Ratase MAC: %1$s</string>
+    <string name="import_confirm_file_count">Faile arhiivis: %1$d</string>
+    <string name="import_confirm_no_manifest">Selles arhiivis pole kehtivat manifesti. Selle on loonud mitte EUC SoH.</string>
+    <string name="import_confirm_warning">Impordi ainult arhiive, mille on loonud EUC SoH (failinime kuju: WheelName_SoH_YYYYMMDD_HHMMSS.zip). Arhiivi terviklikkus kontrollitakse enne lahtipakkimist.</string>
+    <string name="import_confirm_extract">Paki lahti</string>
+    <string name="import_reading_manifest">Arhiivi lugemine…</string>
+    <string name="import_success_title">Import õnnestus</string>
+    <string name="import_success_body">Imporditud ratas: %1$s</string>
+    <string name="import_error_title">Impordi viga</string>
+    <string name="import_error_manifest_missing">Selles arhiivis pole manifesti. Selle on loonud mitte EUC SoH või on arhiiv kahjustatud.</string>
+    <string name="import_error_hmac_invalid">Arhiivi allkiri on kehtetu. Arhiivi on võib-olla muudetud väljaspool EUC SoH-d.</string>
+    <string name="import_error_file_corrupted">Üks või mitu faili arhiivis on kahjustatud. SHA-256 kontrollkood ei kattu.</string>
+    <string name="info_s6_title">Kuidas näitajaid arvutatakse</string>
+    <string name="info_s6_req_title">R_eq — samaväärse koormuse esindusväärtus</string>
+    <string name="info_req_proxy_note">R_eq ei ole takistus, mida saaks multimeetriga mõõta. Ta tuletatakse sellest, kui palju paki pinge langeb, samal ajal kui ratas voolu võtab, seega ühendab ta elemendid, võimsustransistorid, juhtmestiku ja pistikud üheks arvuks — ning ta liigub ka temperatuuri, laadimisoleku ja sellega, kui järsult sa sõitsid. Disttsiini, millele see rakendus toetub, nimetataksegi sellepärast Equivalent Load Proxy (ELP). Käitle teda kui indeksit, mida omaenda ajaloo suhtes jälgid, mitte kui absoluutset takistust oomides.</string>
+    <string name="info_s6_req_body">Ohmi seadus: pinge langus = vool × takistus. Kui ratas võtab voolu, langeb paki pinge alla selle, mis oleks puhkeolekus. Mida suurem langus sama voolu juures, seda kõrgem takistus.\n\nIga sõidu jaoks valib rakendus proovid kiirusel &gt; 20 km/h märgatava vooluvõtmisega:\n\nR_eq = (V_idle − V_measured) / |I_battery|\n\nV_idle on kohalik puhkepinge (taastatud lühikestest väikese voolu hetkedest sõidu ajal). R_eq_median on kõigi proovide väärtuste mediaan läbi sõidu.</string>
+    <string name="info_s6_vidle_title">V_idle — kohalik koormuseta pinge</string>
+    <string name="info_s6_vidle_body">Aku puhkepinge muutub, kui ta tühjeneb (laadimisoleku efekt). Ühe pinge kasutamine sõidu algusest tooks pikkade sessioonide peale vigu.\n\nRakendus leiab lühikesed hetked, mil vool on nulli lähedal (|I| &lt; 3 A vähemalt 5 s, ilma järsu pinging võnkumiseta) ja interpoleerib nende läbi sileda kõvera. See annab iga sõiduhetke jaoks kohaliku puhkepinge, jälgides SoC loomulikult ilma SoC-i eraldi mõõtmata.</string>
+    <string name="info_s6_mosfet_title">R_mosfet ja R_batt — takistuse lahutamine</string>
+    <string name="info_s6_mosfet_body">R_eq_median arvutatakse alati. Seejärel normeeritakse ta Arrheniuse kaudu 25°C juurde, mis annab reqMedian25C — termiliselt parandatud samaväärse koormuse esindusväärtuse kogu ahela kohta (elemendid + MOSFET + juhtmestik).\n\nR_batt (aku takistus, ülejäänust eraldatud) arvutatakse ainult konfigureeritud MOSFET-i parameetrite korral:\nR_mosfet(T) = R_ds(on)_25°C × (1 + α × (T − 25)) + R_wiring\nR_batt = max(0, R_eq_median − R_mosfet(T_board))\nR_batt_median_25C = Arrheniuse parandus R_batt jaoks\n\nIlma MOSFET-i konfiguratsioonita ei näidata R_batt ega R_batt_median_25C. Kood ei eelda R_eq ≈ R_batt — ta lihtsalt ei proovi neid lahutada.</string>
+    <string name="info_s6_arrhenius_title">Temparatuuri parandus 25°C juurde</string>
+    <string name="info_s6_arrhenius_body">Külm aku mõõdab kõrgemat sisetakistust kui soe — isegi ideaalses seisus. Et sõidud oleks aastaaegade lõikes võrreldavad, parandatakse R_batt referentstemperatuuri 25°C juurde.\n\nParandus kasutab Arrheniuse võrrandit (standardne keemia mudel sellest, kuidas kiirused — ja takistus — temperatuuriga muutuvad):\n\nR_25°C = R_measured / exp((Ea/R_gas) × (1/T_meas − 1/298.15))\n\nEa (aktivatsioonienergia) on vaikeväärtusena 20 kJ/mol, tüüpiline Li-ioonile. Kui sinu logid hõlmavad vähemalt 5 °C temperatuurimuutuse, saab rakendus Ea automaatselt kalibreerida sinu oma sõiduloost.</string>
+    <string name="info_s6_i2int_title">I_phase2_Int — soojusdoos</string>
+    <string name="info_s6_i2int_body">See näitaja integreerib faasivoolu ruudu üle sõiduaja:\n\nI²_int = (∫ I_phase² dt) / T_ride\n\nIntegraal arvutatakse trapetsireegliga tegelike ajatemplitega, kui need on saadaolevad, või varuastmega 0,1 s. Voolu ruutu võtmine teeb ta võrdeliseks Joule-i soojusega — vool kahekordistada, soojus neljakordistada. Normeerimine sõiduajaga teeb pikad rahulikud ja lühikesed agressiivsed sessioonid sõidu tasandil võrreldavaks.\n\nGraafik näitab nii doosi sõidu kohta (vasak telg) kui ka kumulatiivset summat sõidust 1 kuni N (parem telg, hall katkestatud joon).\n\nI_phase2_Int on saadaolev ainult siis, kui sinu salvesti salvestab faasivoolu (EUC World või WheelLog selle veoga lubatuna).</string>
+    <string name="info_expand_label">Tehnilised üksikasjad</string>
+    <string name="info_collapse_label">Peida üksikasjad</string>
+    <string name="info_s3_tech">R_pack_nominal = S × r_cell / P\n\nS = jadamisi ühendatud elementide arv (tuletatud kõrgeimast paki pingest)\nP = rööpelementide harude arv (seadistatav, vaike 1)\nr_cell = tuvastatud keemia uue elemendi iseloomulik sisemine alal-takistus\n\nP väärtuse seadistatakse MOSFET-i konfiguratsiooniaknas. Tal ei ole mõju takistuse arvutusele — ainult häireläve R_nominal kordsele.</string>
+    <string name="info_m3_tech">R_mosfet_hot = R_ds(on)_25°C × (1 + α × (T_board − 25)) + R_wiring\n\nR_ds(on)_25°C = sisselülitustakistus MOSFET-i andmelehelt (sisestatakse seadetes)\nα = lineaarne temperatuurikordaja (vaike 0,007 /°C ränist MOSFET-ide jaoks)\nR_wiring = juhtmestiku takistuse hinnang (seadistatav)\n\nKuna R_ds(on)_25°C on konstant, ei jälgi R_mosfet_hot transistorite vananemist. Tegelik halvenemine ilmneb kasvava R_eq_medianina, samal ajal kui R_mosfet_hot püsib tasane.</string>
+    <string name="info_s6_mosfet_tech">R_eq_median arvutatakse alati. Ta normeeritakse Arrheniuse kaudu 25°C juurde, mis annab R_eq_median_25C.\n\nKui MOSFET-i parameetrid on konfigureeritud:\n  R_mosfet(T) = R_ds(on)_25°C × (1 + α × (T − 25)) + R_wiring\n  R_batt = max(0, R_eq_median − R_mosfet(T_board))\n  R_batt_median_25C = Arrheniuse parandus R_batt jaoks\n\nIlma MOSFET-i konfiguratsioonita ei arvutata R_batt ega R_batt_median_25C — kood ei eelda R_eq ≈ R_batt.</string>
+    <string name="info_s6_i2int_tech">I²_int = (∫ I_phase² dt) / T_ride\n\nIntegraal arvutatakse trapetsireegliga tegelike ajatemplitega, kui need on saadaolevad, või varuastmega 0,1 s. Voolu ruutu võtmine teeb näitaja võrdeliseks Joule-i soojusega (P = R·I²). Normeerimine sõiduajaga teeb pikad rahulikud sõidud sõidu tasandil võrreldavaks lühikeste agressiivsetega.\n\nGraafik näitab nii doosi sõidu kohta (vasak telg) kui ka kumulatiivset summat sõidust 1 kuni N (parem telg, hall katkestatud joon).</string>
+    <string name="import_warn_title">Impordi EUC SoH arhiiv</string>
+    <string name="import_warn_body">Impordida saab ainult EUC SoH eksporditud arhiive. Enne lahtipakkimist arhiiv kontrollitakse — iga arhiiv, kes kontrolli ei läbi, lükatakse tagasi.</string>
+    <string name="import_warn_filename_example">WheelName_SoH_YYYYMMDD_HHMMSS.zip</string>
+    <string name="import_warn_continue">Vali arhiiv</string>
+    <string name="import_extracting_title">Arhiivi pakkimine lahti…</string>
+    <string name="onboarding_next">Järgmine</string>
+    <string name="onboarding_prev">Eelmine</string>
+    <string name="onboarding_finish">Lõpeta</string>
+    <string name="onboarding_skip">Jäta vahele</string>
+    <string name="onboarding_welcome_title">Tere tulemast EUC SoH Analyzer rakendusse</string>
+    <string name="onboarding_welcome_body">See rakendus analüüsib sinu EUC sõiduloge, et jälgida aku ja võimsuse elektroonika tervist ajas.\nVaatame kiiresti peamised võimalused läbi.</string>
+    <string name="onboarding_scan_title">Skaneeri oma logid</string>
+    <string name="onboarding_scan_body">Puuduta Värskenda, et otsida seadmest WheelLogi, EUC Worldi ja DarknessBoti logisid.\nLeitud rattad ilmuvad allolevasse nimekirja.</string>
+    <string name="onboarding_info_title">Loe teabejaot</string>
+    <string name="onboarding_info_body">Loe teabejaot, et mõista, kuidas rakendus töötab ja mida ta täpselt arvutab.</string>
+    <string name="onboarding_darknessbot_title">DarknessBoti lüliti</string>
+    <string name="onboarding_darknessbot_body">Lülita see lüliti, et kaasata DarknessBoti failid (.dbb) analüüsi.\nMärkus: DarknessBoti andmetel on piiratud täpsus mõnede rattabrändide puhul.</string>
+    <string name="onboarding_import_title">Impordi EUC SoH arhiiv</string>
+    <string name="onboarding_import_body">Vali EUC SoH arhiiv, et importida andmed telefoni ja siduda ühe ratase ajalugu analüüsiga</string>
+    <string name="onboarding_analyze_title">Analüüsi ratast</string>
+    <string name="onboarding_analyze_body">Vali nimekirjast ratas ja puuduta seejärel nuppu Analüüsi, et alustada SoH analüüsi. Tulemused ilmuvad, kui töötlemine on lõppenud.</string>
+    <string name="onboarding_export_title">Ekspordi oma tulemused</string>
+    <string name="onboarding_export_body">Pärast analüüsi saad tulemusi eksportida PDF, CSV või täieliku ZIP-arhiivina tulemuste ekraanilt.</string>
+    <string name="onboarding_results_welcome_title">Tulemuste ülevaade</string>
+    <string name="onboarding_results_welcome_body">See ekraan näitab valitud ratase SoH näitajaid.\nSaad näha üksikasjalikke andmeid, graafikuid ja eksportida aruandeid.</string>
+    <string name="onboarding_results_files_title">Faili üksikasjad</string>
+    <string name="onboarding_results_files_body">Puuduta faili nuppu, et näha logisid, mida analüüsis kasutati või millest loobuti.</string>
+    <string name="onboarding_results_charts_title">Graafikud</string>
+    <string name="onboarding_results_charts_body">Puuduta graafiku nuppu, et näha oma ratase näitajate Gaussi, trendi, CUSUM ja lõikepunkti graafikuid.</string>
+    <string name="onboarding_results_export_pdf_title">Ekspordi PDF</string>
+    <string name="onboarding_results_export_pdf_body">Puuduta PDF-i ikooni, et eksportida PDF üksikasjalike analüüsitulemustega, sealhulgas andmed ja kõik graafikute pildid.</string>
+    <string name="onboarding_results_export_csv_title">Ekspordi CSV</string>
+    <string name="onboarding_results_export_csv_body">Puuduta CSV ikooni, et eksportida CSV analüüsi kokkuvõttega.</string>
+    <string name="onboarding_results_export_archive_title">Ekspordi arhiiv</string>
+    <string name="onboarding_results_export_archive_body">Puuduta arhiivi ikooni, et eksportida ZIP PDF-aruande, CSV-andmete ja kõigi graafikute piltidega.</string>
+    <string name="onboarding_results_export_share_title">Jaga tulemusi</string>
+    <string name="onboarding_results_export_share_body">Kui load faili (csv, pdf või zip), saad seda jagada jagamisnupuga. Jagamisnupp jagab ainult viimati loodud faili</string>
+    <string name="onboarding_help_cd">Näita tervitusjuhendit</string>
 </resources>

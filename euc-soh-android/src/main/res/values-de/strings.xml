@@ -125,7 +125,7 @@
     <string name="info_title">Über EUC SoH</string>
     <string name="offline_claim">Datenschutz zuerst</string>
     <string name="offline_claim_exlain">EUC SoH berechnet Statistiken ausschließlich aus lokalen EUC-Logs. Alles passiert und bleibt auf Ihrem Gerät.</string>
-    <string name="offline_claim_text">EUC SoH funktioniert 100% offline</string>
+    <string name="offline_claim_text" formatted="false">EUC SoH funktioniert 100% offline</string>
     <string name="offline_claim_b1">Keine Datenerfassung</string>
     <string name="offline_claim_b2">Kein Netzwerkaustausch</string>
     <string name="offline_claim_b3">Keine proprietäre Software</string>

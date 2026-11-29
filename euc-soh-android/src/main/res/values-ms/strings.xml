@@ -134,4 +134,149 @@
     <string name="mosfet_current_nparallel">Selari: %1$dP</string>
     <string name="analyzing_phase">Menganalisis</string>
     <string name="calibrating_phase">Menentukur</string>
+
+    <!-- Translations of the info screen, onboarding and import texts -->
+    <string name="analyze_button_mock">Analisis</string>
+    <string name="info_title">Perihal EUC SoH</string>
+    <string name="offline_claim">Privasi didahulukan</string>
+    <string name="offline_claim_exlain">EUC SoH menumpukan kepada pengiraan statistik daripada penghuraian log EUC secara setempat. Segalanya berlaku dan kekal pada peranti anda.</string>
+    <string name="offline_claim_text" formatted="false">EUC SoH berfungsi 100% luar talian</string>
+    <string name="offline_claim_b1">Tiada pengumpulan data</string>
+    <string name="offline_claim_b2">Tiada pertukaran rangkaian</string>
+    <string name="offline_claim_b3">Tiada perisian sumber tertutup </string>
+    <string name="offline_claim_b4">Tiada pihak ketiga</string>
+    <string name="info_s1_title">Apa yang alat ini lakukan — dan apa yang tidak</string>
+    <string name="info_s1_does">EUC SoH membaca log CSV yang dihasilkan oleh WheelLog atau EUC World dan mengawasi bagaimana pek bateri anda berkelakuan merentas ribuan kilometer. Soalan utamanya: adakah pek semakin sukar untuk mengalirkan arus? Seperti bateri AA lama yang masih menunjukkan 1.5 V tetapi tidak lagi dapat menyalakan LED yang terang, pek EUC yang semakin tua kehilangan keupayaannya untuk menghantar arus dengan bersih — voltan jatuh lebih banyak di bawah beban, haba meningkat. EUC SoH mengukur anjakan ini setiap kali anda menunggang dan memberi amaran apabila ia melepasi ambang yang bermakna.</string>
+    <string name="info_s1_does_not_title">Apa yang ia TIDAK lakukan:</string>
+    <string name="info_s1_limit1">Ia tidak meramalkan jangka hayat baki yang tepat.</string>
+    <string name="info_s1_limit2">Ia tidak menggantikan ujian praktikal (osiloskop, kitaran cas dan nyahcas terkawal, atau alat diagnostik BMS — sistem pengurusan bateri).</string>
+    <string name="info_s1_limit3">Ia tidak membandingkan roda anda dengan roda penunggang lain — setiap roda adalah rujukannya sendiri.</string>
+    <string name="info_s1_limit4">Penunjuk adalah relatif, bukan mutlak: R_eq yang tinggi tidak bermakna bateri itu teruk dengan sendirinya — hanya bahawa ia telah menyimpang daripada garis dasar lampaunya sendiri. Dan R_eq ialah proksi, bukan rintangan yang diukur: ia disimpulkan daripada berapa banyak voltan pek merosot di bawah beban, jadi bacanya sebagai indeks betapa sukarnya menolak arus melalui keseluruhan litar kuasa, bukan sebagai ohm yang boleh anda periksa dengan multimeter.</string>
+    <string name="info_s2_title">Cara bertindak balas terhadap keputusan</string>
+    <string name="info_s2_intro">Penggera membandingkan setiap tunggangan baharu dengan sejarah roda yang sama. Aplikasi ini mengira purata dan serakan tipikal daripada semua tunggangan lalu, dan menandakan betapa jauh nilai terkini daripada garis dasar itu:</string>
+    <string name="info_s2_alarm_danger_label">Bahaya — jelas tidak normal</string>
+    <string name="info_s2_alarm_danger_desc">Nilai itu jauh di luar julat normal untuk roda ini. Kurangkan tunggangan agresif (pecutan kuat, menunggang dengan bateri rendah), periksa penyambung anda, dan pertimbangkan pemeriksaan profesional sebelum perjalanan jauh.</string>
+    <string name="info_s2_alarm_orange_label">Amaran — anjakan awal</string>
+    <string name="info_s2_alarm_orange_desc">Nilai itu semakin menjauhi garis dasarnya. Tiada apa yang mendesak, tetapi wajar diperhatikan. Periksa dengan lebih kerap.</string>
+    <string name="info_s2_alarm_green_label">Normal — dalam julat jangkaan</string>
+    <string name="info_s2_alarm_green_desc">Metrik dalam julat jangkaan untuk sejarah roda ini.</string>
+    <string name="info_s2_action">Apabila penggera bahaya berbunyi pada R_eq atau R_batt: elakkan menunggang dengan bateri hampir kosong, elakkan tunggangan keras berterusan (cerun curam, beban berat). Gunakan carta trend dan CUSUM (algoritma statistik yang mengesan apabila anjakan perlahan menjadi ketara) untuk mencari bila kemerosotan bermula.</string>
+    <string name="info_s3_title">Bagaimana aplikasi tahu rupa rintangan “normal”</string>
+    <string name="info_s3_intro">Untuk mengetahui sama ada rintangan yang anda ukur membimbangkan, aplikasi memerlukan rujukan: apakah yang akan diukur oleh pek baharu yang sihat jenis yang sama? Ia menganggarkan ini secara automatik daripada voltan maksimum yang dilihat dalam log anda — anda tidak perlu memasukkan model sel secara manual. Voltan pek yang lebih tinggi bermakna lebih banyak sel secara siri, yang bermakna rintangan jumlah yang lebih tinggi.\n\nDaripada voltan maksimum itu, aplikasi menyimpulkan bilangan sel secara siri dan mencari rintangan dalaman tipikal untuk sel baharu bagi kimia tersebut (format 18650 atau 21700) daripada kertas data awam.</string>
+    <string name="info_s3_formula">R_pack_nominal = S × r_cell / P\n\ndi mana S = bilangan sel secara siri, P = bilangan cabang selari (boleh dikonfigurasi, lalai 1)</string>
+    <string name="info_s3_detail">Nilai rujukan ini bertindak sebagai jaring keselamatan mutlak: walaupun roda anda sentiasa mengukur tinggi (jadi garis dasar statistik sudah beralih), penggera akan berbunyi jika R_eq melebihi gandaan yang boleh dikonfigurasi bagi nilai jangkaan pek baharu (lalai 1.8×). Ini menangkap roda yang sudah merosot apabila anda mula merekod.</string>
+    <string name="info_s3_example_title">Contoh</string>
+    <string name="info_s3_example">Roda 100 V biasanya mempunyai sel 24S. Dengan r_cell = 80 mΩ (21700 baharu) dan P = 1: R_nominal = 24 × 0.080 / 1 = 1.92 Ω. R_eq_median yang diukur sebanyak 3.5 Ω akan menjadi ~1.8× nilai nominal, mencetuskan penggera mutlak.</string>
+    <string name="info_s3_note">Nilai P ditetapkan dalam dialog konfigurasi MOSFET (medan “N sel selari”). Ia tidak menjejaskan pengiraan rintangan — hanya ambang penggera R_nominal.</string>
+    <string name="info_s4_title">Metrik utama dan cara membacanya</string>
+    <string name="info_m1_name">R_eq_median (mΩ)</string>
+    <string name="info_m1_desc">Nombor kesihatan utama — indeks proksi, bukan rintangan yang boleh anda ukur dengan multimeter. Ia mengawasi betapa keseluruhan litar kuasa menentang aliran arus semasa tunggangan — seperti geseran dalam paip. Lebih tinggi = lebih banyak rintangan = lebih banyak voltan hilang di bawah beban = lebih sedikit margin keselamatan.\n\nDikira sebagai median bagi semua sampel berkelajuan tinggi dan berbeban tinggi dalam satu tunggangan.</string>
+    <string name="info_m1_interp">R_eq_median ialah pencetus penggera utama. Ia menangkap kemerosotan tanpa mengira punca — sel, transistor kuasa (MOSFET), atau pendawaian — tetapi tidak memberitahu anda apa yang rosak.\n\nUntuk menentukan punca anjakan: SAG dan R_batt yang meningkat menunjukkan kepada sel; temp_board_max yang meningkat dengan SAG stabil menunjukkan kepada MOSFET. Metrik lain menjelaskan apa yang diringkaskan oleh R_eq_median.</string>
+    <string name="info_m2_name">R_batt_median_25C (mΩ)</string>
+    <string name="info_m2_desc">Rintangan sel sahaja — dengan sumbangan transistor kuasa (MOSFET) dan pendawaian ditolak keluar. Dibetulkan suhu kepada 25°C supaya tunggangan musim sejuk dan musim panas boleh dibandingkan.\n\nHanya tersedia jika anda memasukkan parameter MOSFET dalam tetapan. Tanpa itu, R_eq_median_25C dipaparkan — ia merangkumi keseluruhan litar.</string>
+    <string name="info_m2_interp">Peningkatan perlahan merentas ratusan tunggangan = penuaan sel normal. Lonjakan mendadak = kemungkinan kerosakan sel, penyambung rosak, atau kerosakan BMS (sistem pengurusan bateri). Rata sementara R_eq naik = sel baik, lihat MOSFET atau pendawaian.</string>
+    <string name="info_m3_name">R_mosfet_hot (mΩ)</string>
+    <string name="info_m3_desc">Rintangan anggaran transistor kuasa (MOSFET) pada suhu operasi mereka. Dikira daripada rintangan on datasheet yang anda masukkan, diskala mengikut berapa banyak rintangan meningkat dengan haba. Ini model tetap — ia tidak dikemas kini apabila transistor semakin tua.</string>
+    <string name="info_m3_interp">Oleh kerana R_ds(on)_25°C ialah pemalar tetap dalam model, R_mosfet_hot tidak mengawasi penuaan MOSFET secara langsung. Apa yang ia tangkap ialah variasi terma di sekitar garis dasar tetap itu.\n\nKemerosotan MOSFET sebenar (rintangan on meningkat akibat haus oksida, keletihan ikatan, dsb.) akan muncul dalam R_eq_median yang meningkat mengikut masa — bukan dalam R_mosfet_hot sahaja.\n\nTanda diagnostik kerosakan MOSFET ialah: R_eq_median meningkat + temp_board_max meningkat pada keadaan kuasa yang setanding + SAG kekal agak stabil (sel masih sihat). Jika SAG dan R_batt juga naik, kemerosotan lebih meluas.</string>
+    <string name="info_m4_name">sag_95p / sag_max (V)</string>
+    <string name="info_m4_desc">Berapa banyak voltan jatuh di bawah beban berat. Seperti memerah botol air yang keras: pek yang semakin tua mesti bekerja lebih keras untuk menolak arus yang sama, dan voltan runtuh lebih banyak. Diukur sebagai jurang antara voltan rehat dan voltan sebenar semasa momen permintaan tinggi.</string>
+    <string name="info_m4_interp">sag yang besar mengecilkan jurang antara voltan sebenar dan ambang putus firmwar. Sangat berbahaya pada bateri rendah atau cuaca sejuk — firmwar mungkin memutuskan kuasa secara tidak dijangka semasa pecutan kuat.</string>
+    <string name="info_m5_name">v_min_strong (V)</string>
+    <string name="info_m5_desc">Voltan terendah yang dicapai oleh pek semasa momen beban berat. Semakin hampir nilai ini kepada voltan putus firmwar anda, semakin sedikit margin yang anda ada sebelum putus kuasa mendadak.</string>
+    <string name="info_m5_interp">Menurun mengikut masa = margin keselamatan mengecil. Nilai yang jatuh di bawah ambang putus firmwar anda bermakna putus kuasa mendadak mungkin berlaku semasa pecutan kuat.</string>
+    <string name="info_m6_name">temp_board_max (°C)</string>
+    <string name="info_m6_desc">Suhu paling panas yang dicapai oleh papan pengawal semasa tunggangan. Digunakan sebagai proksi untuk suhu di dalam transistor kuasa, yang berjalan lebih panas daripada permukaan papan tetapi tidak dapat diukur terus daripada log.</string>
+    <string name="info_m6_interp">Trend menaik pada keamatan tunggangan yang serupa bermakna haba terkumpul lebih cepat daripada sebelumnya — tanda kekonduksian terma yang merosot (pes terma kering, transistor semakin tua). Suhu tinggi berterusan mempercepatkan kerosakan.</string>
+    <string name="info_m7_name">i_95p / i_max (A)</string>
+    <string name="info_m7_desc">Betapa kuatnya pek dipacu secara elektrik. Arus tinggi = tekanan tinggi pada kedua-dua sel dan transistor kuasa.</string>
+    <string name="info_m7_interp">Penggera pada metrik ini menunjukkan sesi tunggangan yang agresif secara luar biasa (pecutan tinggi, medan curam). Arus tinggi mempercepatkan kemerosotan bateri dan MOSFET.</string>
+    <string name="info_footer">EUC SoH ialah perisian penyelidikan sumber terbuka. Keputusan adalah sebagai panduan sahaja. Sentiasa utamakan keselamatan dan rujuk juruteknik berkelayakan untuk keputusan penyelenggaraan.</string>
+    <string name="info_m8_name">I_phase2_Int (A²·s/km)</string>
+    <string name="info_m8_desc">Ukuran bagi jumlah beban haba yang dihantar melalui peringkat kuasa setiap tunggangan. Menggandakan arus menjadikan haba empat kali ganda (kesan arus²) — jadi satu sesi agresif yang pendek boleh menanggung lebih banyak beban terma daripada sesi panjang yang tenang. Dinormalkan per kilometer untuk perbandingan adil antara tunggangan.</string>
+    <string name="info_m8_interp">Setiap titik ialah satu tunggangan. Satu puncak bermakna sesi itu intensif secara elektrik. Garis putus-putus (paksi kanan) mengumpulkan jumlah dos terma daripada tunggangan 1 hingga hari ini — gunakannya untuk menilai sejarah tekanan keseluruhan roda anda.\n\nHanya tersedia apabila aplikasi log anda merakam arus fasa (EUC World atau WheelLog dengan lajur itu didayakan).</string>
+    <string name="info_s5_title">Membaca carta: contoh</string>
+    <string name="info_graph_ok_title">Profil normal — roda stabil</string>
+    <string name="info_graph_ok_desc">R_eq_median berayun di sekitar garis dasar rata merentas ribuan kilometer. Titik-titik kekal di dalam jalur hijau-jingga tanpa sebarang trend menaik. Begitulah rupa pek yang sihat dan stabil.</string>
+    <string name="info_graph_ko_title">Profil tidak normal — anjakan ketara</string>
+    <string name="info_graph_ko_desc">R_eq_median naik secara mapan daripada ~0.12 Ω kepada lebih 0.40 Ω merentas 27,000 km, melintasi jalur amaran dan akhirnya ambang Bahaya. Sesi terkini melonjak dengan kuat. Ini ialah kemerosotan yang memecut — kadar kenaikan sama pentingnya dengan nilai mutlak.</string>
+    <string name="info_graph_legend_green">Garis hijau: jalur −1σ (bawah purata)</string>
+    <string name="info_graph_legend_orange">Garis jingga: ambang +1σ (amaran awal)</string>
+    <string name="info_graph_legend_red">Garis merah putus-putus: ambang Bahaya (µ + 2σ atau mutlak)</string>
+    <string name="files_open_with">Buka dengan…</string>
+    <string name="darknessbot_toggle_label">Sertakan fail DarknessBot (.dbb)</string>
+    <string name="darknessbot_warning_title">Data DarknessBot — ketepatan terhad</string>
+    <string name="darknessbot_warning_body">DarknessBot tidak membezakan arus fasa daripada arus bateri. Jika roda anda mendedahkan arus fasa (terutamanya Gotway/Begode), pengiraan R_eq dan R_batt akan tidak betul secara fizik.\n\nDayakan untuk penerokaan sahaja — jangan gunakannya untuk mendiagnosis keadaan kesihatan bateri yang sebenar.</string>
+    <string name="darknessbot_warning_confirm">Dayakan juga</string>
+    <string name="darknessbot_warning_cancel">Batal</string>
+    <string name="import_archive_button">Import arkib</string>
+    <string name="import_confirm_title">Import arkib</string>
+    <string name="import_confirm_file">Fail: %1$s</string>
+    <string name="import_confirm_wheel_mac">MAC roda: %1$s</string>
+    <string name="import_confirm_file_count">Fail dalam arkib: %1$d</string>
+    <string name="import_confirm_no_manifest">Arkib ini tidak mengandungi manifes yang sah. Ia tidak dicipta oleh EUC SoH.</string>
+    <string name="import_confirm_warning">Import hanya arkib yang dicipta oleh EUC SoH (format nama fail: WheelName_SoH_YYYYMMDD_HHMMSS.zip). Integriti arkib akan disahkan sebelum pengekstrakan.</string>
+    <string name="import_confirm_extract">Ekstrak</string>
+    <string name="import_reading_manifest">Membaca arkib…</string>
+    <string name="import_success_title">Import berjaya</string>
+    <string name="import_success_body">Roda diimport: %1$s</string>
+    <string name="import_error_title">Import gagal</string>
+    <string name="import_error_manifest_missing">Arkib ini tidak mengandungi manifes. Ia tidak dicipta oleh EUC SoH atau arkib itu rosak.</string>
+    <string name="import_error_hmac_invalid">Tandatangan arkib tidak sah. Arkib itu mungkin telah diubah suai di luar EUC SoH.</string>
+    <string name="import_error_file_corrupted">Satu atau lebih fail dalam arkib rosak. Hasil tambah SHA-256 tidak sepadan.</string>
+    <string name="info_s6_title">Bagaimana metrik dikira</string>
+    <string name="info_s6_req_title">R_eq — proksi beban setara</string>
+    <string name="info_req_proxy_note">R_eq bukan rintangan yang boleh anda ukur dengan multimeter. Ia disimpulkan daripada berapa banyak voltan pek merosot sementara roda menarik arus, jadi ia menggabungkan sel, transistor kuasa, pendawaian dan penyambung kepada satu nombor — dan ia juga bergerak mengikut suhu, keadaan cas dan betapa kuatnya anda menunggang. Kertas yang menjadi asas aplikasi ini memanggilnya Equivalent Load Proxy (ELP) justru kerana sebab ini. Layankannya sebagai indeks yang anda awasi terhadap sejarah anda sendiri, bukan sebagai rintangan mutlak dalam ohm.</string>
+    <string name="info_s6_req_body">Hukum Ohm: kejatuhan voltan = arus × rintangan. Apabila roda menarik arus, voltan pek merosot di bawah nilai semasa rehat. Semakin besar kejatuhan bagi arus yang sama, semakin tinggi rintangan.\n\nBagi setiap tunggangan, aplikasi memilih sampel pada kelajuan &gt; 20 km/j dengan tarikan arus yang bermakna:\n\nR_eq = (V_idle − V_measured) / |I_battery|\n\nV_idle ialah voltan rehat setempat (dibina semula daripada momen arus rendah yang ringkas semasa tunggangan). R_eq_median ialah median bagi semua nilai setiap sampel merentas tunggangan.</string>
+    <string name="info_s6_vidle_title">V_idle — voltan setempat tanpa beban</string>
+    <string name="info_s6_vidle_body">Voltan rehat bateri berubah apabila ia dinyahcas (kesan keadaan cas). Menggunakan satu voltan daripada permulaan tunggangan akan memperkenalkan ralat merentas sesi panjang.\n\nAplikasi mencari momen ringkas di mana arus hampir sifar (|I| &lt; 3 A sekurang-kurangnya 5 s, tiada ayunan voltan mendadak) dan menginterpolasi satu keluk lancar melaluinya. Ini memberikan voltan rehat setempat untuk setiap momen tunggangan, mengawasi SoC secara semula jadi tanpa pengukuran SoC yang eksplisit.</string>
+    <string name="info_s6_mosfet_title">R_mosfet dan R_batt — memecahkan rintangan</string>
+    <string name="info_s6_mosfet_body">R_eq_median sentiasa dikira. Selepas itu ia dinormalkan kepada 25°C melalui Arrhenius, memberikan reqMedian25C — proksi beban setara yang dibetulkan suhu bagi keseluruhan litar (sel + MOSFET + pendawaian).\n\nR_batt (rintangan bateri yang diasingkan daripada yang lain) dikira hanya jika parameter MOSFET dikonfigurasikan:\nR_mosfet(T) = R_ds(on)_25°C × (1 + α × (T − 25)) + R_wiring\nR_batt = max(0, R_eq_median − R_mosfet(T_board))\nR_batt_median_25C = pembetulan Arrhenius bagi R_batt\n\nTanpa konfigurasi MOSFET, R_batt dan R_batt_median_25C tidak dipaparkan. Kod tidak mengandaikan R_eq ≈ R_batt — ia sekadar tidak cuba memecahkannya.</string>
+    <string name="info_s6_arrhenius_title">Pembetulan suhu kepada 25°C</string>
+    <string name="info_s6_arrhenius_body">Bateri sejuk mengukur rintangan dalaman yang lebih tinggi daripada bateri panas — walaupun dalam keadaan ideal. Supaya tunggangan boleh dibandingkan merentas musim, R_batt dibetulkan kepada suhu rujukan 25°C.\n\nPembetulan itu menggunakan persamaan Arrhenius (model kimia piawai tentang bagaimana kadar — dan rintangan — berubah dengan suhu):\n\nR_25°C = R_measured / exp((Ea/R_gas) × (1/T_meas − 1/298.15))\n\nEa (tenaga pengaktifan) secara lalai ialah 20 kJ/mol, tipikal untuk Li-ion. Jika log anda merangkumi sekurang-kurangnya 5 °C perubahan suhu, aplikasi boleh mengkalibrasi Ea secara automatik daripada sejarah tunggangan anda sendiri.</string>
+    <string name="info_s6_i2int_title">I_phase2_Int — dos terma</string>
+    <string name="info_s6_i2int_body">Metrik ini mengamirkan kuasa dua arus fasa terhadap masa tunggangan:\n\nI²_int = (∫ I_phase² dt) / T_ride\n\nKamiran dikira dengan aturan trapezium menggunakan cap masa sebenar apabila tersedia, atau dengan langkah rizab 0.1 s. Menaikkan arus kepada kuasa dua menjadikannya berkadar dengan haba Joule — menggandakan arus menjadikan haba empat kali ganda. Penormalan mengikut masa tunggangan menjadikan sesi panjang yang tenang dan sesi pendek yang agresif boleh dibandingkan pada tahap tunggangan.\n\nCarta menunjukkan kedua-dua dos setiap tunggangan (paksi kiri) dan jumlah kumulatif daripada tunggangan 1 hingga N (paksi kanan, garis putus-putus kelabu).\n\nI_phase2_Int hanya tersedia apabila perelog anda menyimpan arus fasa (EUC World atau WheelLog dengan lajur itu didayakan).</string>
+    <string name="info_expand_label">Butiran teknikal</string>
+    <string name="info_collapse_label">Sembunyikan butiran</string>
+    <string name="info_s3_tech">R_pack_nominal = S × r_cell / P\n\nS = bilangan sel secara siri (disimpulkan daripada voltan maksimum pek)\nP = bilangan cabang sel selari (boleh dikonfigurasi, lalai 1)\nr_cell = rintangan DC dalaman tipikal bagi sel baharu bagi kimia yang dikenal pasti\n\nNilai P ditetapkan dalam dialog konfigurasi MOSFET. Ia tidak menjejaskan pengiraan rintangan — hanya pengganda ambang penggera R_nominal.</string>
+    <string name="info_m3_tech">R_mosfet_hot = R_ds(on)_25°C × (1 + α × (T_board − 25)) + R_wiring\n\nR_ds(on)_25°C = rintangan on daripada datasheet MOSFET (dimasukkan dalam tetapan)\nα = pekali terma linear (lalai 0.007 /°C untuk MOSFET silikon)\nR_wiring = anggaran rintangan pendawaian (boleh dikonfigurasi)\n\nOleh kerana R_ds(on)_25°C ialah pemalar, R_mosfet_hot tidak mengawasi penuaan transistor. Kemerosotan sebenar muncul sebagai R_eq_median yang meningkat manakala R_mosfet_hot kekal rata.</string>
+    <string name="info_s6_mosfet_tech">R_eq_median sentiasa dikira. Ia dinormalkan kepada 25°C melalui Arrhenius, memberikan R_eq_median_25C.\n\nApabila parameter MOSFET dikonfigurasikan:\n  R_mosfet(T) = R_ds(on)_25°C × (1 + α × (T − 25)) + R_wiring\n  R_batt = max(0, R_eq_median − R_mosfet(T_board))\n  R_batt_median_25C = pembetulan Arrhenius bagi R_batt\n\nTanpa konfigurasi MOSFET, R_batt dan R_batt_median_25C tidak dikira — kod tidak mengandaikan R_eq ≈ R_batt.</string>
+    <string name="info_s6_i2int_tech">I²_int = (∫ I_phase² dt) / T_ride\n\nKamiran dikira dengan aturan trapezium menggunakan cap masa sebenar apabila tersedia, atau dengan langkah rizab 0.1 s. Menaikkan arus kepada kuasa dua menjadikan metrik berkadar dengan haba Joule (P = R·I²). Penormalan mengikut masa tunggangan menjadikan tunggangan panjang yang tenang boleh dibandingkan dengan tunggangan pendek yang agresif pada tahap tunggangan.\n\nCarta menunjukkan kedua-dua dos setiap tunggangan (paksi kiri) dan jumlah kumulatif daripada tunggangan 1 hingga N (paksi kanan, garis putus-putus kelabu).</string>
+    <string name="import_warn_title">Import arkib EUC SoH</string>
+    <string name="import_warn_body">Hanya arkib yang dieksport oleh EUC SoH boleh diimport. Arkib akan disahkan sebelum pengekstrakan — mana-mana arkib yang tidak melepasi pengesahan akan ditolak.</string>
+    <string name="import_warn_filename_example">WheelName_SoH_YYYYMMDD_HHMMSS.zip</string>
+    <string name="import_warn_continue">Pilih arkib</string>
+    <string name="import_extracting_title">Mengekstrak arkib…</string>
+    <string name="onboarding_next">Seterusnya</string>
+    <string name="onboarding_prev">Sebelumnya</string>
+    <string name="onboarding_finish">Selesai</string>
+    <string name="onboarding_skip">Langkau</string>
+    <string name="onboarding_welcome_title">Selamat datang ke EUC SoH Analyzer</string>
+    <string name="onboarding_welcome_body">Aplikasi ini menganalisis log tunggangan EUC anda untuk mengawasi kesihatan bateri dan elektronik kuasa dari semasa ke semasa.\nMari kita lihat dengan ringkas ciri-ciri utamanya.</string>
+    <string name="onboarding_scan_title">Imbas log anda</string>
+    <string name="onboarding_scan_body">Tekan Segarkan untuk mencari fail log WheelLog, EUC World dan DarknessBot pada peranti.\nRoda yang dikesan akan muncul dalam senarai di bawah.</string>
+    <string name="onboarding_info_title">Baca bahagian info</string>
+    <string name="onboarding_info_body">Baca bahagian info untuk memahami bagaimana aplikasi berfungsi dan apa sebenarnya yang dikiranya.</string>
+    <string name="onboarding_darknessbot_title">Suis DarknessBot</string>
+    <string name="onboarding_darknessbot_body">Dayakan suis ini untuk menyertakan fail DarknessBot (.dbb) dalam analisis.\nNota: data DarknessBot mempunyai ketepatan terhad untuk sesetengah jenama roda.</string>
+    <string name="onboarding_import_title">Import arkib EUC SoH</string>
+    <string name="onboarding_import_body">Pilih arkib EUC SoH untuk mengimport data ke telefon dan menyambungkan sejarah satu roda kepada analisis</string>
+    <string name="onboarding_analyze_title">Analisis satu roda</string>
+    <string name="onboarding_analyze_body">Pilih satu roda daripada senarai, kemudian tekan butang Analisis untuk memulakan analisis SoH. Keputusan akan muncul apabila pemprosesan selesai.</string>
+    <string name="onboarding_export_title">Eksport keputusan anda</string>
+    <string name="onboarding_export_body">Selepas analisis, anda boleh mengeksport keputusan sebagai PDF, CSV atau arkib ZIP lengkap daripada skrin keputusan.</string>
+    <string name="onboarding_results_welcome_title">Gambaran keseluruhan keputusan</string>
+    <string name="onboarding_results_welcome_body">Skrin ini memaparkan metrik SoH bagi roda yang dipilih.\nAnda boleh melihat data terperinci, carta dan mengeksport laporan.</string>
+    <string name="onboarding_results_files_title">Butiran fail</string>
+    <string name="onboarding_results_files_body">Tekan butang fail untuk melihat fail log yang digunakan atau ditolak untuk analisis.</string>
+    <string name="onboarding_results_charts_title">Carta</string>
+    <string name="onboarding_results_charts_body">Tekan butang Carta untuk melihat carta Gauss, Trend, CUSUM dan Titik Belok bagi metrik roda anda.</string>
+    <string name="onboarding_results_export_pdf_title">Eksport PDF</string>
+    <string name="onboarding_results_export_pdf_body">Tekan ikon PDF untuk mengeksport PDF dengan keputusan analisis terperinci, termasuk data dan semua imej carta.</string>
+    <string name="onboarding_results_export_csv_title">Eksport CSV</string>
+    <string name="onboarding_results_export_csv_body">Tekan ikon CSV untuk mengeksport CSV dengan ringkasan analisis.</string>
+    <string name="onboarding_results_export_archive_title">Eksport arkib</string>
+    <string name="onboarding_results_export_archive_body">Tekan ikon arkib untuk mengeksport ZIP dengan laporan PDF, data CSV dan semua imej carta.</string>
+    <string name="onboarding_results_export_share_title">Kongsi keputusan</string>
+    <string name="onboarding_results_export_share_body">Setelah anda menjana satu fail (csv, pdf atau zip), anda boleh berkongsikannya dengan butang Kongsi. Butang Kongsi hanya berkongsi fail yang terakhir dijana</string>
+    <string name="onboarding_help_cd">Papar panduan alu-aluan</string>
 </resources>

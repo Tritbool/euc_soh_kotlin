@@ -113,4 +113,149 @@
     <string name="mosfet_current_nparallel">Rinnakkain: %1$dP</string>
     <string name="analyzing_phase">Analysoidaan</string>
     <string name="calibrating_phase">Kalibroidaan</string>
+
+    <!-- Translations of the info screen, onboarding and import texts -->
+    <string name="analyze_button_mock">Analysoi</string>
+    <string name="info_title">Tietoja EUC SoH:sta</string>
+    <string name="offline_claim">Yksityisyys ensin</string>
+    <string name="offline_claim_exlain">EUC SoH keskittyy tilastojen laskemiseen paikallisesta EUC-lokien jäsennyksestä. Kaikki tapahtuu ja pysyy laitteellasi.</string>
+    <string name="offline_claim_text" formatted="false">EUC SoH toimii 100% offline-tilassa</string>
+    <string name="offline_claim_b1">Ei tiedonkeruuta</string>
+    <string name="offline_claim_b2">Ei verkkovaihtoa</string>
+    <string name="offline_claim_b3">Ei suljettulaatuista ohjelmistoa </string>
+    <string name="offline_claim_b4">Ei kolmansia osapuolia</string>
+    <string name="info_s1_title">Mitä tämä työkalu tekee — eikä tee</string>
+    <string name="info_s1_does">EUC SoH lukee WheelLog- tai EUC World -sovellusten tuottamat CSV-lokit ja seuraa akkupakkisi käyttäytymistä tuhansien kilometrien yli. Pääkysymys: onko pakka yhä vaikeampi saada läpäistyä virralle? Vanha AA-paristo näyttää vielä 1,5 V mutta ei enää sytytä kirkasta LEDiä: vanhetessaan EUC-pakka menettää kykynsä antaa virtaa puhtaasti — jännite putoaa enemmän kuormassa, lämpö nousee. EUC SoH mittaa tätä poikkeamaa ajo kerrallaan ja varoittaa, kun se ylittää merkitsevät kynnykset.</string>
+    <string name="info_s1_does_not_title">Mitä se EI tee:</string>
+    <string name="info_s1_limit1">Se ei ennusta tarkkaa jäljellä olevaa käyttöikää.</string>
+    <string name="info_s1_limit2">Se ei korvaa käytännön mittauksia (oskilloskooppi, ohjattu lataus-/purkasykli tai BMS-diagnostiikkatyökalu — akunhallintajärjestelmä).</string>
+    <string name="info_s1_limit3">Se ei vertaa pyörääsi muiden ajajien pyöriin — jokainen pyörä on oma referenssinsä.</string>
+    <string name="info_s1_limit4">Indikaattorit ovat suhteellisia eivätkä absoluuttisia: korkea R_eq ei tarkoita akun olevan huono sinänsä — vain että se on poikennut omasta aiemmasta perustasostaan. Ja R_eq on edustaja, ei mitattu vastus: se johdetaan siitä, kuinka paljon pakkausjännite vajoo kuormassa, joten lue se indeksinä siitä, kuinka vaikeaa virran läpimeneminen on koko tehokytkennän läpi, ettei ohmeina, jotka voisit tarkistaa multimeterillä.</string>
+    <string name="info_s2_title">Näin toimit tulosten perusteella</string>
+    <string name="info_s2_intro">Hälytykset vertaavat jokaista uutta ajoa saman pyörän historiaan. Sovellus laskee keskiarvon ja tyypillisen hajonnan kaikista aiemmista ajoista ja merkitsee, kuinka kaukana viimeisimmät arvot ovat tästä perustasosta:</string>
+    <string name="info_s2_alarm_danger_label">Vaara — selvän epänormaali</string>
+    <string name="info_s2_alarm_danger_desc">Arvo on kaukana tämän pyörän normaalista alueesta. Vähennä aggressiivista ajoa (kovaa kiihdytystä, ajaminen vähäisellä akulla), tarkista liittimesi ja harkitse ammattimaista tarkastusta ennen pitkää matkaa.</string>
+    <string name="info_s2_alarm_orange_label">Varoitus — varhainen poikkeama</string>
+    <string name="info_s2_alarm_orange_desc">Arvo etääntyy perustasostaan. Mikään ei ole kiireellistä, mutta arvo kannattaa pitää silmällä. Tarkista useammin.</string>
+    <string name="info_s2_alarm_green_label">Normaali — odotetulla alueella</string>
+    <string name="info_s2_alarm_green_desc">Mittarit ovat tämän pyörän historian odotetulla alueella.</string>
+    <string name="info_s2_action">Kun vaarahälytys laukeaa R_eq:llä tai R_batt:illä: vältä ajamista lähes tyhjällä akulla, vältä jatkuvaa kovaa ajoa (jyrkät mäet, raskas kuorma). Käytä trendi- ja CUSUM-kaavioita (tilastollinen algoritmi, joka havaitsee hitaan poikkeaman muodostumisen merkitseväksi) löytääksesi milloin heikkeneminen alkoi.</string>
+    <string name="info_s3_title">Miten sovellus tietää miltä ”normaali” vastus näyttää</string>
+    <string name="info_s3_intro">Jotta sovellus tietää onko mitattu vastus hälyttävä, se tarvitsee referenssin: mitä saman tyypin terve uusi pakka mittaisi? Se arvioi tämän automaattisesti lokiesi korkeimmasta jännitteestä — kennoimallia ei tarvitse syöttää käsin. Korkeampi pakkausjännite tarkoittaa useampia sarjakytkettyjä kennoja, mikä tarkoittaa suurempaa kokonaisvastusta.\n\nTästä enimmäisjännitteestä sovellus päättelee sarjakytkentöjen lukumäärän ja hakee tyypillisen sisäisen vastuksen uuden kemian kennoille (18650- tai 21700-muoto) julkisista datasheeteista.</string>
+    <string name="info_s3_formula">R_pack_nominal = S × r_cell / P\n\nmissä S = kennojen lukumäärä sarjassa, P = rinnakkaishaarojen lukumäärä (määritettävissä, oletus 1)</string>
+    <string name="info_s3_detail">Tämä referenssiarvo toimii absoluuttisena turvaverkkona: vaikka pyöräsi olisi aina mittautunut korkeaksi (tilastollinen perustaso on siis jo siirtynyt), hälytys laukeaa jos R_eq ylittää määritettävän kertoimen uuden pakan odotetusta arvosta (oletus 1,8×). Tämä vangitsee pyörät, jotka olivat jo heikentyneet kun aloit lokitukset.</string>
+    <string name="info_s3_example_title">Esimerkki</string>
+    <string name="info_s3_example">100 V:n pyörässä on tyypillisesti 24S-kennot. Kun r_cell = 80 mΩ (uudet 21700) ja P = 1: R_nominal = 24 × 0,080 / 1 = 1,92 Ω. Mitattu R_eq_median 3,5 Ω olisi ~1,8× nimellisarvo, mikä laukaisisi absoluuttisen hälytyksen.</string>
+    <string name="info_s3_note">P-arvo asetetaan MOSFET-konfigurointivalikossa (kenttä ”N rinnakkaista kennoa”). Se ei vaikuta vastuksen laskentaan — vain R_nominal-hälytyskynnys.</string>
+    <string name="info_s4_title">Keskeiset mittarit ja niiden lukeminen</string>
+    <string name="info_m1_name">R_eq_median (mΩ)</string>
+    <string name="info_m1_desc">Tärkein kuntoluku — edustajaindeksi, ei vastus jonka voisit mitata multimeterillä. Se seuraa kuinka paljon koko tehokytkentä vastustaa virran kulkua ajon aikana — kuin kitka putkessa. Korkeampi = enemmän vastusta = enemmän jännitettä menetetään kuormassa = pienempi turvallisuusvara.\n\nLasketaan ajon kaikkien nopeiden ja kuormittuneiden näytteiden mediaanina.</string>
+    <string name="info_m1_interp">R_eq_median on ensisijainen hälytyksen laukaisija. Se kaappaa heikkenemisen riippumatta alkuperästä — kennot, tehotransistorit (MOSFET) tai johotukset — mutta ei kerro mikä on vialla.\n\nPoikkeaman kohdistamiseksi: nouseva SAG ja R_batt osoittavat kennoihin; nouseva temp_board_max vakaan SAG:n kanssa osoittaa MOSFET-tehoihin. Muut mittarit selittävät mitä R_eq_median tiivistää.</string>
+    <string name="info_m2_name">R_batt_median_25C (mΩ)</string>
+    <string name="info_m2_desc">Vain kennojen vastus — tehotransistorien (MOSFET) ja johotusten osuus vähennettuna. Lämpötilakorjattu 25°C:seen, joten talvi- ja kesäajot ovat vertailukelpoisia.\n\nSaatavilla vain jos olet syöttänyt MOSFET-parametrit asetuksissa. Ilman niitä näytetään R_eq_median_25C — se sisältää koko kytkennän.</string>
+    <string name="info_m2_interp">Hidas kasvu satojen ajojen yli = normaali kennojen vanheneminen. Äkillinen hyppy = mahdollinen kennovika, huono liitin tai BMS-vika (akunhallintajärjestelmä). Vakaa R_eq:n noustessa = kennot ovat kunnossa, katso MOSFET-tehoja tai johotuksia.</string>
+    <string name="info_m3_name">R_mosfet_hot (mΩ)</string>
+    <string name="info_m3_desc">Tehotransistorien (MOSFET) arvioitu vastus niiden käyttölämpötilassa. Laskettu antamastasi datasheetin ohivastusarvosta skaalattuna siihen kuinka paljon vastus kasvaa lämmön myötä. Tämä on kiinteä malli — se ei päivity kun transistorit vanhetessa.</string>
+    <string name="info_m3_interp">Koska R_ds(on)_25°C on malleissa kiinteä vakio, R_mosfet_hot ei seuraa suoraan MOSFET-vanhenemista. Se kaappaa lämpötilan vaihtelun tämän kiinteän perustason ympärillä.\n\nTodellinen MOSFET-heikkeneminen (kasvanut ohivastus oksidin kulumisesta, liitosten väsymisestä jne.) näkyy R_eq_median:n nousuna ajan myötä — ei yksinään R_mosfet_hot:ssa.\n\nMOSFET-vian diagnoottinen tunnusmerkki on: R_eq_median nousee + temp_board_max kasvaa vertailukelpoisissa olosuhteissa + SAG pysyy suhteellisen vakaana (kennot ovat vielä kunnossa). Jos SAG ja R_batt myös nousevat, heikkeneminen on laajempaa.</string>
+    <string name="info_m4_name">sag_95p / sag_max (V)</string>
+    <string name="info_m4_desc">Kuinka paljon jännite putoaa kovassa kuormassa. Kuin jäykän vesipullon puristaminen: vanhetessa pakka joutuu tekemään enemmän työtä saman virran läpimenemiseksi, ja jännite romahtaa enemmän. Mitataan lepojännitteen ja todellisen jännitteen erotuksena suurten kysyntähetkien aikana.</string>
+    <string name="info_m4_interp">Suuri sag pienentää etäisyyttä todellisen jännitteen ja laiteohjelmiston katkaisukyvyn välillä. Erityisen vaarallista vähäisellä akulla tai kylmällä säällä — laiteohjelmisto voi yllättäen katkaista virran kovassa kiihdytyksessä.</string>
+    <string name="info_m5_name">v_min_strong (V)</string>
+    <string name="info_m5_desc">Matalin jännite, jonka pakka saavutti kovan kuorman hetkellä. Mitä lähemmäs tämä tulee laiteohjelmastosi katkaisujännitettä, sitä pienempi turvallisuusvara sinulla on ennen äkillistä virtakatkoa.</string>
+    <string name="info_m5_interp">Pienenevä ajan myötä = turvallisuusvara kutistuu. Arvo, joka laskee alle laiteohjelmastosi katkaisukyvyn, tarkoittaa että äkillinen virtakatto on mahdollinen kovassa kiihdytyksessä.</string>
+    <string name="info_m6_name">temp_board_max (°C)</string>
+    <string name="info_m6_desc">Korkein lämpötila, johon ohjainpiirilevy nousi ajon aikana. Käytetään edustajana tehotransistorien sisäiselle lämpötilalle, jotka käyvät kuumemmiksi kuin piirilevyn pinta mutta joita ei voi mitata suoraan lokeista.</string>
+    <string name="info_m6_interp">Nouseva suuntaus samankaltaisella ajointensiteetillä tarkoittaa että lämpö kertyy nopeammin kuin ennen — merkki heikentyneestä lämmönjohtavuudesta (kuivunut lämpötahna, vanhetessa transistorit). Korkeat jatkuvat lämpötilat nopeuttavat vikatilaa.</string>
+    <string name="info_m7_name">i_95p / i_max (A)</string>
+    <string name="info_m7_desc">Kuinka kovaa pakkaa sähköisesti kuormitetaan. Korkea virta = suuri rasitus sekä kennoille että tehotransistoreille.</string>
+    <string name="info_m7_interp">Hälytykset näissä mittareissa osoittavat epätavallisen aggressiivisia ajoja (korkea kiihdytys, jyrkkä maasto). Korkeat virrat nopeuttavat sekä akun että MOSFET-heikkenemistä.</string>
+    <string name="info_footer">EUC SoH on avoimen lähdekoodin tutkimusohjelmisto. Tulokset ovat vain suuntaa-antavia. Aseta aina turvallisuus etusijalle ja käänny pätevän teknikon puoleen huoltopäätöksissä.</string>
+    <string name="info_m8_name">I_phase2_Int (A²·s/km)</string>
+    <string name="info_m8_desc">Mitta kokonaislämpökuormasta, joka johdetaan tehovaiheen läpi ajossa. Virran kaksinkertaistaminen nelinkertaistaa lämmön (virta²-vaikutus) — joten lyhyt aggressiivinen ajo voi kantaa enemmän lämpökuormaa kuin pitkä rauhallinen. Normalisoitu kilometriä kohti reilua vertailua ajojen välillä.</string>
+    <string name="info_m8_interp">Jokainen piste on yksi ajo. Piikki tarkoittaa että kyseinen ajo oli sähköisesti intensiivinen. Katkoviiva (oikea akseli) kerää yhteen koko lämpöannoksen ajosta 1 tähän päivään — käytä sitä arvioidaksesi pyöräsi kokonaisrasitushistorian.\n\nSaatavilla vain kun lokitussovelluksesi tallentaa vaihevirran (EUC World tai WheelLog, jossa tämä sarake on käytössä).</string>
+    <string name="info_s5_title">Kaavioiden lukeminen: esimerkkejä</string>
+    <string name="info_graph_ok_title">Normaali profiili — vakaa pyörä</string>
+    <string name="info_graph_ok_desc">R_eq_median vaihtelee tasaisen perustason ympärillä tuhansien kilometrien yli. Pisteet pysyvät vihreän ja oranssin kaistan sisällä ilman nousevaa suuntausta. Näältä terve, vakaa pakka näyttää.</string>
+    <string name="info_graph_ko_title">Epänormaali profiili — selvä poikkeama</string>
+    <string name="info_graph_ko_desc">R_eq_median nousee tasaisesti ~0,12 Ω:sta yli 0,40 Ω:seen 27 000 km:ssa, ylittää varoituskaistan ja lopulta vaarakynnyksen. Viimeisimmät ajot nousevat jyrkästi. Tämä on kiihtyvä heikkeneminen — nousun nopeus merkitsee yhtä paljon kuin absoluuttinen arvo.</string>
+    <string name="info_graph_legend_green">Vihreä viiva: −1σ-kaista (keskiarvon alapuolella)</string>
+    <string name="info_graph_legend_orange">Oranssi viiva: +1σ-kynnys (varhainen varoitus)</string>
+    <string name="info_graph_legend_red">Punainen katkoviiva: vaarakynnys (µ + 2σ tai absoluuttinen)</string>
+    <string name="files_open_with">Avaa sovelluksella…</string>
+    <string name="darknessbot_toggle_label">Sisällytä DarknessBot-tiedostot (.dbb)</string>
+    <string name="darknessbot_warning_title">DarknessBot-tiedot — rajoitettu tarkkuus</string>
+    <string name="darknessbot_warning_body">DarknessBot ei erota vaihevirtaa akkuvirrasta. Jos pyöräsi näyttää vaihevirran (erityisesti Gotway/Begode), R_eq- ja R_batt-laskennat ovat fyysisesti virheellisiä.\n\nOta käyttöön vain tutkimiseen — älä käytä oikean akun kunnon diagnosointiin.</string>
+    <string name="darknessbot_warning_confirm">Ota silti käyttöön</string>
+    <string name="darknessbot_warning_cancel">Peruuta</string>
+    <string name="import_archive_button">Tuo arkisto</string>
+    <string name="import_confirm_title">Tuo arkisto</string>
+    <string name="import_confirm_file">Tiedosto: %1$s</string>
+    <string name="import_confirm_wheel_mac">Pyörän MAC: %1$s</string>
+    <string name="import_confirm_file_count">Tiedostoja arkistossa: %1$d</string>
+    <string name="import_confirm_no_manifest">Tämä arkisto ei sisällä kelvollista manifestia. Tätä arkistoa ei ole luonut EUC SoH.</string>
+    <string name="import_confirm_warning">Tuo vain EUC SoH:n luomia arkistoja (tiedostonimen muoto: WheelName_SoH_YYYYMMDD_HHMMSS.zip). Arkiston eheys varmistetaan ennen purkamista.</string>
+    <string name="import_confirm_extract">Pura</string>
+    <string name="import_reading_manifest">Luetaan arkistoa…</string>
+    <string name="import_success_title">Tuonti onnistui</string>
+    <string name="import_success_body">Tuotu pyörä: %1$s</string>
+    <string name="import_error_title">Tuonti epäonnistui</string>
+    <string name="import_error_manifest_missing">Tämä arkisto ei sisällä manifestia. Tätä arkistoa ei ole luonut EUC SoH, tai arkisto on vioittunut.</string>
+    <string name="import_error_hmac_invalid">Arkiston allekirjoitus on virheellinen. Arkistoa on saatettu muokata EUC SoH -sovelluksen ulkopuolella.</string>
+    <string name="import_error_file_corrupted">Yksi tai useampi arkiston tiedosto on vioittunut. SHA-256-tarkistussumma ei täsmää.</string>
+    <string name="info_s6_title">Miten mittarit lasketaan</string>
+    <string name="info_s6_req_title">R_eq — edustaja vastaavasta kuormasta</string>
+    <string name="info_req_proxy_note">R_eq ei ole vastus jonka voisit mitata multimeterillä. Se johdetaan siitä, kuinka paljon pakkausjännite vajoo pyörän vetäessä virtaa, joten se yhdistää kennot, tehotransistorit, johotukset ja liittimet yhdeksi luvuksi — ja se myös liikkuu lämpötilan, lataustilan ja ajotavan mukana. Tämän sovelluksen taustalla oleva artikkeli kutsuu sitä Equivalent Load Proxy (ELP) -nimellä juuri tästä syystä. Käsittele sitä indeksinä jota seuraat omaa historiaasi vasten, ettei absoluuttisena vastuksena ohmeina.</string>
+    <string name="info_s6_req_body">Ohmin laki: jännitehäviö = virta × vastus. Kun pyörä ostaa virtaa, pakkausjännite vajoo alle sen mitä se olisi levossa. Mitä suurempi vajoo samalla virralla, sitä suurempi vastus.\n\nJokaista ajoa varten sovellus valitsee näytteet nopeudella &gt; 20 km/h ja merkitsevästä virrankulutuksesta:\n\nR_eq = (V_idle − V_measured) / |I_battery|\n\nV_idle on paikallinen lepojännite (rekonstruoitu lyhyistä matalan virran hetkistä ajon aikana). R_eq_median on kaikkien näytekohtaisten arvojen mediaani ajon yli.</string>
+    <string name="info_s6_vidle_title">V_idle — paikallinen kuormittamaton jännite</string>
+    <string name="info_s6_vidle_body">Akun lepojännite muuttuu sen purkautuessa (lataustilan vaikutus). Yhden jännitteen käyttäminen ajon alusta toisi virheitä pitkissä ajoissa.\n\nSovellus löytää lyhyet hetket joilla virta on lähellä nollaa (|I| &lt; 3 A vähintään 5 s, ei äkillistä jänniteheilahtelua) ja interpoloi niiden läpi tasaisen käyrän. Tämä antaa paikallisen lepojännitteen jokaiseen ajon hetkeen, seuraten SoC:ta luontevasti ilman eksplisiittistä SoC-mittausta.</string>
+    <string name="info_s6_mosfet_title">R_mosfet ja R_batt — vastuksen jakaminen</string>
+    <string name="info_s6_mosfet_body">R_eq_median lasketaan aina. Sen jälkeen se normalisoidaan 25°C:seen Arrheniuksen kautta, jolloin saadaan reqMedian25C — lämpötilakorjattu edustaja koko kytkennän vastaavasta kuormasta (kennot + MOSFET + johotukset).\n\nR_batt (akun vastus eristettynä muusta) lasketaan vain jos MOSFET-parametrit on määritetty:\nR_mosfet(T) = R_ds(on)_25°C × (1 + α × (T − 25)) + R_wiring\nR_batt = max(0, R_eq_median − R_mosfet(T_board))\nR_batt_median_25C = Arrhenius-korjaus arvolle R_batt\n\nIlman MOSFET-konfiguraatiota R_batt ja R_batt_median_25C eivät näy. Koodi ei oleta R_eq ≈ R_batt — se ei yksinkertaisesti yritä jakaa niitä.</string>
+    <string name="info_s6_arrhenius_title">Lämpötilakorjaus 25°C:seen</string>
+    <string name="info_s6_arrhenius_body">Kylmä akku mittaa korkeamman sisäisen vastuksen kuin lämmin — jopa ihanteellisessa kunnossa. Jotta ajot olisivat vertailukelpoisia vuodenaikojen yli, R_batt korjataan vertailulämpötilaan 25°C.\n\nKorjaus käyttää Arrheniuksen yhtälöä (standardi kemiallinen malli siitä miten nopeudet — ja vastus — muuttuvat lämpötilan myötä):\n\nR_25°C = R_measured / exp((Ea/R_gas) × (1/T_meas − 1/298.15))\n\nEa (aktivaatioenergia) on oletuksena 20 kJ/mol, tyypillinen Li-ion-akuille. Jos lokisi kattavat vähintään 5 °C lämpötilan muutoksen, sovellus voi kalibroida Ea:n automaattisesti oman ajohistoriasi perusteella.</string>
+    <string name="info_s6_i2int_title">I_phase2_Int — lämpöannos</string>
+    <string name="info_s6_i2int_body">Tämä mittari integroi vaihevirran neliön ajon ajan yli:\n\nI²_int = (∫ I_phase² dt) / T_ride\n\nIntegraali lasketaan puolisuunnikassäännöllä käyttäen todellisia aikaleimoja kun ne ovat saatavilla, tai varapituudella 0,1 s. Virran korottaminen toiseen potenssiin tekee siitä Joulen lämmön suuntaisen — virran kaksinkertaistaminen nelinkertaistaa lämmön. Normalisointi ajon ajan suhteen tekee pitkät rauhalliset ja lyhyet aggressiiviset ajot vertailukelpoisiksi ajotasolla.\n\nKaavio näyttää sekä annoksen ajoa kohti (vasen akseli) että kumulatiivisen summan ajosta 1 N:ään (oikea akseli, harmaa katkoviiva).\n\nI_phase2_Int on saatavilla vain kun lokerisi tallentaa vaihevirran (EUC World tai WheelLog, jossa tämä sarake on käytössä).</string>
+    <string name="info_expand_label">Tekniset tiedot</string>
+    <string name="info_collapse_label">Piilota tiedot</string>
+    <string name="info_s3_tech">R_pack_nominal = S × r_cell / P\n\nS = kennojen lukumäärä sarjassa (johdettu pakkausjännitteen enimmäisarvosta)\nP = rinnakkaisten kennohaarojen lukumäärä (määritettävissä, oletus 1)\nr_cell = uuden kennon tyypillinen sisäinen DC-vastus havaitulle kemialle\n\nP-arvo asetetaan MOSFET-konfigurointivalikossa. Se ei vaikuta vastuksen laskentaan — vain R_nominal-hälytyskynnyksen kertoimeen.</string>
+    <string name="info_m3_tech">R_mosfet_hot = R_ds(on)_25°C × (1 + α × (T_board − 25)) + R_wiring\n\nR_ds(on)_25°C = ohivastus MOSFET-datasheetista (syötetään asetuksissa)\nα = lineaarinen lämpökerron (oletus 0,007 /°C pii-MOSFETeille)\nR_wiring = arvio johotusten vastuksesta (määritettävissä)\n\nKoska R_ds(on)_25°C on vakio, R_mosfet_hot ei seuraa transistorien vanhenemista. Todellinen heikkeneminen näkyy R_eq_median:n nousuna kun R_mosfet_hot pysyy vakaana.</string>
+    <string name="info_s6_mosfet_tech">R_eq_median lasketaan aina. Se normalisoidaan 25°C:seen Arrheniuksen kautta, jolloin saadaan R_eq_median_25C.\n\nKun MOSFET-parametrit on määritetty:\n  R_mosfet(T) = R_ds(on)_25°C × (1 + α × (T − 25)) + R_wiring\n  R_batt = max(0, R_eq_median − R_mosfet(T_board))\n  R_batt_median_25C = Arrhenius-korjaus arvolle R_batt\n\nIlman MOSFET-konfiguraatiota R_batt ja R_batt_median_25C eivät lasketa — koodi ei oleta R_eq ≈ R_batt.</string>
+    <string name="info_s6_i2int_tech">I²_int = (∫ I_phase² dt) / T_ride\n\nIntegraali lasketaan puolisuunnikassäännöllä käyttäen todellisia aikaleimoja kun ne ovat saatavilla, tai varapituudella 0,1 s. Virran korottaminen toiseen potenssiin tekee mittarista Joulen lämmön suuntaisen (P = R·I²). Normalisointi ajon ajan suhteen tekee pitkät rauhalliset ajot vertailukelpoisiksi lyhyiden aggressiivisten ajojen kanssa ajotasolla.\n\nKaavio näyttää sekä annoksen ajoa kohti (vasen akseli) että kumulatiivisen summan ajosta 1 N:ään (oikea akseli, harmaa katkoviiva).</string>
+    <string name="import_warn_title">Tuo EUC SoH -arkisto</string>
+    <string name="import_warn_body">Vain EUC SoH -sovelluksella vietyjä arkistoja voidaan tuoda. Arkisto varmistetaan ennen purkamista — mikä tahansa arkisto joka ei läpäise varmistusta hylätään.</string>
+    <string name="import_warn_filename_example">WheelName_SoH_YYYYMMDD_HHMMSS.zip</string>
+    <string name="import_warn_continue">Valitse arkisto</string>
+    <string name="import_extracting_title">Puretaan arkistoa…</string>
+    <string name="onboarding_next">Seuraava</string>
+    <string name="onboarding_prev">Takaisin</string>
+    <string name="onboarding_finish">Valmis</string>
+    <string name="onboarding_skip">Ohita</string>
+    <string name="onboarding_welcome_title">Tervetuloa EUC SoH Analyzeriin</string>
+    <string name="onboarding_welcome_body">Tämä sovellus analysoi EUC-ajo-lokejasi seuratakseen akun ja tehoelektroniikan kuntoa ajan myötä.\nKäydään nopeasti läpi tärkeimmät ominaisuudet.</string>
+    <string name="onboarding_scan_title">Skannaa lokisi</string>
+    <string name="onboarding_scan_body">Päivitä hakeaksesi WheelLog-, EUC World- ja DarknessBot-lokitiedostot laitteestasi.\nHavaitut pyörät näkyvät alla olevassa listassa.</string>
+    <string name="onboarding_info_title">Lue tietojen osio</string>
+    <string name="onboarding_info_body">Lue tietojen osio ymmärtääksesi miten sovellus toimii ja mitä se täsmälleen laskee.</string>
+    <string name="onboarding_darknessbot_title">DarknessBot-kytkin</string>
+    <string name="onboarding_darknessbot_body">Ota tämä kytkin käyttöön sisällyttääksesi DarknessBot-tiedostot (.dbb) analyysiin.\nHuom: DarknessBot-tiedoissa on rajoitettu tarkkuus tietyillä pyörämerkeillä.</string>
+    <string name="onboarding_import_title">Tuo EUC SoH -arkisto</string>
+    <string name="onboarding_import_body">Valitse EUC SoH -arkisto tuodaksesi tiedot puhelimeen ja liittääksesi pyörän historian analyysiin</string>
+    <string name="onboarding_analyze_title">Analysoi pyörä</string>
+    <string name="onboarding_analyze_body">Valitse pyörä listasta ja napauta Analysoi-painiketta käynnistääksesi SoH-analyysin. Tulokset näkyvät kun käsittely on valmis.</string>
+    <string name="onboarding_export_title">Vie tuloksesi</string>
+    <string name="onboarding_export_body">Analyysin jälkeen voit viedä tulokset PDF-, CSV- tai täyden ZIP-arkistona tulosnäkymästä.</string>
+    <string name="onboarding_results_welcome_title">Tulosten yleiskatsaus</string>
+    <string name="onboarding_results_welcome_body">Tämä näkymä näyttää valitun pyörän SoH-mittarit.\nVoit katsoa yksityiskohtaiset tiedot, kaaviot ja viedä raportteja.</string>
+    <string name="onboarding_results_files_title">Tiedostotiedot</string>
+    <string name="onboarding_results_files_body">Napauta tiedostopainiketta nähdäksesi lokitiedostot joita käytettiin tai hylättiin analyysiin.</string>
+    <string name="onboarding_results_charts_title">Kaaviot</string>
+    <string name="onboarding_results_charts_body">Napauta Kaaviot-painiketta nähdäksesi Gauss-, Trendi-, CUSUM- ja Katkoskaaviot pyöräsi mittareista.</string>
+    <string name="onboarding_results_export_pdf_title">Vie PDF</string>
+    <string name="onboarding_results_export_pdf_body">Napauta PDF-kuvaketta viedäksesi PDF:n yksityiskohtaisista analyysituloksista mukaan lukien tiedot ja kaikki kaaviokuvat.</string>
+    <string name="onboarding_results_export_csv_title">Vie CSV</string>
+    <string name="onboarding_results_export_csv_body">Napauta CSV-kuvaketta viedäksesi CSV:n analyysin yhteenveto.</string>
+    <string name="onboarding_results_export_archive_title">Vie arkisto</string>
+    <string name="onboarding_results_export_archive_body">Napauta arkistokuvaketta viedäksesi ZIP:n PDF-raportilla, CSV-tiedoilla ja kaikilla kaaviokuvilla.</string>
+    <string name="onboarding_results_export_share_title">Jaa tulokset</string>
+    <string name="onboarding_results_export_share_body">Kun olet generoinut tiedoston (csv, pdf tai zip), voit jakaa sen Jaa-painikkeella. Jaa-painike jakaa vain viimeksi generoidun tiedoston</string>
+    <string name="onboarding_help_cd">Näytä tervetulonisivut</string>
 </resources>

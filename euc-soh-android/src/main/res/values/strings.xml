@@ -126,7 +126,7 @@
 
     <string name="offline_claim">Privacy first</string>
     <string name="offline_claim_exlain">EUC SoH focuses on computing statistics from local euc logs parsing. Everything happens and stays on your device.</string>
-    <string name="offline_claim_text">EUC SoH works 100% offline</string>
+    <string name="offline_claim_text" formatted="false">EUC SoH works 100% offline</string>
     <string name="offline_claim_b1">No data collection</string>
     <string name="offline_claim_b2">No network exchange</string>
     <string name="offline_claim_b3">No closed source software </string>

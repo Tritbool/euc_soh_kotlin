@@ -250,7 +250,7 @@
     <string name="darknessbot_warning_confirm">Oui, activer</string>
     <string name="offline_claim">La confidentialité avant tout</string>
     <string name="offline_claim_exlain">EUC SoH se concentre sur le calcul de statistiques à partir de l\'analyse des journaux Euc locaux. Tout se passe et reste sur votre appareil.</string>
-    <string name="offline_claim_text">EUC SoH est un logiciel 100% déconnecté</string>
+    <string name="offline_claim_text" formatted="false">EUC SoH est un logiciel 100% déconnecté</string>
     <string name="offline_claim_b1">Pas de collecte de données</string>
     <string name="offline_claim_b2">Aucun échange réseau</string>
 

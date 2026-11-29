@@ -113,4 +113,149 @@
     <string name="mosfet_current_nparallel">Parallellt: %1$dP</string>
     <string name="analyzing_phase">Analyserar</string>
     <string name="calibrating_phase">Kalibrerar</string>
+
+    <!-- Translations of the info screen, onboarding and import texts -->
+    <string name="analyze_button_mock">Analysera</string>
+    <string name="info_title">Om EUC SoH</string>
+    <string name="offline_claim">Integritet först</string>
+    <string name="offline_claim_exlain">EUC SoH fokuserar på att beräkna statistik från lokal tolkning av EUC-loggar. Allt sker och stannar på din enhet.</string>
+    <string name="offline_claim_text" formatted="false">EUC SoH fungerar 100% offline</string>
+    <string name="offline_claim_b1">Ingen datainsamling</string>
+    <string name="offline_claim_b2">Inget nätverksutbyte</string>
+    <string name="offline_claim_b3">Ingen proprietär programvara </string>
+    <string name="offline_claim_b4">Inga tredje parter</string>
+    <string name="info_s1_title">Vad det här verktyget gör — och inte gör</string>
+    <string name="info_s1_does">EUC SoH läser CSV-loggarna som skapas av WheelLog eller EUC World och följer hur ditt batteripaket beter sig över tusentals kilometer. Huvudfrågan: blir det allt svårare för paketet att släppa igenom ström? Som ett gammalt AA-batteri som fortfarande visar 1,5 V men inte längre kan tända en stark LED, tappar ett åldrande EUC-paket förmågan att leverera ström rent — spänningen sjunker mer under belastning, värmen stiger. EUC SoH mäter den där driftningen tur efter tur och varnar när den passerar meningsfulla trösklar.</string>
+    <string name="info_s1_does_not_title">Vad det INTE gör:</string>
+    <string name="info_s1_limit1">Det förutsäger inte en exakt återstående livslängd.</string>
+    <string name="info_s1_limit2">Det ersätter inte praktiska mätningar (oscilloskop, kontrollerad laddnings-/urladdningscykel eller ett diagnostverktyg för BMS — batteristyrsystem).</string>
+    <string name="info_s1_limit3">Det jämför inte ditt hjul med andra ryttares — varje hjul är sin egen referens.</string>
+    <string name="info_s1_limit4">Indikatorerna är relativa, inte absoluta: ett högt R_eq betyder inte att batteriet är dåligt i sig — bara att det har drivit från sin egen tidigare baslinje. Och R_eq är en proxy, inte ett målt motstånd: det härleds från hur mycket paketspänningen dyker under belastning, så läs det som ett index över hur svårt det är att driva ström genom hela effektkretsen, inte som ohm du kunde kontrollera med en multimeter.</string>
+    <string name="info_s2_title">Hur du agerar på resultaten</string>
+    <string name="info_s2_intro">Larm jämför varje ny tur med historiken för just det hjulet. Appen beräknar ett medelvärde och en typisk spridning från alla tidigare turer och flaggar hur långt de senaste värdena ligger från den baslinjen:</string>
+    <string name="info_s2_alarm_danger_label">Fara — uppenbart onormalt</string>
+    <string name="info_s2_alarm_danger_desc">Värdet ligger långt utanför det normala intervallet för detta hjul. Minska aggressiv körning (hård acceleration, körning med lågt batteri), kontrollera dina kontakter och överväg en professionell inspektion innan längre resor.</string>
+    <string name="info_s2_alarm_orange_label">Varning — tidig drift</string>
+    <string name="info_s2_alarm_orange_desc">Värdet driver bort från sin baslinje. Inget akut, men värt att hålla ögonen på. Kontrollera oftare.</string>
+    <string name="info_s2_alarm_green_label">Normalt — inom förväntat intervall</string>
+    <string name="info_s2_alarm_green_desc">Mätvärden inom det förväntade intervallet för detta hjuls historik.</string>
+    <string name="info_s2_action">När ett farolarm utlöses på R_eq eller R_batt: undvik att köra med nästan tomt batteri, undvik ihållande hård körning (branta backar, tung last). Använd trend- och CUSUM-diagrammen (en statistisk algoritm som upptäcker när en långsam drift blir signifikant) för att hitta när försämringen började.</string>
+    <string name="info_s3_title">Hur appen vet hur ”normalt” motstånd ser ut</string>
+    <string name="info_s3_intro">För att veta om ditt uppmätta motstånd är alarmkrävande behöver appen en referens: vad skulle ett friskt nytt paket av samma typ mäta? Den uppskattar detta automatiskt från den högsta spänning som syns i dina loggar — du behöver inte ange cellmodellen manuellt. Högre paketspänning innebär fler celler i serie, vilket innebär högre totalt motstånd.\n\nFrån den högsta spänningen härleder appen antalet celler i serie och slår upp ett typiskt inre motstånd för nya celler av den kemin (18650- eller 21700-format) från publika datablad.</string>
+    <string name="info_s3_formula">R_pack_nominal = S × r_cell / P\n\ndär S = antal celler i serie, P = antal parallella grenar (konfigurerbart, standard 1)</string>
+    <string name="info_s3_detail">Det här referensvärdet fungerar som ett absolut skydsnät: även om ditt hjul alltid har mätt högt (så att den statistiska baslinjen redan är förskjuten) utlöses ett larm om R_eq överstiger en konfigurerbar multipel av det förväntade värdet för ett nytt paket (standard 1,8×). Detta fångar hjul som redan var försämrade när du började logga.</string>
+    <string name="info_s3_example_title">Exempel</string>
+    <string name="info_s3_example">Ett 100 V-hjul har vanligtvis 24S-celler. Med r_cell = 80 mΩ (färska 21700) och P = 1: R_nominal = 24 × 0,080 / 1 = 1,92 Ω. Ett uppmätt R_eq_median på 3,5 Ω vore ~1,8× det nominella, vilket utlöser det absoluta larmet.</string>
+    <string name="info_s3_note">P-värdet ställs in i MOSFET-konfigurationsdialogen (fältet ”N parallella celler”). Det påverkar inte motståndsberäkningen — bara larmtröskeln R_nominal.</string>
+    <string name="info_s4_title">Viktiga mätvärden och hur du läser dem</string>
+    <string name="info_m1_name">R_eq_median (mΩ)</string>
+    <string name="info_m1_desc">Huvudsiffran för hälsa — ett proxyindex, inte ett motstånd du kunde mäta med en multimeter. Den följer hur mycket hela effektkretsen sätter sig emot strömmen under en tur — som friktion i ett rör. Högre = mer motstånd = mer spänning förlorad under belastning = mindre säkerhetsmarginal.\n\nBeräknas som medianen av alla prover med hög hastighet och hög belastning i en tur.</string>
+    <string name="info_m1_interp">R_eq_median är den främsta larmutlösaren. Den fångar försämring oavsett ursprung — celler, effekttransistorer (MOSFET) eller ledningar — men säger inte vad som håller på att gå sönder.\n\nFör att tillskriva driftningen: stigande SAG och R_batt pekar på cellerna; stigande temp_board_max med stabilt SAG pekar på MOSFET:erna. De andra mätvärdena förklarar det som R_eq_median sammanfattar.</string>
+    <string name="info_m2_name">R_batt_median_25C (mΩ)</string>
+    <string name="info_m2_desc">Motståndet i enbart cellerna — med bidraget från effekttransistorerna (MOSFET) och ledningarna borträknat. Temperaturskorrigerat till 25°C så att vinter- och sommarturerna går att jämföra.\n\nEndast tillgängligt om du har angett MOSFET-parametrar i inställningarna. Utan dem visas R_eq_median_25C i stället — det omfattar hela kretsen.</string>
+    <string name="info_m2_interp">Långsam ökning över hundratals turer = normalt cellåldrande. Plötsligt hopp = möjlig celldefekt, dålig kontakt eller BMS-fel (batteristyrsystem). Platt medan R_eq stiger = cellerna är okej, titta på MOSFET:erna eller ledningarna.</string>
+    <string name="info_m3_name">R_mosfet_hot (mΩ)</string>
+    <string name="info_m3_desc">Uppskattat motstånd för effekttransistorerna (MOSFET) vid deras arbetstemperatur. Beräknat från databladets on-resistance som du angett, skalat med hur mycket motståndet ökar med värmen. Detta är en fast modell — den uppdateras inte när transistorerna åldras.</string>
+    <string name="info_m3_interp">Eftersom R_ds(on)_25°C är en fast konstant i modellen följer inte R_mosfet_hot direkt MOSFET-åldrande. Det den fångar är den termiska variationen kring den fasta baslinjen.\n\nVerklig MOSFET-försämring (ökat on-motstånd på grund av oxidslitage, bandtrötthet m.m.) kommer att synas som stigande R_eq_median över tid — inte i R_mosfet_hot ensam.\n\nDen diagnostiska signaturen för MOSFET-fel är: R_eq_median stigande + temp_board_max ökande vid jämförbara effektförhållanden + SAG förblir relativt stabilt (cellerna är fortfarande friska). Om SAG och R_batt också stiger är försämringen mer omfattande.</string>
+    <string name="info_m4_name">sag_95p / sag_max (V)</string>
+    <string name="info_m4_desc">Hur mycket spänningen faller under hård belastning. Som att klämma en styv vattenflaska: ett åldrande paket måste arbeta hårdare för att driva samma ström, och spänningen kollapsar mer. Mäts som gapet mellan vilospänning och faktisk spänning under ögonblick av hög efterfrågan.</string>
+    <string name="info_m4_interp">Stort sag krymper gapet mellan faktisk spänning och firmwarens frånslagsnivå. Särskilt farligt vid lågt batteri eller kallt väder — firmen kan oväntat stänga av strömmen vid hård acceleration.</string>
+    <string name="info_m5_name">v_min_strong (V)</string>
+    <string name="info_m5_desc">Den lägsta spänning paketet nådde under ett ögonblick av hård belastning. Ju närmare detta kommer firmwarens frånslagsspänning, desto mindre marginal har du innan ett plötsligt strömavbrott.</string>
+    <string name="info_m5_interp">Minkande över tid = säkerhetsmarginalen krymper. Ett värde som sjunker under firmwarens frånslagsnivå betyder att ett plötsligt strömavbrott är möjligt vid hård acceleration.</string>
+    <string name="info_m6_name">temp_board_max (°C)</string>
+    <string name="info_m6_desc">Den högsta temperatur styrkortet nådde under en tur. Används som proxy för temperaturen inuti effekttransistorerna, som går varmare än kortets yta men inte kan mätas direkt från loggarna.</string>
+    <string name="info_m6_interp">En uppåtgående trend vid liknande körintensitet betyder att värmen byggs upp snabbare än förut — ett tecken på försämrad värmeledningsförmåga (uttorkad värmeledningspasta, åldrande transistorer). Höga ihållande temperaturer påskyndar fel.</string>
+    <string name="info_m7_name">i_95p / i_max (A)</string>
+    <string name="info_m7_desc">Hur hårt paketet drivs elektriskt. Hög ström = hög påfrestning på både cellerna och effekttransistorerna.</string>
+    <string name="info_m7_interp">Larm på dessa mätvärden indikerar ovanligt aggressiva körpass (hög acceleration, brant terräng). Höga strömmar påskyndar både batteri- och MOSFET-försämring.</string>
+    <string name="info_footer">EUC SoH är öppen källkods-forskningsprogramvara. Resultaten är endast vägledande. Prioritera alltid säkerhet och rådfråga en kvalificerad tekniker vid underhållsbeslut.</string>
+    <string name="info_m8_name">I_phase2_Int (A²·s/km)</string>
+    <string name="info_m8_desc">Ett mått på den totala värmebelastning som skickas genom effektdonet per tur. Att fördubbla strömmen fyrdubblar värmen (ström²-effekten) — så ett kort aggressivt pass kan bära mer termisk börda än ett långt lugnt. Normaliserat per kilometer för rättvis jämförelse mellan turer.</string>
+    <string name="info_m8_interp">Varje punkt är en tur. En topp betyder att passet var elektriskt intensivt. Den streckade linjen (höger axel) ackumulerar den totala termiska dosen från tur 1 till idag — använd den för att bedöma hjulets totala påfrestningshistorik.\n\nEndast tillgängligt när din loggapp registrerar fasström (EUC World eller WheelLog med den kolumnen aktiverad).</string>
+    <string name="info_s5_title">Läsa diagrammen: exempel</string>
+    <string name="info_graph_ok_title">Normal profil — stabilt hjul</string>
+    <string name="info_graph_ok_desc">R_eq_median fluktuerar kring en plan baslinje över tusentals kilometer. Punkterna stannar inom det grön-orange bandet utan någon uppåtgående trend. Så ser ett friskt, stabilt paket ut.</string>
+    <string name="info_graph_ko_title">Onormal profil — tydlig drift</string>
+    <string name="info_graph_ko_desc">R_eq_median stiger stadigt från ~0,12 Ω till över 0,40 Ω över 27 000 km, korsar varningsbandet och till slut farotröskeln. De senaste passen skjuter brant. Detta är påskyndad försämring — klätterhastigheten spelar lika stor roll som det absoluta värdet.</string>
+    <string name="info_graph_legend_green">Grön linje: −1σ-band (under medelvärdet)</string>
+    <string name="info_graph_legend_orange">Orange linje: +1σ-tröskel (tidig varning)</string>
+    <string name="info_graph_legend_red">Röd streckad linje: farotröskel (µ + 2σ eller absolut)</string>
+    <string name="files_open_with">Öppna med…</string>
+    <string name="darknessbot_toggle_label">Inkludera DarknessBot-filer (.dbb)</string>
+    <string name="darknessbot_warning_title">DarknessBot-data — begränsad noggrannhet</string>
+    <string name="darknessbot_warning_body">DarknessBot skiljer inte på fasström och batteriström. Om ditt hjul exponerar fasström (särskilt Gotway/Begode) kommer beräkningarna av R_eq och R_batt att vara fysiskt felaktiga.\n\nAktivera endast för utforskning — använd det inte för att diagnostisera verkligt batterihälsotillstånd.</string>
+    <string name="darknessbot_warning_confirm">Aktivera ändå</string>
+    <string name="darknessbot_warning_cancel">Avbryt</string>
+    <string name="import_archive_button">Importera arkiv</string>
+    <string name="import_confirm_title">Importera arkiv</string>
+    <string name="import_confirm_file">Fil: %1$s</string>
+    <string name="import_confirm_wheel_mac">Hjul-MAC: %1$s</string>
+    <string name="import_confirm_file_count">Filer i arkivet: %1$d</string>
+    <string name="import_confirm_no_manifest">Det här arkivet innehåller inget giltigt manifest. Det skapades inte av EUC SoH.</string>
+    <string name="import_confirm_warning">Importera endast arkiv skapade av EUC SoH (filnamnsformat: WheelName_SoH_YYYYMMDD_HHMMSS.zip). Arkivets integritet kommer att verifieras innan uppackning.</string>
+    <string name="import_confirm_extract">Packa upp</string>
+    <string name="import_reading_manifest">Läser arkiv…</string>
+    <string name="import_success_title">Import lyckades</string>
+    <string name="import_success_body">Importerat hjul: %1$s</string>
+    <string name="import_error_title">Import misslyckades</string>
+    <string name="import_error_manifest_missing">Det här arkivet innehåller inget manifest. Det skapades inte av EUC SoH eller så är arkivet skadat.</string>
+    <string name="import_error_hmac_invalid">Arkivets signatur är ogiltig. Arkivet kan ha modifierats utanför EUC SoH.</string>
+    <string name="import_error_file_corrupted">En eller flera filer i arkivet är skadade. SHA-256-kontrollsumman stämmer inte.</string>
+    <string name="info_s6_title">Hur mätvärdena beräknas</string>
+    <string name="info_s6_req_title">R_eq — proxy för ekvivalent belastning</string>
+    <string name="info_req_proxy_note">R_eq är inte ett motstånd du kunde mäta med en multimeter. Det härleds från hur mycket paketspänningen dyker medan hjulet drar ström, så det slår ihop cellerna, effekttransistorerna, ledningarna och kontakterna till ett enda tal — och det rör sig också med temperatur, laddningstillstånd och hur hårt du körde. Artikeln den här appen bygger på kallar det Equivalent Load Proxy (ELP) av just denna anledning. Behandla det som ett index du följer mot din egen historik, inte som ett absolut motstånd i ohm.</string>
+    <string name="info_s6_req_body">Ohms lag: spänningsfall = ström × motstånd. När hjulet drar ström dyker paketspänningen under vad den skulle vara i vila. Ju större dyket för samma ström, desto högre motstånd.\n\nFör varje tur väljer appen prover vid hastighet &gt; 20 km/h med meningsfull strömförbrukning:\n\nR_eq = (V_idle − V_measured) / |I_battery|\n\nV_idle är den lokala vilospänningen (rekonstruerad från korta ögonblick av låg ström under turen). R_eq_median är medianen av alla per-prov-värden över turen.</string>
+    <string name="info_s6_vidle_title">V_idle — lokal spänning utan belastning</string>
+    <string name="info_s6_vidle_body">Ett batteris vilospänning ändras när det urladdas (laddningstillståndseffekt). Att använda en enda spänning från början av en tur skulle införa fel över långa pass.\n\nAppen hittar korta ögonblick där strömmen är nära noll (|I| &lt; 3 A i minst 5 s, ingen abrupt spänningsförändring) och interpolerar en jämn kurva genom dem. Detta ger en lokal vilospänning för varje ögonblick av turen och följer SoC naturligt utan en explicit SoC-mätning.</string>
+    <string name="info_s6_mosfet_title">R_mosfet och R_batt — att dela upp motståndet</string>
+    <string name="info_s6_mosfet_body">R_eq_median beräknas alltid. Därefter normaliseras det till 25°C via Arrhenius, vilket ger reqMedian25C — den temperaturskorrigerade proxyn för ekvivalent belastning för hela kretsen (celler + MOSFET + ledningar).\n\nR_batt (batterimotståndet isolerat från resten) beräknas endast om MOSFET-parametrar är konfigurerade:\nR_mosfet(T) = R_ds(on)_25°C × (1 + α × (T − 25)) + R_wiring\nR_batt = max(0, R_eq_median − R_mosfet(T_board))\nR_batt_median_25C = Arrhenius-korrigering av R_batt\n\nUtan MOSFET-konfiguration visas inte R_batt och R_batt_median_25C. Koden antar inte R_eq ≈ R_batt — den försöker helt enkelt inte dela upp dem.</string>
+    <string name="info_s6_arrhenius_title">Temperaturkorrigering till 25°C</string>
+    <string name="info_s6_arrhenius_body">Ett kallt batteri mäter högre inre motstånd än ett varmt — även i idealiskt skick. För att turer ska går att jämföra mellan årstider korrigeras R_batt till referenstemperaturen 25°C.\n\nKorrigeringen använder Arrhenius ekvation (en standardkemisk modell för hur hastigheter — och motstånd — förändras med temperaturen):\n\nR_25°C = R_measured / exp((Ea/R_gas) × (1/T_meas − 1/298.15))\n\nEa (aktiveringsenergin) är standard 20 kJ/mol, typiskt för Li-jon. Om dina loggar omfattar minst 5 °C temperaturförändring kan appen kalibrera Ea automatiskt från din egen körhistorik.</string>
+    <string name="info_s6_i2int_title">I_phase2_Int — termisk dos</string>
+    <string name="info_s6_i2int_body">Detta mätvärde integrerar kvadraten på fasströmmen över turens tid:\n\nI²_int = (∫ I_phase² dt) / T_ride\n\nIntegralen beräknas med trapetsregeln med användning av de faktiska tidsstämplarna när de finns tillgängliga, eller med en reservstegstorlek på 0,1 s. Att upphöja strömmen till kvadrat gör den proportionell mot Joule-värme — att fördubbla strömmen fyrdubblar värmen. Normalisering per turtid gör långa lugna och korta aggressiva turer jämförbara på turnivå.\n\nDiagrammet visar både dosen per tur (vänster axel) och den kumulativa summan från tur 1 till N (höger axel, grå streckad linje).\n\nI_phase2_Int är endast tillgängligt när din loggare sparar fasström (EUC World eller WheelLog med den kolumnen aktiverad).</string>
+    <string name="info_expand_label">Tekniska detaljer</string>
+    <string name="info_collapse_label">Dölj detaljer</string>
+    <string name="info_s3_tech">R_pack_nominal = S × r_cell / P\n\nS = antal celler i serie (härlett från högsta paketspänning)\nP = antal parallella cellgrenar (konfigurerbart, standard 1)\nr_cell = typiskt inre DC-motstånd för en ny cell av den identifierade kemin\n\nP-värdet ställs in i MOSFET-konfigurationsdialogen. Det påverkar inte motståndsberäkningen — bara multipeln av larmtröskeln R_nominal.</string>
+    <string name="info_m3_tech">R_mosfet_hot = R_ds(on)_25°C × (1 + α × (T_board − 25)) + R_wiring\n\nR_ds(on)_25°C = on-motstånd från MOSFET-databladet (anges i inställningarna)\nα = linjär termisk koefficient (standard 0,007 /°C för kisel-MOSFET)\nR_wiring = uppskattning av ledningsmotstånd (konfigurerbart)\n\nEftersom R_ds(on)_25°C är en konstant följer inte R_mosfet_hot transistoråldrande. Verklig försämring syns som stigande R_eq_median medan R_mosfet_hot förblir plant.</string>
+    <string name="info_s6_mosfet_tech">R_eq_median beräknas alltid. Normaliseras till 25°C via Arrhenius, vilket ger R_eq_median_25C.\n\nNär MOSFET-parametrar är konfigurerade:\n  R_mosfet(T) = R_ds(on)_25°C × (1 + α × (T − 25)) + R_wiring\n  R_batt = max(0, R_eq_median − R_mosfet(T_board))\n  R_batt_median_25C = Arrhenius-korrigering av R_batt\n\nUtan MOSFET-konfiguration beräknas inte R_batt och R_batt_median_25C — koden antar inte R_eq ≈ R_batt.</string>
+    <string name="info_s6_i2int_tech">I²_int = (∫ I_phase² dt) / T_ride\n\nIntegralen beräknas med trapetsregeln med användning av de faktiska tidsstämplarna när de finns tillgängliga, eller med en reservstegstorlek på 0,1 s. Att upphöja strömmen till kvadrat gör mätvärdet proportionellt mot Joule-värme (P = R·I²). Normalisering per turtid gör långa lugna turer jämförbara med korta aggressiva på turnivå.\n\nDiagrammet visar både dosen per tur (vänster axel) och den kumulativa summan från tur 1 till N (höger axel, grå streckad linje).</string>
+    <string name="import_warn_title">Importera EUC SoH-arkiv</string>
+    <string name="import_warn_body">Endast arkiv exporterade av EUC SoH kan importeras. Arkivet kommer att verifieras innan uppackning — vilket arkiv som helst som inte klarar verifieringen avvisas.</string>
+    <string name="import_warn_filename_example">WheelName_SoH_YYYYMMDD_HHMMSS.zip</string>
+    <string name="import_warn_continue">Välj arkiv</string>
+    <string name="import_extracting_title">Packar upp arkiv…</string>
+    <string name="onboarding_next">Nästa</string>
+    <string name="onboarding_prev">Tillbaka</string>
+    <string name="onboarding_finish">Slutför</string>
+    <string name="onboarding_skip">Hoppa över</string>
+    <string name="onboarding_welcome_title">Välkommen till EUC SoH Analyzer</string>
+    <string name="onboarding_welcome_body">Den här appen analyserar dina EUC-körloggar för att följa batteriets och effektelektronikens hälsa över tid.\nLåt oss göra en snabb genomgång av de viktigaste funktionerna.</string>
+    <string name="onboarding_scan_title">Skanna dina loggar</string>
+    <string name="onboarding_scan_body">Tryck på Uppdatera för att söka efter WheelLog-, EUC World- och DarknessBot-loggfiler på enheten.\nUpptäckta hjul visas i listan nedan.</string>
+    <string name="onboarding_info_title">Läs informationsavsnittet</string>
+    <string name="onboarding_info_body">Läs informationsavsnittet för att förstå hur appen fungerar och vad den faktiskt beräknar.</string>
+    <string name="onboarding_darknessbot_title">DarknessBot-omkopplare</string>
+    <string name="onboarding_darknessbot_body">Aktivera denna omkopplare för att inkludera DarknessBot-filer (.dbb) i analysen.\nObs: DarknessBot-data har begränsad noggrannhet för vissa hjulmärken.</string>
+    <string name="onboarding_import_title">Importera EUC SoH-arkiv</string>
+    <string name="onboarding_import_body">Välj ett EUC SoH-arkiv för att importera data till telefonen och koppla ett hjuls historik till analysen</string>
+    <string name="onboarding_analyze_title">Analysera ett hjul</string>
+    <string name="onboarding_analyze_body">Välj ett hjul från listan och tryck sedan på knappen Analysera för att starta SoH-analysen. Resultaten visas när bearbetningen är klar.</string>
+    <string name="onboarding_export_title">Exportera dina resultat</string>
+    <string name="onboarding_export_body">Efter analysen kan du exportera resultaten som PDF, CSV eller ett komplett ZIP-arkiv från resultatskärmen.</string>
+    <string name="onboarding_results_welcome_title">Översikt av resultat</string>
+    <string name="onboarding_results_welcome_body">Den här skärmen visar SoH-mätvärdena för det valda hjulet.\nDu kan visa detaljerade data, diagram och exportera rapporter.</string>
+    <string name="onboarding_results_files_title">Fildetaljer</string>
+    <string name="onboarding_results_files_body">Tryck på filknappen för att se loggfilerna som användes eller avvisades för analysen.</string>
+    <string name="onboarding_results_charts_title">Diagram</string>
+    <string name="onboarding_results_charts_body">Tryck på knappen Diagram för att visa Gauss-, Trend-, CUSUM- och Brytningsdiagrammen för ditt hjuls mätvärden.</string>
+    <string name="onboarding_results_export_pdf_title">Exportera PDF</string>
+    <string name="onboarding_results_export_pdf_body">Tryck på PDF-ikonen för att exportera en PDF med detaljerade analysresultat, inklusive data och alla diagrambilder.</string>
+    <string name="onboarding_results_export_csv_title">Exportera CSV</string>
+    <string name="onboarding_results_export_csv_body">Tryck på CSV-ikonen för att exportera en CSV med en sammanfattning av analysen.</string>
+    <string name="onboarding_results_export_archive_title">Exportera arkiv</string>
+    <string name="onboarding_results_export_archive_body">Tryck på arkivikonen för att exportera ett ZIP med PDF-rapport, CSV-data och alla diagrambilder.</string>
+    <string name="onboarding_results_export_share_title">Dela resultat</string>
+    <string name="onboarding_results_export_share_body">När du har genererat en fil (csv, pdf eller zip) kan du dela den med Dela-knappen. Dela-knappen delar endast den senast genererade filen</string>
+    <string name="onboarding_help_cd">Visa välkomnande guide</string>
 </resources>

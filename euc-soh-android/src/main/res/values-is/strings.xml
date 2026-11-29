@@ -113,4 +113,149 @@
     <string name="mosfet_current_nparallel">Samsíða: %1$dP</string>
     <string name="analyzing_phase">Greining</string>
     <string name="calibrating_phase">Kvörðun</string>
+
+    <!-- Translations of the info screen, onboarding and import texts -->
+    <string name="analyze_button_mock">Greina</string>
+    <string name="info_title">Um EUC SoH</string>
+    <string name="offline_claim">Persónuvernd fyrst</string>
+    <string name="offline_claim_exlain">EUC SoH einbeitir sér af útreikningi tölfræði af staðbundinni greiningu á EUC atvikaskrám. Allt gerist og helst á tækinu þínu.</string>
+    <string name="offline_claim_text" formatted="false">EUC SoH virkar 100% án nettengingar</string>
+    <string name="offline_claim_b1">Engin gagnasöfnun</string>
+    <string name="offline_claim_b2">Engin netskipti</string>
+    <string name="offline_claim_b3">Engin lokuð hugbúnaður </string>
+    <string name="offline_claim_b4">Engir þriðju aðilar</string>
+    <string name="info_s1_title">Hvað þetta tól gerir — og hvað það gerir ekki</string>
+    <string name="info_s1_does">EUC SoH les CSV atvikaskrár sem WheelLog eða EUC World búa til og fylgist með hvernig rafhlöðupakkinn þinn hegðar sér yfir þúsundir kílómetra. Aðalspurningin: er pakkinum erfiðara að leiða straum? Alveg eins og eldri AA rafhlaða sem sýnir enn 1,5 V en nær ekki lengur að kveikja á sterkri LED ljósu, eldri EUC pakkinn missir getuna til að afhenda straum hreinlega — spennan hrynur meira undir álagi, varmin eykst. EUC SoH mælir þessa frávik eftir hverja för og varar þig þegar hún fer yfir marktæk viðmið.</string>
+    <string name="info_s1_does_not_title">Það sem það gerir EKKI:</string>
+    <string name="info_s1_limit1">Það spáir ekki nákvæmri endingartíma.</string>
+    <string name="info_s1_limit2">Það kemur ekki í stað raunverklegra prófana (óscilloscope, stýrðs hleðslu/afhleðslu hringrásar, eða BMS — rafhlöðustjórnunarkerfis — greiningartóls).</string>
+    <string name="info_s1_limit3">Það ber hjólið þitt ekki saman við hjól annarra ökumanna — hvert hjól er sinn eigin viðmið.</string>
+    <string name="info_s1_limit4">Vísarnir eru hlutfallslegir, ekki algildir: hátt R_eq þýðir ekki að rafhlaðan sé slæm í sjálfu sér — aðeins að hún hafi fjarlægst sína eigin fyrri grunnlínu. Og R_eq er umboðsgildi, ekki mæld viðnám: það er ályktað út frá því hversu mikið spennu pakkins fellur undir álagi, svo lestu það sem vísitölu um hversu erfitt er að ýta straumi í gegnum allt aflrásinn, ekki sem om sem þú gætir mælt með mælitæki.</string>
+    <string name="info_s2_title">Hvernig bregðast við niðurstöðum</string>
+    <string name="info_s2_intro">Viðvaranir bera hverja nýja för saman við sömu hjóls sögu. Forritið reiknar meðaltal og dreifingu úr öllum fyrri förum og merkir hversu langt nýjustu gildin eru frá þeirri grunnlínu:</string>
+    <string name="info_s2_alarm_danger_label">Hætta — augljóslega óeðlilegt</string>
+    <string name="info_s2_alarm_danger_desc">Gildið er langt fyrir utan eðlilegt svæði þessa hjóls. Minnkaðu ágangsknðun (hröðun, akstur með tæma rafhlöðu), athugaðu tenglana þína og íhugaðu faglega skoðun áður en langar leiðir eru farar.</string>
+    <string name="info_s2_alarm_orange_label">Viðvörun — snemmt frávik</string>
+    <string name="info_s2_alarm_orange_desc">Gildið er að fjarlægjast grunnlínu sína. Ekkert bráðnó, en þess virði að fylgjast með. Athugaðu oftar.</string>
+    <string name="info_s2_alarm_green_label">Eðlilegt — innan vænlegs svæðis</string>
+    <string name="info_s2_alarm_green_desc">Vísar innan vænlegs svæðis fyrir sögu þessa hjóls.</string>
+    <string name="info_s2_action">Þegar hættuviðvörun kemur upp á R_eq eða R_batt: forðastu akstur með næstum tæma rafhlöðu, forðastu samfellda harða akstur (bröttar hæðir, þung álag). Notuðu þróunar- og CUSUM línurit (tölfræðireikirit sem greinir þegar hægt frávik verður marktækt) til að finna hvenær versnun hófst.</string>
+    <string name="info_s3_title">Hvernig forritið veit hvernig „eðlilegt“ viðnám lítur út</string>
+    <string name="info_s3_intro">Til að vita hvort mælt viðnám er áhyggjuefni þarf forritið viðmið: hvað myndi heilbrigður nýr pakkur af sama gerð mæla? Það metur þetta sjálfkrafa út frá hámarksspennunni sem sést í atvikaskrám þínum — þú þarft ekki að slá inn frumulíkan handvirkt. Hærri pakkaspenna þýðir fleiri raðtengdar frumur, sem þýðir hærra heildarviðnám.\n\nÚr þeirri hámarksspennu leiðir forritið fjölda raðtengdra frumna og finnur dæmigt innra viðnám nýrrar frumu fyrir efnafræðina (18650 eða 21700 snið) úr opinberum gagnablöðum.</string>
+    <string name="info_s3_formula">R_pack_nominal = S × r_cell / P\n\nþar sem S = fjöldi raðtengdra frumna, P = fjöldi hliðtengdra greina (stillanlegt, sjálfgefið 1)</string>
+    <string name="info_s3_detail">Þetta viðmiðunar gildi virkar sem algilt öryggisnet: jafnvel þótt hjólið þitt hafi alltaf mælst hátt (þannig að tölfræðilega grunnlínan er þegar hliðruð) kemur viðvörun ef R_eq fer yfir stillanlega margfeldi af væntu gildi fyrir nýjan pakka (sjálfgefið 1,8×). Þetta grípur hjól sem þegar voru versnuð þegar þú byrjaðir að skrá.</string>
+    <string name="info_s3_example_title">Dæmi</string>
+    <string name="info_s3_example">100 V hjól hefur venjulega 24S frumur. Þegar r_cell = 80 mΩ (nýjar 21700) og P = 1: R_nominal = 24 × 0,080 / 1 = 1,92 Ω. Mælt R_eq_median upp á 3,5 Ω væri ~1,8× af nafngildi, sem myndi kalla fram algilda viðvörun.</string>
+    <string name="info_s3_note">P gildið er stillt í MOSFET stillingaglugganum (svæðið „N hliðtengdar frumur“). Það hefur ekki áhrif á viðnámsútreikning — aðeins á R_nominal viðvörunarþröskuld.</string>
+    <string name="info_s4_title">Lykilmælar og hvernig á að lesa þá</string>
+    <string name="info_m1_name">R_eq_median (mΩ)</string>
+    <string name="info_m1_desc">Aðal heilbrigðistala — umboðsvísitala, ekki viðnám sem þú getur mælt með mælitæki. Hún fylgist með hversu allt aflrásinn styðst gegn straumflæði meðan á för stendur — eins og núnings í pípu. Hærra = meira viðnám = meiri spennutap undir álagi = minni öryggisbili.\n\nReiknuð sem miðgildi allra hraðra og álagðra úrtaka í för.</string>
+    <string name="info_m1_interp">R_eq_median er aðal viðvörunarvælkvarinn. Hún grípur versnun óháð uppruna — frumur, afltransistorar (MOSFET) eða leiðarar — en segir þér ekki hvað er að bilast.\n\nTil að rekja frávik: vaxandi SAG og R_batt benda til frumna; vaxandi temp_board_max þegar SAG er stöðugt bendir til MOSFET. Aðrir vísar skýra það sem R_eq_median tekur saman.</string>
+    <string name="info_m2_name">R_batt_median_25C (mΩ)</string>
+    <string name="info_m2_desc">Viðnám frumna einnar — með framlagi afltransistora (MOSFET) og leiðara dregið frá. Hitastigsleiðrétt yfir í 25°C svo vetrar- og sumarför séu samanburðarhæf.\n\nI boði aðeins ef þú slóst inn MOSFET viðföng í stillingum. Án þess er R_eq_median_25C birt — það nær yfir allrásina.</string>
+    <string name="info_m2_interp">Hægur vöxtur yfir hundruð fara = eðlileg frumuöldun. Skyndilegt stökk = möguleg biluð fruma, gallaður tengill eða BMS (rafhlöðustjórnunarkerfi) bilun. Flöt á meðan R_eq vex = frumur í lagi, skoðaðu MOSFET eða leiðara.</string>
+    <string name="info_m3_name">R_mosfet_hot (mΩ)</string>
+    <string name="info_m3_desc">Áætlað viðnám afltransistora (MOSFET) við vinnuhitastig þeirra. Reiknað frá kveikjuviðnámi á gagnablaði sem þú slóst inn, skalað eftir því hversu mikið viðnámið vex með hita. Þetta er fast líkan — það uppfærist ekki eftir því sem transistorarnir eldast.</string>
+    <string name="info_m3_interp">Þar sem R_ds(on)_25°C er fasti í líkaninu fylgist R_mosfet_hot ekki beint með MOSFET öldun. Það sem það grípur er hitabreytingar í kringum þá föstu grunnlínu.\n\nRaunveruleg MOSFET versnun (hærra kveikjuviðnám vegna oxíðslitunar, þreytu tenginga o.s.frv.) birtist sem vaxandi R_eq_median með tímanum — ekki í R_mosfet_hot eitt og sér.\n\nGreiningarmerki MOSFET bilunar er: R_eq_median vex + temp_board_max vex við sambærileg aflskilyrði + SAG helst tiltölulega stöðugt (frumurnar eru enn heilbrigðar). Ef SAG og R_batt vaxa líka er versnun víðtækari.</string>
+    <string name="info_m4_name">sag_95p / sag_max (V)</string>
+    <string name="info_m4_desc">Hversu mikið spennan fellur undir þungu álagi. Eins og að kreista hart vatnsflösku: eldri pakkinn verður að vinna harðar til að ýta sama straumi, og spennan hrynur meira. Mælt sem bilið milli kyrrstöðuspennu og raunverulegrar spennu í augnablikum mikillar eftirspurnar.</string>
+    <string name="info_m4_interp">Stórt sag minnkar bilið milli raunverulegrar spennu og afmarka fastbúnaðarins. Sérstaklega hættulegt við lága rafhlöðu eða kalt veður — fastbúnaðurinn getur óvænt rofið afl við hraða hröðun.</string>
+    <string name="info_m5_name">v_min_strong (V)</string>
+    <string name="info_m5_desc">Lægsta spennan sem pakkinn náði í augnabliki þungs álags. Því nær sem þetta gildi er afmarksspennu fastbúnaðarins þíns, því minna er öryggisbilið þitt áður en skyndilegt aflrof.</string>
+    <string name="info_m5_interp">Lækkandi með tímanum = öryggisbilið minnkar. Gildi undir afmarkarþröskuldi fastbúnaðarins þíns þýðir að skyndilegt aflrof er mögulegt við hraða hröðun.</string>
+    <string name="info_m6_name">temp_board_max (°C)</string>
+    <string name="info_m6_desc">Hæsta hitastig sem stjórnspjaldið náði meðan á för stóð. Notað sem umboð fyrir hitastigið inni í afltransistorunum, sem keyra heitari en yfirborð spjaldsins en er ekki hægt að mæla beint úr atvikaskrám.</string>
+    <string name="info_m6_interp">Vaxandi þróun við svipaða akstursstyrk þýðir að varmi safnast hraðar en áður — merki um versnaða varmileiðni (þurrkuð varmalíming, eldri transistorar). Háir stöðugir hitastig hraða fyrir bilun.</string>
+    <string name="info_m7_name">i_95p / i_max (A)</string>
+    <string name="info_m7_desc">Hversu hart pakkinum er ýtt rafmagnslega. Hár straumur = mikil álag bæði á frumurnar og afltransistorana.</string>
+    <string name="info_m7_interp">Viðvaranir á þessum mælum sýna óvenju ágangskar aksturssetur (mikil hröðun, bratt landlag). Háir straumar hraða bæði rafhlaðu- og MOSFET-versnun.</string>
+    <string name="info_footer">EUC SoH er opinn hugbúnaður fyrir rannsóknir. Niðurstöður eru aðeins til viðmiðunar. Hafðu alltaf öryggi í fyrirrúmi og ráðfærðu þú við löggiltan tæknifólk fyrir viðgerðarákvarðanir.</string>
+    <string name="info_m8_name">I_phase2_Int (A²·s/km)</string>
+    <string name="info_m8_desc">Mælikvarði á heildarvarmaálag sem leið í gegnum aflstiginn í för. Tvöföldun straums fjórfaldar varmann (straum² áhrif) — þannig að stutt ágangsk setu getur borið meira varmaþyngd en löng róleg. Normaluð á hvern kílómetra fyrir sanngjarna samanburð milli fara.</string>
+    <string name="info_m8_interp">Hver punktur er ein för. Toppur þýðir að setan var rafmagnslega áköf. Brottulinan (hægri ás) safnar saman heildarvarmageldanum frá för 1 til í dag — notaðu hann til að meta heildarálagssögu hjólsins þíns.\n\nI boði aðeins þegar skráningarnotkunin þín skráir fasestraum (EUC World eða WheelLog með þeirri dálk virkjun).</string>
+    <string name="info_s5_title">Að lesa línuriti: dæmi</string>
+    <string name="info_graph_ok_title">Eðlilegt snið — stöðugt hjól</string>
+    <string name="info_graph_ok_desc">R_eq_median sveiflast um flata grunnlínu yfir þúsundir kílómetra. Punktarnir helst innan grænn-appelsínulaugar án vaxandi þróunar. Svo lítur heilbrigður, stöðugur pakkur út.</string>
+    <string name="info_graph_ko_title">Óeðlilegt snið — augljóst frávik</string>
+    <string name="info_graph_ko_desc">R_eq_median vex jafnt frá ~0,12 Ω upp í yfir 0,40 Ω yfir 27 000 km, fer yfir viðvörunarbandið og loks yfir hættuþröskuld. Nýjustu seturnar skjóta bratt upp. Þetta er hraðandi versnun — vaxtarhraðinn skiptir jafn miklu og algilda gildið.</string>
+    <string name="info_graph_legend_green">Græn lína: −1σ band (undir meðaltali)</string>
+    <string name="info_graph_legend_orange">Appelsínulína: +1σ þröskuld (snem viðvörun)</string>
+    <string name="info_graph_legend_red">Rauð brottulin: hættuþröskuld (µ + 2σ eða algilt)</string>
+    <string name="files_open_with">Opna með…</string>
+    <string name="darknessbot_toggle_label">Taka DarknessBot skrár með (.dbb)</string>
+    <string name="darknessbot_warning_title">DarknessBot gögn — takmörkuð nákvæmni</string>
+    <string name="darknessbot_warning_body">DarknessBot greinir ekki á milli fasestraums og rafhlöðustraums. Ef hjólið þitt gefur fasestraum (sérstaklega Gotway/Begode) verða útreikningar R_eq og R_batt eðlisfræðilega rangir.\n\nVirkjaðu aðeins til könnunar — ekki notaðu til að greina raunverulegt heilbrigði rafhlöðunnar.</string>
+    <string name="darknessbot_warning_confirm">Virkja samt</string>
+    <string name="darknessbot_warning_cancel">Hætta við</string>
+    <string name="import_archive_button">Flytja inn safn</string>
+    <string name="import_confirm_title">Flytja inn safn</string>
+    <string name="import_confirm_file">Skrá: %1$s</string>
+    <string name="import_confirm_wheel_mac">MAC hjóls: %1$s</string>
+    <string name="import_confirm_file_count">Skrár í safni: %1$d</string>
+    <string name="import_confirm_no_manifest">Þetta safn inniheldur ekki gilda lýsingu. Það er ekki búið til af EUC SoH.</string>
+    <string name="import_confirm_warning">Flyttu aðeins inn safn sem EUC SoH bjó til (skráarnafns snið: WheelName_SoH_YYYYMMDD_HHMMSS.zip). Heilleiki safnsins verður staðfestur áður en afþjöppun.</string>
+    <string name="import_confirm_extract">Afþjappa</string>
+    <string name="import_reading_manifest">Les safn…</string>
+    <string name="import_success_title">Innflutningur tókst</string>
+    <string name="import_success_body">Innfært hjól: %1$s</string>
+    <string name="import_error_title">Innflutningur mistókst</string>
+    <string name="import_error_manifest_missing">Þetta safn inniheldur ekki lýsingu. Það er ekki búið til af EUC SoH eða safnið er skemmt.</string>
+    <string name="import_error_hmac_invalid">Undirritun safnsins er ógild. Safnið gæti hafa verið breytt utan EUC SoH.</string>
+    <string name="import_error_file_corrupted">Ein eða fleiri skrár í safninu eru skemmdar. SHA-256 próftala passar ekki.</string>
+    <string name="info_s6_title">Hvernig mælar eru reiknaðir</string>
+    <string name="info_s6_req_title">R_eq — umboð fyrir jafngildu álagi</string>
+    <string name="info_req_proxy_note">R_eq er ekki viðnám sem þú gætir mælt með mælitæki. Það er ályktað út frá því hversu mikið spennu pakkins fellur á meðan hjólið dregur straum, svo það sameinar frumurnar, afltransistorana, leiðarana og tenglana í eina tölu — og það hreyfist líka með hitastigi, hleðslustöðu og hversu hart þú ók. Greinin sem þetta forrit byggir á kallar þetta Equivalent Load Proxy (ELP) vegna þessarar ástæðnu. Meðhöndlaðu það sem vísitölu sem þú fylgist með gegn þinni eigin sögu, ekki sem algilt viðnám í omum.</string>
+    <string name="info_s6_req_body">Lögmál Ohms: spennufall = straumur × viðnám. Þegar hjólið dregur straum fellur spennu pakkins undir það sem væri í kyrrstöðu. Því meira fall við sama straum, því hærra viðnám.\n\nFyrir hverja för velur forritið úrtök við hraða &gt; 20 km/klst með marktækri straumtöku:\n\nR_eq = (V_idle − V_measured) / |I_battery|\n\nV_idle er staðbundin kyrrstöðuspenna (endurbyggð úr stuttum augnablikum lítils straums meðan á för stendur). R_eq_median er miðgildi allra gilda á hverju úrtaki í gegnum förina.</string>
+    <string name="info_s6_vidle_title">V_idle — staðbundin spennu án álags</string>
+    <string name="info_s6_vidle_body">Kyrrstöðuspenna rafhlöðunnar breytist eftir því sem hún afhleðst (hleðslustöðuáhrif). Að nota eina spennu frá upphafi förar myndi koma með villur yfir langar setur.\n\nForritið finnur stutt augnablik þar sem straumurinn er nálægt núlli (|I| &lt; 3 A í minnst 5 s, án skyndilegrar spennusveiflu) og bridgar mjúka feril í gegnum þau. Þetta gefur staðbundna kyrrstöðuspennu fyrir hvert augnablik förarinnar, fylgist með SoC náttúrulega án sérstækrar SoC mælingar.</string>
+    <string name="info_s6_mosfet_title">R_mosfet og R_batt — að skipta viðnáminu</string>
+    <string name="info_s6_mosfet_body">R_eq_median er alltaf reiknað. Síðan er það normalað yfir í 25°C með Arrhenius og gefur reqMedian25C — hitaleiðrétt umboð fyrir jafngilt álag alltrásarinnar (frumur + MOSFET + leiðarar).\n\nR_batt (viðnám rafhlöðunnar, eintakið frá restinni) er reiknað aðeins þegar MOSFET viðföng eru skilgreind:\nR_mosfet(T) = R_ds(on)_25°C × (1 + α × (T − 25)) + R_wiring\nR_batt = max(0, R_eq_median − R_mosfet(T_board))\nR_batt_median_25C = Arrhenius leiðrétting fyrir R_batt\n\nÁn MOSFET stillingar eru R_batt og R_batt_median_25C ekki birt. Kóðinn gerir ekki ráð fyrir R_eq ≈ R_batt — hann reynir einfaldlega ekki að skipta þeim.</string>
+    <string name="info_s6_arrhenius_title">Hitastigsleiðrétting yfir í 25°C</string>
+    <string name="info_s6_arrhenius_body">Köld rafhlaða mælir hærra innra viðnám en heit — jafnvel í fullkomnu ástandi. Til að för séu samanburðarhæfar yfir árstíðir er R_batt leiðrétt yfir í viðmiðunarhitastigið 25°C.\n\nLeiðréttingin notar Arrhenius jöfnuna (staðlað efnafræðilíkan um hvernig hraðar — og viðnám — breytast með hitastigi):\n\nR_25°C = R_measured / exp((Ea/R_gas) × (1/T_meas − 1/298.15))\n\nEa (virkjunarorka) er sjálfgefið 20 kJ/mol, dæmigert fyrir Li-jón. Ef atvikaskrár þínar ná yfir minnst 5 °C hitastigsbreytingu getur forritið kvarðað Ea sjálfkrafa út frá þinni eigin aksturs sögu.</string>
+    <string name="info_s6_i2int_title">I_phase2_Int — varmagjöld</string>
+    <string name="info_s6_i2int_body">Þessi mælir heildar heðar fasestraumsins yfir aksturstíma:\n\nI²_int = (∫ I_phase² dt) / T_ride\n\nHeildið er reiknað með reglu trapsins með raunverulegum tímamerkjum þegar þeir eru í boði, eða með 0,1 s varaskrefi. Að velda strauminn í annað veldi gerir hann hlutfallanlegan Joule-hitanum — tvöföldun straums fjórfaldar varmann. Normalun eftir aksturstíma gerir langar rólegar og stuttar ágangskar setur samanburðarhæfar á forafleti.\n\nLínuritið sýnir bæði gjöld á för (vinstri ás) og safnaða summu frá för 1 til N (hægri ás, grá brottulin).\n\nI_phase2_Int er í boði aðeins þegar skráirinn þinn vistað fasestraum (EUC World eða WheelLog með þeim dálk virkjun).</string>
+    <string name="info_expand_label">Tæknilegar upplýsingar</string>
+    <string name="info_collapse_label">Fela upplýsingar</string>
+    <string name="info_s3_tech">R_pack_nominal = S × r_cell / P\n\nS = fjöldi raðtengdra frumna (leiddur af hámarkspennu pakka)\nP = fjöldi hliðtengdra frumugreina (stillanlegt, sjálfgefið 1)\nr_cell = dæmigert innra jafnstraumsviðnám nýrrar frumu fyrir greindar efnafræði\n\nP gildið er stillt í MOSFET stillingaglugganum. Það hefur ekki áhrif á viðnámsútreikning — aðeins á margfeldi R_nominal viðvörunarþröskulds.</string>
+    <string name="info_m3_tech">R_mosfet_hot = R_ds(on)_25°C × (1 + α × (T_board − 25)) + R_wiring\n\nR_ds(on)_25°C = kveikjuviðnám af MOSFET gagnablaði (sló inn í stillingum)\nα = línulegur hitastuðull (sjálfgefið 0,007 /°C fyrir kísil MOSFET)\nR_wiring = mat á viðnámi leiðara (stillanlegt)\n\nÞar sem R_ds(on)_25°C er fasti fylgist R_mosfet_hot ekki með öldun transistora. Raunveruleg versnun birtist sem vaxandi R_eq_median á meðan R_mosfet_hot helst flatt.</string>
+    <string name="info_s6_mosfet_tech">R_eq_median er alltaf reiknað. Það er normalað yfir í 25°C með Arrhenius og gefur R_eq_median_25C.\n\nÞegar MOSFET viðföng eru skilgreind:\n  R_mosfet(T) = R_ds(on)_25°C × (1 + α × (T − 25)) + R_wiring\n  R_batt = max(0, R_eq_median − R_mosfet(T_board))\n  R_batt_median_25C = Arrhenius leiðrétting fyrir R_batt\n\nÁn MOSFET stillingar eru R_batt og R_batt_median_25C ekki reiknuð — kóðinn gerir ekki ráð fyrir R_eq ≈ R_batt.</string>
+    <string name="info_s6_i2int_tech">I²_int = (∫ I_phase² dt) / T_ride\n\nHeildið er reiknað með reglu trapsins með raunverulegum tímamerkjum þegar þeir eru í boði, eða með 0,1 s varaskrefi. Að velda strauminn í annað veldi gerir mælinn hlutfallanlegan Joule-hitanum (P = R·I²). Normalun eftir aksturstíma gerir langar rólegar för samanburðarhæfar við stuttar ágangskar á forafleti.\n\nLínuritið sýnir bæði gjöld á för (vinstri ás) og safnaða summu frá för 1 til N (hægri ás, grá brottulin).</string>
+    <string name="import_warn_title">Flytja inn EUC SoH safn</string>
+    <string name="import_warn_body">Aðeins safn sem EUC SoH flutti út er hægt að flytja inn. Safnið verður staðfest áður en afþjöppun — öll safn sem standa ekki skilning er hafnað.</string>
+    <string name="import_warn_filename_example">WheelName_SoH_YYYYMMDD_HHMMSS.zip</string>
+    <string name="import_warn_continue">Veldu safn</string>
+    <string name="import_extracting_title">Afþjappar safn…</string>
+    <string name="onboarding_next">Áfram</string>
+    <string name="onboarding_prev">Til baka</string>
+    <string name="onboarding_finish">Ljúka</string>
+    <string name="onboarding_skip">Sleppa</string>
+    <string name="onboarding_welcome_title">Velkomin í EUC SoH Analyzer</string>
+    <string name="onboarding_welcome_body">Þetta forrit greinir EUC akstursatvikaskrár þínar til að fylgjast með heilbrigði rafhlöðu og aflrafnæða með tímanum.\nVið skulum skoða helstu eiginleikana fljótt.</string>
+    <string name="onboarding_scan_title">Skannaðu skrárnar þínar</string>
+    <string name="onboarding_scan_body">Pikkaðu á Endurlesa til að leita að WheelLog, EUC World og DarknessBot atvikaskráum á tækinu.\nHjól sem finnast birtast í listanum hér að neðan.</string>
+    <string name="onboarding_info_title">Lestu upplýsingahlutann</string>
+    <string name="onboarding_info_body">Lestu upplýsingahlutann til að skilja hvernig forritið virkar og hvað það reiknar í raun og veru.</string>
+    <string name="onboarding_darknessbot_title">DarknessBot rofi</string>
+    <string name="onboarding_darknessbot_body">Virkjaðu þennan rofa til að taka DarknessBot skrár (.dbb) með í greininguna.\nAthugaðu: DarknessBot gögn hafa takmarkaða nákvæmni fyrir sum hjólamerki.</string>
+    <string name="onboarding_import_title">Flytja inn EUC SoH safn</string>
+    <string name="onboarding_import_body">Veldu EUC SoH safn til að flytja gögn inn í símann og tengja sögu hjóls við greininguna</string>
+    <string name="onboarding_analyze_title">Greindu hjól</string>
+    <string name="onboarding_analyze_body">Veldu hjól úr listanum og pikkaðu síðan á Greina hnappinn til að hefja SoH greiningu. Niðurstöður birtast þegar vinnslu er lokið.</string>
+    <string name="onboarding_export_title">Flyttu niðurstöðurnar þínar út</string>
+    <string name="onboarding_export_body">Eftir greiningu getur þú flutt niðurstöðurnar út sem PDF, CSV eða fulla ZIP safn frá niðurstöðuskjánum.</string>
+    <string name="onboarding_results_welcome_title">Yfirlit niðurstaðna</string>
+    <string name="onboarding_results_welcome_body">Þessi skjár birtir SoH mæla valsða hjólsins.\nÞú getur séð ítarleg gögn, línurit og flutt út skýrslur.</string>
+    <string name="onboarding_results_files_title">Skráarupplýsingar</string>
+    <string name="onboarding_results_files_body">Pikkaðu á skrá hnappinn til að sjá atvikaskrárnar sem voru notaðar eða hafðar fyrir greininguna.</string>
+    <string name="onboarding_results_charts_title">Línurit</string>
+    <string name="onboarding_results_charts_body">Pikkaðu á Línurit hnappinn til að sjá Gauss, Þróunar, CUSUM og Brottpunkts línurit fyrir mæla hjólsins þíns.</string>
+    <string name="onboarding_results_export_pdf_title">Flytja út PDF</string>
+    <string name="onboarding_results_export_pdf_body">Pikkaðu á PDF táknmynd til að flytja út PDF með ítarlegum greiningarniðurstöðum, að meðtöldnum gögnum og öllum línuritamyndum.</string>
+    <string name="onboarding_results_export_csv_title">Flytja út CSV</string>
+    <string name="onboarding_results_export_csv_body">Pikkaðu á CSV táknmynd til að flytja út CSV með samantekt greiningarinnar.</string>
+    <string name="onboarding_results_export_archive_title">Flytja út safn</string>
+    <string name="onboarding_results_export_archive_body">Pikkaðu á safn táknmynd til að flytja út ZIP með PDF skýrslu, CSV gögnum og öllum línuritamyndum.</string>
+    <string name="onboarding_results_export_share_title">Deila niðurstöðum</string>
+    <string name="onboarding_results_export_share_body">Þegar þú býrð til skrá (csv, pdf eða zip) getur þú deilt henni með Deila hnappnum. Deila hnappinn deilir aðeins síðast búnar skrá</string>
+    <string name="onboarding_help_cd">Sýna velkominn leiðarvísir</string>
 </resources>

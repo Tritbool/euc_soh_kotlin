@@ -134,4 +134,149 @@
     <string name="mosfet_current_nparallel">متوازي: %1$dP</string>
     <string name="analyzing_phase">جاري التحليل</string>
     <string name="calibrating_phase">جاري المعايرة</string>
+
+    <!-- Translations of the info screen, onboarding and import texts -->
+    <string name="analyze_button_mock">تحليل</string>
+    <string name="info_title">حول EUC SoH</string>
+    <string name="offline_claim">الخصوصية أولاً</string>
+    <string name="offline_claim_exlain">يركّز EUC SoH على حساب الإحصاءات من التحليل المحلي لسجلات EUC. كل شيء يحدث ويبقى على جهازك.</string>
+    <string name="offline_claim_text" formatted="false">يعمل EUC SoH بنسبة 100% دون اتصال</string>
+    <string name="offline_claim_b1">لا جمع للبيانات</string>
+    <string name="offline_claim_b2">لا تبادل شبكي</string>
+    <string name="offline_claim_b3">لا برمجيات مغلقة المصدر </string>
+    <string name="offline_claim_b4">لا أطراف ثالثة</string>
+    <string name="info_s1_title">ما تفعله هذه الأداة — وما لا تفعله</string>
+    <string name="info_s1_does">يقرأ EUC SoH ملفات سجلات CSV التي يُنتجها WheelLog أو EUC World ويتتبّع سلوك حزمة بطاريتك على مدى آلاف الكيلومترات. السؤال الجوهري: هل بات تمرير التيار عبر الحزمة أصعب؟ تمامًا كما أن بطارية AA قديمة قد تُظهر 1.5 فولت لكنها لم تعد قادرة على إضاءة صمام LED ساطع، تفقد حزمة EUC المتقادمة قدرتها على تسليم التيار بنظافة — فتهبط الجهد أكثر تحت الحمل ويرتفع الحرارة. يقيس EUC SoH هذا الانحراف رحلةً بعد رحلة ويحذّرك عندما يتجاوز عتبات ذات دلالة.</string>
+    <string name="info_s1_does_not_title">ما لا تفعله الأداة:</string>
+    <string name="info_s1_limit1">لا تتنبأ بالعمر المتبقي بدقة.</string>
+    <string name="info_s1_limit2">لا تحلّ محل الاختبارات العملية (راسم الإشارة، دورة شحن/تفريغ مضبوطة، أو أداة تشخيص BMS — نظام إدارة البطارية).</string>
+    <string name="info_s1_limit3">لا تقارن دولابك بدواليب راكبين آخرين — كل دولاب هو مرجعه الخاص.</string>
+    <string name="info_s1_limit4">المؤشرات نسبية لا مطلقة: قيمة R_eq مرتفعة لا تعني أن البطارية سيئة في ذاتها — بل إنها انحرفت عن خط أساسها السابق الخاص بها. كما أن R_eq قيمة بديلة وليس مقاومة مقاسة: يُستنتج من مقدار هبوط جهد الحزمة تحت الحمل، لذا اقرأه كمؤشر على مدى صعوبة تمرير التيار عبر دائرة القدرة كاملة، لا كأوم يمكنك التحقق منها بجهاز متعدد القياس.</string>
+    <string name="info_s2_title">كيف تتصرّف بناءً على النتائج</string>
+    <string name="info_s2_intro">تقارن الإنذارات كل رحلة جديدة بتاريخ الدولاب نفسه. يحسب التطبيق متوسطًا وتشتتًا نموذجيًا من كل الرحلات السابقة، وتُبرز مدى بُعد القيم الأخيرة عن خط الأساس هذا:</string>
+    <string name="info_s2_alarm_danger_label">خطر — غير طبيعي بوضوح</string>
+    <string name="info_s2_alarm_danger_desc">القيمة بعيدة جدًا خارج النطاق الطبيعي لهذا الدولاب. قلّل القيادة العدوانية (التسارع العنيف، القيادة ببطارية منخفضة)، وافحص الموصلات، ووفكّر في إجراء فحص احترافي قبل أي رحلة طويلة.</string>
+    <string name="info_s2_alarm_orange_label">تحذير — انحراف مبكر</string>
+    <string name="info_s2_alarm_orange_desc">القيمة تبتعد عن خط أساسها. لا شيء عاجل، لكنها تستحق المراقبة. افحصها بشكل أكثر انتظامًا.</string>
+    <string name="info_s2_alarm_green_label">طبيعي — ضمن النطاق المتوقع</string>
+    <string name="info_s2_alarm_green_desc">المؤشرات ضمن النطاق المتوقع لتاريخ هذا الدولاب.</string>
+    <string name="info_s2_action">عندما يُطلق إنذار خطر على R_eq أو R_batt: تجنّب القيادة ببطارية شبه فارغة، وتجنّب القيادة الشديدة المستمرة (المرتفعات الحادة، الحمل الثقيل). استخدم مخططي الاتجاه وCUSUM (خوارزمية إحصائية تكتشف متى يصبح الانحراف البطيء ذا دلالة) لمعرفة متى بدأ التدهور.</string>
+    <string name="info_s3_title">كيف يعرف التطبيق كيف تبدو المقاومة «الطبيعية»</string>
+    <string name="info_s3_intro">لكي يعرف التطبيق ما إذا كانت المقاومة المقاسة مقلقة، فهي بحاجة إلى مرجع: ماذا كانت ستقيس حزمة جديدة سليمة من النوع نفسه؟ تقدّر ذلك تلقائيًا من أعلى جهد ظهر في سجلاتك — فلا حاجة لإدخال نموذج الخلية يدويًا. جهد حزمة أعلى يعني عددًا أكبر من الخلايا على التوالي، ما يعني مقاومة كلية أعلى.\n\nمن ذلك الجهد الأقصى يستنتج التطبيق عدد الخلايا على التوالي وتبحث عن مقاومة داخلية نموذجية للخلايا الجديدة من تلك الكيمياء (شكل 18650 أو 21700) من نشرات بيانات عامة.</string>
+    <string name="info_s3_formula">R_pack_nominal = S × r_cell / P\n\nحيث S = عدد الخلايا على التوالي، P = عدد الفروع المتوازية (قابل للضبط، الافتراضي 1)</string>
+    <string name="info_s3_detail">تعمل قيمة المرجع هذه كشبكة أمان مطلقة: حتى لو كان دولابك يقيس قيمًا مرتفعة دائمًا (أي أن خط الأساس الإحصائي مُزاح أصلًا)، يُطلق إنذار إذا تجاوز R_eq مضاعفًا قابلًا للضبط من القيمة المتوقعة لحزمة جديدة (الافتراضي 1.8×). هذا يلتقط الدواليب التي كانت متدهورة أصلًا عندما بدأت التسجيل.</string>
+    <string name="info_s3_example_title">مثال</string>
+    <string name="info_s3_example">دولاب بجهد 100 فولت يحتوي عادةً على خلايا 24S. عند r_cell = 80 ميلي أوم (خلايا 21700 جديدة) وP = 1: R_nominal = 24 × 0.080 / 1 = 1.92 أوم. قيمة R_eq_median مقاسة قدرها 3.5 أوم ستكون نحو 1.8× من القيمة الاسمية، ما يُطلق الإنذار المطلق.</string>
+    <string name="info_s3_note">تُضبط قيمة P في نافذة إعداد MOSFET (حقل «N خلية متوازية»). لا تؤثر على حساب المقاومة — فقط على عتبة إنذار R_nominal.</string>
+    <string name="info_s4_title">المؤشرات الرئيسية وكيف تقرأها</string>
+    <string name="info_m1_name">R_eq_median (mΩ)</string>
+    <string name="info_m1_desc">الرقم الرئيسي للصحة — مؤشر بديل وليس مقاومة يمكنك قياسها بجهاز متعدد القياس. يتتبّع مدى مقاومة دائرة القدرة كاملة لتدفق التيار أثناء الرحلة — كالاحتكاك في أنبوب. أعلى = مقاومة أكبر = جهد مفقود أكثر تحت الحمل = هامش أمان أصغر.\n\nتُحسب كوسيط كل العينات عالية السرعة وعالية الحمل في الرحلة.</string>
+    <string name="info_m1_interp">R_eq_median هو المُطلق الرئيسي للإنذارات. يلتقط التدهور بغض النظر عن المصدر — الخلايا، أو ترانزستورات القدرة (MOSFET)، أو الأسلاك — لكنه لا يخبرك ما الذي يتعطل.\n\nلنسبة الانحراف إلى سببه: ارتفاع SAG وR_batt يشير إلى الخلايا؛ وارتفاع temp_board_max مع استقرار SAG يشير إلى MOSFET. المؤشرات الأخرى تشرح ما يلخّصه R_eq_median.</string>
+    <string name="info_m2_name">R_batt_median_25C (mΩ)</string>
+    <string name="info_m2_desc">مقاومة الخلايا فقط — بعد طرح إسهام ترانزستورات القدرة (MOSFET) والأسلاك. مصحّحة حراريًا إلى 25 درجة مئوية لتكون رحلات الشتاء والصيف قابلة للمقارنة.\n\nمتاحة فقط إذا أدخلت معاملات MOSFET في الإعدادات. بدونها يُعرض R_eq_median_25C — الذي يشمل الدائرة كاملة.</string>
+    <string name="info_m2_interp">ارتفاع بطيء على مدى مئات الرحلات = تقادم طبيعي للخلايا. قفزة مفاجئة = عطل محتمل في خلية، أو موصل رديء، أو عطل في BMS (نظام إدارة البطارية). ثابت بينما R_eq يرتفع = الخلايا سليمة، انظر إلى MOSFET أو الأسلاك.</string>
+    <string name="info_m3_name">R_mosfet_hot (mΩ)</string>
+    <string name="info_m3_desc">المقاومة المقدّرة لترانزستورات القدرة (MOSFET) عند درجة حرارة تشغيلها. تُحسب من مقاومة التوصيل في نشرة البيانات التي أدخلتها، مضروبة بمقدار زيادة المقاومة مع الحرارة. هذا نموذج ثابت — لا يتحدّث مع تقادم الترانزستورات.</string>
+    <string name="info_m3_interp">لأن R_ds(on)_25°C ثابت في النموذج، فإن R_mosfet_hot لا يتتبّع تقادم MOSFET مباشرة. ما يلتقطه هو التغيّر الحراري حول خط الأساس الثابت هذا.\n\nالتدهور الحقيقي في MOSFET (زيادة مقاومة التوصيل بسبب تآكل الأكسيد وإجهاد التوصيل وغيرها) سيظهر في ارتفاع R_eq_median مع الزمن — وليس في R_mosfet_hot وحده.\n\nالبصمة التشخيصية لعطل MOSFET هي: ارتفاع R_eq_median + ارتفاع temp_board_max في ظروف قدرة مماثلة + بقاء SAG مستقرًا نسبيًا (الخلايا ما زالت سليمة). إذا ارتفع SAG وR_batt أيضًا فالتدهور أوسع نطاقًا.</string>
+    <string name="info_m4_name">sag_95p / sag_max (V)</string>
+    <string name="info_m4_desc">مقدار هبوط الجهد تحت حمل شديد. كأن تعصر زجاجة ماء صلبة: الحزمة المتقادمة يجب أن تعمل بجهد أكبر لتمرير التيار نفسه، فينهار الجهد أكثر. يُقاس كفارق بين جهد السكون والجهد الفعلي أثناء لحظات الطلب المرتفع.</string>
+    <string name="info_m4_interp">الهبوط الكبير (sag) يُقلّص الفارق بين الجهد الفعلي وعتبة الفصل في البرنامج الثابت. وهو خطر خصوصًا عند انخفاض البطارية أو في الطقس البارد — فقد يفصل البرنامج الثابت القدرة بشكل غير متوقع أثناء التسارع العنيف.</string>
+    <string name="info_m5_name">v_min_strong (V)</string>
+    <string name="info_m5_desc">أدنى جهد وصلت إليه الحزمة أثناء لحظة حمل شديد. كلما اقتربت هذه القيمة من جهد الفصل في البرنامج الثابت لديك، قلّ الهامش المتبقي أمامك قبل انقطاع مفاجئ للقدرة.</string>
+    <string name="info_m5_interp">انخفاض مع الزمن = هامش الأمان يتقلّص. نزول القيمة دون عتبة الفصل في برنامجك الثابت يعني أن انقطاعًا مفاجئًا للقدرة محتمل أثناء التسارع العنيف.</string>
+    <string name="info_m6_name">temp_board_max (°C)</string>
+    <string name="info_m6_desc">أعلى حرارة وصلت إليها لوحة المتحكّم أثناء الرحلة. تُستخدم كمؤشر بديل لدرجة الحرارة داخل ترانزستورات القدرة، التي تعمل أسخن من سطح اللوحة لكنها لا يمكن قياسها مباشرة من السجلات.</string>
+    <string name="info_m6_interp">اتجاه تصاعدي عند شدة قيادة مماثلة يعني أن الحرارة تتراكم أسرع من السابق — علامة على تدهور التوصيل الحراري (معجون حراري جاف، ترانزستورات متقادمة). درجات الحرارة المرتفعة المستمرة تُسرّع العطل.</string>
+    <string name="info_m7_name">i_95p / i_max (A)</string>
+    <string name="info_m7_desc">مقدار الضغط الكهربائي على الحزمة. تيار مرتفع = إجهاد كبير على الخلايا وعلى ترانزستورات القدرة معًا.</string>
+    <string name="info_m7_interp">الإنذارات على هذه المؤشرات تشير إلى جلسات قيادة عدوانية على نحو غير معتاد (تسارع مرتفع، تضاريس حادة). التيارات المرتفعة تُسرّع تدهور البطارية و MOSFET معًا.</string>
+    <string name="info_footer">EUC SoH برمجيات بحث مفتوحة المصدر. النتائج استرشادية فقط. قدّم السلامة دائمًا واستشر فنيًا مؤهلًا في قرارات الصيانة.</string>
+    <string name="info_m8_name">I_phase2_Int (A²·s/km)</string>
+    <string name="info_m8_desc">مقياس للحمل الحراري الكلي المار عبر مرحلة القدرة في الرحلة. مضاعفة التيار تُربّع الحرارة (أثر التيار²) — لذا قد تحمل جلسة قصيرة عدوانية وزنًا حراريًا أكبر من جلسة طويلة هادئة. مُطبّعة لكل كيلومتر لمقارنة عادلة بين الرحلات.</string>
+    <string name="info_m8_interp">كل نقطة تمثل رحلة واحدة. القمة تعني أن تلك الجلسة كانت كثيفة كهربائيًا. الخط المتقطع (المحور الأيمن) يجمع الجرعة الحرارية الكلية من الرحلة 1 حتى اليوم — استخدمه لتقييم تاريخ الإجهاد العام لدولابك.\n\nمتاح فقط عندما يسجّل تطبيق التسجيل لديك تيار الطور (EUC World أو WheelLog مع تفعيل ذلك العمود).</string>
+    <string name="info_s5_title">قراءة المخططات: أمثلة</string>
+    <string name="info_graph_ok_title">ملف طبيعي — دولاب مستقر</string>
+    <string name="info_graph_ok_desc">يتذبذب R_eq_median حول خط أساس مسطّح على مدى آلاف الكيلومترات. النقاط تبقى داخل النطاق الأخضر والبرتقالي دون أي اتجاه تصاعدي. هكذا يبدو الحزمة السليمة المستقرة.</string>
+    <string name="info_graph_ko_title">ملف غير طبيعي — انحراف بيّن</string>
+    <string name="info_graph_ko_desc">يرتفع R_eq_median باطّراد من نحو 0.12 أوم إلى أكثر من 0.40 أوم على مدى 27,000 كم، عابرًا نطاق التحذير ثم عتبة الخطر في النهاية. الجلسات الأخيرة تقفز بشكل حاد. هذا تدهور متسارع — معدل الصعود يوازي في أهميته القيمة المطلقة.</string>
+    <string name="info_graph_legend_green">الخط الأخضر: نطاق −1σ (دون المتوسط)</string>
+    <string name="info_graph_legend_orange">الخط البرتقالي: عتبة +1σ (تحذير مبكر)</string>
+    <string name="info_graph_legend_red">الخط الأحمر المتقطع: عتبة الخطر (µ + 2σ أو مطلق)</string>
+    <string name="files_open_with">فتح باستخدام…</string>
+    <string name="darknessbot_toggle_label">تضمين ملفات DarknessBot (‎.dbb)</string>
+    <string name="darknessbot_warning_title">بيانات DarknessBot — دقة محدودة</string>
+    <string name="darknessbot_warning_body">لا يميّز DarknessBot بين تيار الطور وتيار البطارية. إذا كان دولابك يوفّر تيار الطور (وخصوصًا Gotway/Begode)، فستكون حسابات R_eq وR_batt غير صحيحة فيزيائيًا.\n\nفعّله للاستكشاف فقط — لا تستخدمه لتشخيص الحالة الحقيقية لصحة البطارية.</string>
+    <string name="darknessbot_warning_confirm">فعّل رغم ذلك</string>
+    <string name="darknessbot_warning_cancel">إلغاء</string>
+    <string name="import_archive_button">استيراد أرشيف</string>
+    <string name="import_confirm_title">استيراد أرشيف</string>
+    <string name="import_confirm_file">الملف: %1$s</string>
+    <string name="import_confirm_wheel_mac">MAC الدولاب: %1$s</string>
+    <string name="import_confirm_file_count">الملفات في الأرشيف: %1$d</string>
+    <string name="import_confirm_no_manifest">لا يحتوي هذا الأرشيف على بيان صالح. لم يُنشأ بواسطة EUC SoH.</string>
+    <string name="import_confirm_warning">استورد فقط الأرشيفات التي أنشأها EUC SoH (صيغة اسم الملف: WheelName_SoH_YYYYMMDD_HHMMSS.zip). سيتم التحقق من سلامة الأرشيف قبل فك الضغط.</string>
+    <string name="import_confirm_extract">فك الضغط</string>
+    <string name="import_reading_manifest">قراءة الأرشيف…</string>
+    <string name="import_success_title">تم الاستيراد بنجاح</string>
+    <string name="import_success_body">الدولاب المستورد: %1$s</string>
+    <string name="import_error_title">فشل الاستيراد</string>
+    <string name="import_error_manifest_missing">لا يحتوي هذا الأرشيف على بيان. لم يُنشأ بواسطة EUC SoH أو أن الأرشيف تالف.</string>
+    <string name="import_error_hmac_invalid">توقيع الأرشيف غير صالح. ربما عُدّل الأرشيف خارج EUC SoH.</string>
+    <string name="import_error_file_corrupted">ملف واحد أو أكثر في الأرشيف تالف. مجموع SHA-256 التحققي غير متطابق.</string>
+    <string name="info_s6_title">كيف تُحسب المؤشرات</string>
+    <string name="info_s6_req_title">R_eq — بديل الحمل المكافئ</string>
+    <string name="info_req_proxy_note">R_eq ليس مقاومة يمكنك قياسها بجهاز متعدد القياس. إنه يُستنتج من مقدار هبوط جهد الحزمة بينما يسحب الدولاب التيار، لذا يجمع الخلايا وترانزستورات القدرة والأسلاك والموصلات في رقم واحد — كما أنه يتحرّك مع درجة الحرارة وحالة الشحن ومدى شدة قيادتك. الورقة التي يستند إليها هذا التطبيق تسميه وكيل الحمل المكافئ (ELP) لهذا السبب بالذات. تعامل معه كمؤشر تتتبّعه مقابل تاريخك الخاص، لا كمقاومة مطلقة بالأوم.</string>
+    <string name="info_s6_req_body">قانون أوم: هبوط الجهد = التيار × المقاومة. عندما يسحب الدولاب التيار، تهبط جهد الحزمة دون ما ستكون عليه في السكون. كلما كبر الهبوط عند التيار نفسه، ارتفعت المقاومة.\n\nلكل رحلة، تختار التطبيق عينات عند سرعة &gt; 20 كم/س مع سحب تيار ذو دلالة:\n\nR_eq = (V_idle − V_measured) / |I_battery|\n\nV_idle هو جهد السكون المحلي (يُعاد بناؤه من لحظات قصيرة منخفضة التيار أثناء الرحلة). R_eq_median هو وسيط كل القيم لكل عينة على امتداد الرحلة.</string>
+    <string name="info_s6_vidle_title">V_idle — جهد محلي دون حمل</string>
+    <string name="info_s6_vidle_body">يتغيّر جهد سكون البطارية أثناء تفريغها (أثر حالة الشحن). استخدام جهد واحد من بداية الرحلة سيُدخل أخطاء على الجلسات الطويلة.\n\nتجد التطبيق لحظات قصيرة يكون فيها التيار قريبًا من الصفر (|I| &lt; 3 أمبير لمدة 5 ثوانٍ على الأقل، دون تذبذب مفاجئ في الجهد) وتستكمل منحنى أملس عبرها. هذا يعطي جهد سكون محلي لكل لحظة من الرحلة، فيتتبّع حالة الشحن بشكل طبيعي دون قياس صريح لها.</string>
+    <string name="info_s6_mosfet_title">R_mosfet وR_batt — تقسيم المقاومة</string>
+    <string name="info_s6_mosfet_body">يُحسب R_eq_median دائمًا. ثم يُطبَّع إلى 25 درجة مئوية عبر أرهينيوس، فيعطي reqMedian25C — وهو البديل المصحّح حراريًا للحمل المكافئ للدائرة كاملة (الخلايا + MOSFET + الأسلاك).\n\nيُحسب R_batt (مقاومة البطارية معزولة عن الباقي) فقط عند ضبط معاملات MOSFET:\nR_mosfet(T) = R_ds(on)_25°C × (1 + α × (T − 25)) + R_wiring\nR_batt = max(0, R_eq_median − R_mosfet(T_board))\nR_batt_median_25C = تصحيح أرهينيوس لـ R_batt\n\nبدون إعداد MOSFET لا يُعرض R_batt وR_batt_median_25C. الشيفرة لا تفترض أن R_eq ≈ R_batt — هي ببساطة لا تحاول التقسيم.</string>
+    <string name="info_s6_arrhenius_title">التصحيح الحراري إلى 25 درجة مئوية</string>
+    <string name="info_s6_arrhenius_body">البطارية الباردة تقيس مقاومة داخلية أعلى من الدافئة — حتى وهي في حالة مثالية. لكي تكون الرحلات قابلة للمقارنة بين الفصول، يُصحّح R_batt إلى درجة الحرارة المرجعية 25 درجة مئوية.\n\nيستخدم التصحيح معادلة أرهينيوس (نموذج كيميائي قياسي يصف كيف تتغيّر المعدلات — والمقاومة — مع الحرارة):\n\nR_25°C = R_measured / exp((Ea/R_gas) × (1/T_meas − 1/298.15))\n\nEa (طاقة التنشيط) افتراضيًا 20 كيلوجول/مول، وهي قيمة نموذجية لليثيوم-أيون. إذا كانت سجلاتك تغطي تغيّرًا في الحرارة لا يقل عن 5 درجات، فيمكن للتطبيق معايرة Ea تلقائيًا من تاريخ قيادتك الخاص.</string>
+    <string name="info_s6_i2int_title">I_phase2_Int — الجرعة الحرارية</string>
+    <string name="info_s6_i2int_body">يُكامل هذا المؤشر مربع تيار الطور على زمن الرحلة:\n\nI²_int = (∫ I_phase² dt) / T_ride\n\nيُحسب التكامل بقاعدة شبه المنحرف باستخدام الطوابع الزمنية الفعلية عندما تكون متاحة، أو بخطوة احتياطية قدرها 0.1 ثانية. رفع التيار إلى تربيع يجعله متناسبًا مع حرارة جول — مضاعفة التيار تُربّع الحرارة. التطبيع بزمن الرحلة يجعل الجلسات الطويلة الهادئة والقصيرة العدوانية قابلة للمقارنة على مستوى الرحلة.\n\nيعرض المخطط كلاً من الجرعة لكل رحلة (المحور الأيسر) والمجموع التراكمي من الرحلة 1 إلى N (المحور الأيمن، خط متقطع رمادي).\n\nI_phase2_Int متاح فقط عندما يحفظ مسجّلك تيار الطور (EUC World أو WheelLog مع تفعيل ذلك العمود).</string>
+    <string name="info_expand_label">تفاصيل تقنية</string>
+    <string name="info_collapse_label">إخفاء التفاصيل</string>
+    <string name="info_s3_tech">R_pack_nominal = S × r_cell / P\n\nS = عدد الخلايا على التوالي (مُستنتج من أقصى جهد للحزمة)\nP = عدد الفروع المتوازية من الخلايا (قابل للضبط، الافتراضي 1)\nr_cell = المقاومة الداخلية النموذجية بالتيار المستمر لخلية جديدة من الكيمياء المحددة\n\nتُضبط قيمة P في نافذة إعداد MOSFET. لا تؤثر على حساب المقاومة — فقط على مضاعف عتبة إنذار R_nominal.</string>
+    <string name="info_m3_tech">R_mosfet_hot = R_ds(on)_25°C × (1 + α × (T_board − 25)) + R_wiring\n\nR_ds(on)_25°C = مقاومة التوصيل من نشرة بيانات MOSFET (تُدخل في الإعدادات)\nα = المعامل الحراري الخطي (الافتراضي 0.007 لكل درجة مئوية لـ MOSFET السيليكون)\nR_wiring = تقدير مقاومة الأسلاك (قابل للضبط)\n\nلأن R_ds(on)_25°C ثابت، لا يتتبّع R_mosfet_hot تقادم الترانزستورات. التدهور الحقيقي يظهر كارتفاع في R_eq_median بينما يبقى R_mosfet_hot مسطّحًا.</string>
+    <string name="info_s6_mosfet_tech">يُحسب R_eq_median دائمًا. يُطبَّع إلى 25 درجة مئوية عبر أرهينيوس، فيعطي R_eq_median_25C.\n\nعند ضبط معاملات MOSFET:\n  R_mosfet(T) = R_ds(on)_25°C × (1 + α × (T − 25)) + R_wiring\n  R_batt = max(0, R_eq_median − R_mosfet(T_board))\n  R_batt_median_25C = تصحيح أرهينيوس لـ R_batt\n\nبدون إعداد MOSFET لا يُحسب R_batt وR_batt_median_25C — الشيفرة لا تفترض أن R_eq ≈ R_batt.</string>
+    <string name="info_s6_i2int_tech">I²_int = (∫ I_phase² dt) / T_ride\n\nيُحسب التكامل بقاعدة شبه المنحرف باستخدام الطوابع الزمنية الفعلية عندما تكون متاحة، أو بخطوة احتياطية قدرها 0.1 ثانية. رفع التيار إلى تربيع يجعل المؤشر متناسبًا مع حرارة جول (P = R·I²). التطبيع بزمن الرحلة يجعل الرحلات الطويلة الهادئة قابلة للمقارنة مع القصيرة العدوانية على مستوى الرحلة.\n\nيعرض المخطط كلاً من الجرعة لكل رحلة (المحور الأيسر) والمجموع التراكمي من الرحلة 1 إلى N (المحور الأيمن، خط متقطع رمادي).</string>
+    <string name="import_warn_title">استيراد أرشيف EUC SoH</string>
+    <string name="import_warn_body">يمكن استيراد الأرشيفات التي صدّرها EUC SoH فقط. سيتم التحقق من الأرشيف قبل فك الضغط — أي أرشيف لا يجتاز التحقق سيُرفض.</string>
+    <string name="import_warn_filename_example">WheelName_SoH_YYYYMMDD_HHMMSS.zip</string>
+    <string name="import_warn_continue">اختيار أرشيف</string>
+    <string name="import_extracting_title">جارٍ فك ضغط الأرشيف…</string>
+    <string name="onboarding_next">التالي</string>
+    <string name="onboarding_prev">السابق</string>
+    <string name="onboarding_finish">إنهاء</string>
+    <string name="onboarding_skip">تخطي</string>
+    <string name="onboarding_welcome_title">مرحبًا بك في EUC SoH Analyzer</string>
+    <string name="onboarding_welcome_body">يحلل هذا التطبيق سجلات رحلات EUC لديك ليتتبّع صحة البطارية وإلكترونيات القدرة مع الزمن.\nلنلقِ نظرة سريعة على الميزات الرئيسية.</string>
+    <string name="onboarding_scan_title">افحص سجلاتك</string>
+    <string name="onboarding_scan_body">اضغط على تحديث للبحث عن ملفات سجلات WheelLog وEUC World وDarknessBot على الجهاز.\nتظهر الدواليب المكتشفة في القائمة أدناه.</string>
+    <string name="onboarding_info_title">اقرأ القسم المعلوماتي</string>
+    <string name="onboarding_info_body">اقرأ القسم المعلوماتي لتفهم كيف يعمل التطبيق وما الذي يحسبه بالضبط.</string>
+    <string name="onboarding_darknessbot_title">مفتاح DarknessBot</string>
+    <string name="onboarding_darknessbot_body">فعّل هذا المفتاح لتضمين ملفات DarknessBot (‎.dbb) في التحليل.\nملاحظة: بيانات DarknessBot محدودة الدقة لبعض ماركات الدواليب.</string>
+    <string name="onboarding_import_title">استيراد أرشيف EUC SoH</string>
+    <string name="onboarding_import_body">اختر أرشيف EUC SoH لاستيراد البيانات إلى الهاتف وربط تاريخ دولاب بالتحليل</string>
+    <string name="onboarding_analyze_title">حلّل دولابًا</string>
+    <string name="onboarding_analyze_body">اختر دولابًا من القائمة ثم اضغط على زر تحليل لبدء تحليل SoH. تظهر النتائج عند اكتمال المعالجة.</string>
+    <string name="onboarding_export_title">صدّر نتائجك</string>
+    <string name="onboarding_export_body">بعد التحليل يمكنك تصدير النتائج بصيغة PDF أو CSV أو أرشيف ZIP كامل من شاشة النتائج.</string>
+    <string name="onboarding_results_welcome_title">نظرة عامة على النتائج</string>
+    <string name="onboarding_results_welcome_body">يعرض هذه الشاشة مؤشرات SoH للدولاب المحدد.\nيمكنك عرض البيانات التفصيلية والمخططات وتصدير التقارير.</string>
+    <string name="onboarding_results_files_title">تفاصيل الملفات</string>
+    <string name="onboarding_results_files_body">اضغط على زر الملفات لرؤية ملفات السجلات التي استُخدمت أو رُفضت للتحليل.</string>
+    <string name="onboarding_results_charts_title">المخططات</string>
+    <string name="onboarding_results_charts_body">اضغط على زر المخططات لرؤية مخططات غاوس والاتجاه وCUSUM ونقطة الانعطاف لمؤشرات دولابك.</string>
+    <string name="onboarding_results_export_pdf_title">تصدير PDF</string>
+    <string name="onboarding_results_export_pdf_body">اضغط على أيقونة PDF لتصدير ملف PDF بنتائج التحليل التفصيلية، متضمنة البيانات وكل صور المخططات.</string>
+    <string name="onboarding_results_export_csv_title">تصدير CSV</string>
+    <string name="onboarding_results_export_csv_body">اضغط على أيقونة CSV لتصدير ملف CSV ملخّص للتحليل.</string>
+    <string name="onboarding_results_export_archive_title">تصدير الأرشيف</string>
+    <string name="onboarding_results_export_archive_body">اضغط على أيقونة الأرشيف لتصدير ملف ZIP يتضمن تقرير PDF وبيانات CSV وكل صور المخططات.</string>
+    <string name="onboarding_results_export_share_title">مشاركة النتائج</string>
+    <string name="onboarding_results_export_share_body">عند إنشاء ملف (csv أو pdf أو zip) يمكنك مشاركته بزر مشاركة. زر مشاركة يرسل آخر ملف تم إنشاؤه فقط</string>
+    <string name="onboarding_help_cd">إظهار دليل الترحيب</string>
 </resources>
