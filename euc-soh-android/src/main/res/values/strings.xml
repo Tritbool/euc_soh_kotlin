@@ -237,6 +237,9 @@
     <string name="import_error_manifest_missing">This archive does not contain a manifest. It was not created by EUC SoH or the archive is corrupted.</string>
     <string name="import_error_hmac_invalid">The archive signature is invalid. The archive may have been modified outside of EUC SoH.</string>
     <string name="import_error_file_corrupted">One or more files in the archive are corrupted. The SHA-256 checksum does not match.</string>
+    <string name="import_error_unsupported_version">This archive was written by a newer version of the app. Update EUC SoH to open it.</string>
+    <string name="import_error_unexpected_entry">The archive contains a file its manifest does not declare. It may have been tampered with.</string>
+    <string name="unknown_wheel">unknown wheel</string>
 
 
     <string name="info_s6_title">How the metrics are computed</string>

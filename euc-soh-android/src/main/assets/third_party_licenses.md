@@ -1,7 +1,7 @@
 
 # Android dependencies
 ## Dependency License Report
-_2026-10-14 16:00:14 CEST_
+_2026-11-29 22:20:42 CET_
 ## Apache License, Version 2.0
 
 **1** **Group:** `androidx.activity` **Name:** `activity-compose` **Version:** `1.13.0` 
