@@ -2,9 +2,9 @@ name: Run Tests
 
 on:
   push:
-    branches: [ main, dev, feature/* ]
+    branches: [ main, dev, feature/*, vibe/** ]
   pull_request:
-    branches: [ main, dev ]
+    branches: [ main, dev, vibe/** ]
 
 jobs:
   test:
