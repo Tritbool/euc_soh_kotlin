@@ -279,4 +279,7 @@
     <string name="onboarding_results_export_share_title">แบงปนผลลัพธ</string>
     <string name="onboarding_results_export_share_body">เมือคณสรางไฟล (csv, pdf หรือ zip) แลว สามารถแบงปนไดดวยปุม แบงปน ปุม แบงปน จะสงเฉพาะไฟลที่สรางลาลุดเทาานั้น</string>
     <string name="onboarding_help_cd">แสดงคูมือต้อนรบั</string>
+    <string name="import_error_unsupported_version">อาร์ไคฟ์น้ีเขียนโดยแอปเวอร์ชันใหม่กว่า อัปเดต EUC SoH เพื่อเปิด</string>
+    <string name="import_error_unexpected_entry">อาร์ไคฟ์มีไฟล์ท่ีรายการแสดง (manifest) ไม่ประกาศไว้ อาจถูกแก้ไขดัดแปลง</string>
+    <string name="unknown_wheel">ล้อที่ไม่ทราบ</string>
 </resources>

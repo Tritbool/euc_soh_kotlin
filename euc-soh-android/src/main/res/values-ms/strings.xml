@@ -279,4 +279,7 @@
     <string name="onboarding_results_export_share_title">Kongsi keputusan</string>
     <string name="onboarding_results_export_share_body">Setelah anda menjana satu fail (csv, pdf atau zip), anda boleh berkongsikannya dengan butang Kongsi. Butang Kongsi hanya berkongsi fail yang terakhir dijana</string>
     <string name="onboarding_help_cd">Papar panduan alu-aluan</string>
+    <string name="import_error_unsupported_version">Arkib ini ditulis oleh versi aplikasi yang lebih baharu. Kemas kini EUC SoH untuk membukanya.</string>
+    <string name="import_error_unexpected_entry">Arkib ini mengandungi fail yang tidak diisytiharkan oleh manifesnya. Ia mungkin telah diganggu gugat.</string>
+    <string name="unknown_wheel">roda tidak diketahui</string>
 </resources>

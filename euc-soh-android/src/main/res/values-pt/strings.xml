@@ -258,4 +258,7 @@
     <string name="onboarding_results_export_share_title">Partilhar resultados</string>
     <string name="onboarding_results_export_share_body">Depois de gerar um ficheiro (csv, pdf ou zip), pode partilhá-lo com o botão Partilhar. O botão Partilhar partilha apenas o ficheiro gerado mais recentemente</string>
     <string name="onboarding_help_cd">Mostrar o guia de apresentação</string>
+    <string name="import_error_unsupported_version">Este arquivo foi criado por uma versão mais recente da aplicação. Atualize o EUC SoH para o abrir.</string>
+    <string name="import_error_unexpected_entry">O arquivo contém um ficheiro que o seu manifesto não declara. Poderá ter sido adulterado.</string>
+    <string name="unknown_wheel">roda desconhecida</string>
 </resources>

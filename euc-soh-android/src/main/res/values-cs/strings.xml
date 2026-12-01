@@ -258,4 +258,7 @@
     <string name="onboarding_results_export_share_title">Sdílet výsledky</string>
     <string name="onboarding_results_export_share_body">Až vygenerujete soubor (csv, pdf nebo zip), můžete ho sdílet tlačítkem Sdílet. Tlačítko Sdílet sdílí pouze naposledy vygenerovaný soubor</string>
     <string name="onboarding_help_cd">Zobrazit uvítacího průvodce</string>
+    <string name="import_error_unsupported_version">Tento archiv zapsala novější verze aplikace. Pro otevření aktualizujte EUC SoH.</string>
+    <string name="import_error_unexpected_entry">Archiv obsahuje soubor, který jeho manifest nedeklaruje. Mohl být poznamenán.</string>
+    <string name="unknown_wheel">neznámé kolo</string>
 </resources>

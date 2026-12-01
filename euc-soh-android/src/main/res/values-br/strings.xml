@@ -113,4 +113,150 @@
     <string name="mosfet_current_nparallel">Kevret: %1$dP</string>
     <string name="analyzing_phase">O vont d\'ober un enklask</string>
     <string name="calibrating_phase">O vont d\'ober ur c\'halib</string>
+    <string name="analyze_button_mock">Dezrann</string>
+    <string name="info_title">A-zivoud EUC SoH</string>
+    <string name="offline_claim">Prevezded da gentañ</string>
+    <string name="offline_claim_exlain">EUC SoH a stek war jediñ stadegoù diwar dielfennañ ar marilhadoù lec\'hel EUC. Pep tra a c\'hoarvez ha chom war ho troc\'h.</string>
+    <string name="offline_claim_text" formatted="false">EUC SoH a ya en-dro 100% hep kennask</string>
+    <string name="offline_claim_b1">Dastum roadel ebet</string>
+    <string name="offline_claim_b2">Eskemm rouedad ebet</string>
+    <string name="offline_claim_b3">Mezerezh serret ebet</string>
+    <string name="offline_claim_b4">Trede parti ebet</string>
+    <string name="info_s1_title">Ar pezh a ra ar benveg-mañ — ha ar pezh na ra ket</string>
+    <string name="info_s1_does">EUC SoH a lenn ar restroù CSV produet gant WheelLog pe EUC World ha heuliañ a ra emzalc\'h ho pakad batiri war milieroù a gilometradoù. E goulenn pennañ : ha diaesoc\'h eo deuet da vout kas ar reer dre ar pakad ? Evel un batariezh AA kozh a ziskouez c\'hoazh 1,5 V met na c\'hallas ket enaouiñ ur LED sklaer ken ur pakad EUC a goshañ a ra e c\'hallazi da roiñ ar reer ent mat — ar tensiun a gouezh muioc\'h dindan karg, ar gwrez a sav. EUC SoH a volz ar dirift-mañ tro-ha-tro ha raktreiñ a ra deoc\'h pa dremen heñvelsterioù talvoudus.</string>
+    <string name="info_s1_does_not_title">Ar pezh NA RA ket :</string>
+    <string name="info_s1_limit1">Na raglav ket ur bedalc\'h resis.</string>
+    <string name="info_s1_limit2">Na erlec\'hiañ ket an amprouadurioù dorn-ha-dorn (oseilloskop, tro-karg/diskarg reoliet, pe ur benveg diagnoz BMS — reizhiad merañ ar batiri).</string>
+    <string name="info_s1_limit3">Na geñveriañ ket ho rod ouzh re varc\'hogerien all — pep rod he deus he menveg hec\'h-unan.</string>
+    <string name="info_s1_limit4">Daveek eo an diskouezvesterioù, ket absolo : ur R_eq uhel na dalvez ket eo fall ar batiri hec\'h-unan — hepken en deus diriftet diouzh he bazenn-vevenn hec\'h-unan. Hag ur menveg eo R_eq, ket enepstad volzet : dielfennet eo diouzh ken na gouezh tensiun ar pakad dindan karg, neuze lennit-an evel un menveg eus ken na diaes eo kas ar reer dre ar guelhiad galloud a-bezh, ket evel ohmoù a c\'hallfec\'h gwiriañ gant ur multimetre.</string>
+    <string name="info_s2_title">Penaos ober diwar an disoc\'hoù</string>
+    <string name="info_s2_intro">Ar c\'hlemmoù-skourj a geñveria pep tro nevez ouzh istor ar rod-heñvel. Ar mezerezh a jef un keidenn hag ur skignadur tipikel eus an holl droioù tremenet, ha merkañ a ra ken na pell emañ an talvoudoù diwezhañ diouzh ar bazenn-se :</string>
+    <string name="info_s2_alarm_danger_label">Arvar — en desped sklaer</string>
+    <string name="info_s2_alarm_danger_desc">Pell e-maez ar renkad normal evit ar rod-mañ eo an talvoud. Digreskit ar marc\'hatagreder (buanaat kreñv, marc\'hata gant ur batiri gwan), gwiriait ho kenneudirioù, ha soñjit en un erbedadur micherel a-raok peuc\'hwiad hir bennak.</string>
+    <string name="info_s2_alarm_orange_label">Diwall — dirift kentañ</string>
+    <string name="info_s2_alarm_orange_desc">Diriftañ a ra an talvoud diouzh e bazenn. Netra a-hudek, met talvoudus eo evezhiañ. Gwiriait aliesoc\'h.</string>
+    <string name="info_s2_alarm_green_label">Normal — er renkad gortozet</string>
+    <string name="info_s2_alarm_green_desc">Mentadoù er renkad gortozet evit istor ar rod-mañ.</string>
+    <string name="info_s2_action">Pa dar ur c\'hlemm-skourj arvar war R_eq pe R_batt : chomit hep marc\'hata gant ur batiri tost-goulo, chomit hep marc\'hata kreñv padus (tornaouoù izel, karg pouezus). Implijit ar grafikoù trend ha CUSUM (un algorityom stadoniel a zalc\'h pa teur ur dirift abada da vezañ a-bouez) da gavout pa oa kroget an diskar.</string>
+    <string name="info_s3_title">Penaos e oar ar mezerezh petra a ra un enepstad « normal »</string>
+    <string name="info_s3_intro">Da c\'houzout m\'eo arvarus hoc\'h enepstad volzet en deus ar mezerezh ezhomm ur menveg : petra a volzfe ur pakad nevez yac\'h eus ar seurt-heñvel ? Dielfennañ a ra anezhañ ent emgefre diwar ar tensiun brasañ gwelvet en ho marilhadoù — netra ezhomm da vezañ enskrivet patrom ar gell dorn-ha-dorn. Ur tensiun pakad uheloc\'h a dalvez muioc\'h a gelloù heñvelstumm, ha neuze enepstad hollek uheloc\'h.\n\nDiwar ar tensiun brasañ-se e tifin ar mezerezh an niver a gelloù heñvelstumm ha klask a ra un enepstad diabarzh tipikel evit kelloù nevez eus ar gimist-se (furm 18650 pe 21700) diwar daolennoù roadennoù publik.</string>
+    <string name="info_s3_formula">R_pack_nominal = S × r_cell / P\n\nma S = niver a gelloù heñvelstumm, P = niver a gelloh par-eeun (kefluniet, 1 dre ziouer)</string>
+    <string name="info_s3_detail">Ar talvoud menveg-se a ya en-dro evel ur roued surentez absolo : mem pa vije bet hoc\'h rod o volzañ uhel atav (neuze diazezet eo ar bazenn stadoniel dija), e tarzh ur c\'hlemm-skourj ma tremen R_eq ur liesment kefluniet eus talvoud gortoz ur pakad nevez (1,8× dre ziouer). Ar-se a zalc\'h ar roedoù a oa diskaret dija pa \'z eo bet kroget ganeoc\'h da varilhañ.</string>
+    <string name="info_s3_example_title">Skouer</string>
+    <string name="info_s3_example">Ur rod 100V en deus alies kelloù 24S. Gant r_cell = 80 mΩ (21700 nevez) ha P = 1 : R_nominal = 24 × 0,080 / 1 = 1,92 Ω. Ur R_eq_median volzet a 3,5 Ω a vije ~1,8× an hini normol, o tizhouniñ ar c\'hlemm-skourj absolo.</string>
+    <string name="info_s3_note">Gallout a ra an talvoud P bezañ lakaet er prenestr kefluniañ MOSFET (park \"N kelloù par-eeun\"). Na afetañ ket jediñ an enepstad — ar liesment a zalc\'h c\'hlemm-skourj R_nominal hepken.</string>
+    <string name="info_s4_title">Mentadoù pennañ ha penaos o lenn</string>
+    <string name="info_m1_name">R_eq_median (mΩ)</string>
+    <string name="info_m1_desc">An niver yec\'hed pennañ — ur mentad menveg, ket un enepstad na c\'hallfec\'h volzañ gant ur multimetre. Heuliañ a ra ken na start emañ ar guelhiad galloud a-bezh o stankañ red ar reer e-pad un tro — evel ur rustr en un tiop. Uheloc\'h = muioc\'h a enepstad = muioc\'h a dempader kollet dindan karg = nebeutoc\'h a blas surentez.\n\nJeded evel median an holl skwerioù tizh uhel ha karg uhel en un dro.</string>
+    <string name="info_m1_interp">R_eq_median eo an dihunañ c\'hlemm-skourj pennañ. Tapout a ra an diskar ne ra fomm eus e orin — kelloù, tresistorioù galloud (MOSFET), pe chadennadur — met na lavar ket deoc\'h petra a zo o tammout.\n\nDa asur an dirift : SAG ha R_batt o sevel a ra mennozh d\'ar c\'helloù ; temp_board_max o sevel gant SAG stabil a ra mennozh d\'ar MOSFET. Ar mentadoù all a zispleg ar pezh a rannbenn R_eq_median.</string>
+    <string name="info_m2_name">R_batt_median_25C (mΩ)</string>
+    <string name="info_m2_desc">Enepstad ar c\'helloù hepken — gant perzhadur an tresistorioù galloud (MOSFET) hag ar chadennadur lamet kuit. Reizhet eus ar wrez da 25°C evit ma vefe keveriadus an troioù goañv ha hañv.\n\nDispoableb hepken m\'eo bet enskrivet ganeoc\'h ar parmetradoù MOSFET er c\'hefluniadurioù. Heptan e vez diskouezet R_eq_median_25C er lec\'h — ennañ ar guelhiad a-bezh.</string>
+    <string name="info_m2_interp">Kreskiñ a-raok war kantadoù a droioù = goshañ normal ar c\'helloù. Lamadenn spontus = posupl eo damm ur bell, kenner fall, pe damm ar BMS (reizhiad merañ ar batiri). Plad tra ma ya R_eq war gresk = mat eo ar c\'helloù, sellit ouzh ar MOSFET pe ar chadennadur.</string>
+    <string name="info_m3_name">R_mosfet_hot (mΩ)</string>
+    <string name="info_m3_desc">Enepstad savet an tresistorioù galloud (MOSFET) war o gwrez oberiañ. Jeded diwar enepstad enaouet an daolenn roadennoù en deus bet enskrivet, skalaet gant ken na ya an enepstad war gresk gant ar wrez. Ur patrom sevel eo — na ziuzaat a ra pa ya an tresistorioù war gos.</string>
+    <string name="info_m3_interp">Abalamur m\'eo R_ds(on)_25°C un digemmenn sevel er patrom, na heuilh ket R_mosfet_hot war-zu goshañ ar MOSFET ent eeun. Ar pezh a tap eo ar c\'hemm termek tro-dro d\'ar bazenn sevel-se.\n\nAn diskar gwirion eus ar MOSFET (enepstad stad-enaouet kresket abalamur d\'ar c\'houmoul oksid, skuizhder an neudennoù stag, etc.) a zeuio war wel er R_eq_median o vont war gresk gant an amzer — ket er R_mosfet_hot e-unan.\n\nAr sin diagnosis eus un damm MOSFET eo : R_eq_median o vont war gresk + temp_board_max o kreskiñ en drokou galloud keveriadus + SAG o chom stabil (kelloù c\'hoazh yac\'h). Ma ya SAG ha R_batt war gresk ivez, ledanoc\'h eo an diskar.</string>
+    <string name="info_m4_name">sag_95p / sag_max (V)</string>
+    <string name="info_m4_desc">Ken na gouezh ar tensiun dindan karg kreñv. Evel strink ur boutailh dour kalet : ur pakad a ya war gos en deus da labourat startoc\'h da gas ar reer-heñvel, ha ar tensiun a ziskar muioc\'h. Volzet evel an torr etre ar tensiun diskuizh ha ar tensiun gwirion e-pad ar prantadoù goulenn uhel.</string>
+    <string name="info_m4_interp">Ur sag uhel a vihana an torr etre ar tensiun gwirion ha talc\'had troc\'ha ar stlennek. Arvarus-bras gant ur batiri gwan pe en amzer yen — gallout a ra ar stlennek troc\'ha ar galloud dic\'hortoz e-pad ur buanaat kreñv.</string>
+    <string name="info_m5_name">v_min_strong (V)</string>
+    <string name="info_m5_desc">Ar tensiun izelañ en deus tizhet ar pakad e-pad ur prantad karg kreñv. Ken na tosta d\'ho talc\'had troc\'ha stlennek, bihanoc\'h ar plas hoc\'h eus a-raok un troc\'ha spontus.</string>
+    <string name="info_m5_interp">O vont war zigresk gant an amzer = plas surentez o vihanaat. Ur talvoud o vont dindan talc\'had troc\'ha ho stlennek a dalvez posupl eo un troc\'ha spontus e-pad ur buanaat kreñv.</string>
+    <string name="info_m6_name">temp_board_max (°C)</string>
+    <string name="info_m6_desc">Ar wrez brasañ en deus tizhet plenn ar reoliour e-pad un dro. Implijet evel menveg eus ar wrez en diabarzh an tresistorioù galloud, a ya en-dro tommoc\'h eget gorread ar blenn met na c\'haller ket o volzañ eeun diwar ar marilhadoù.</string>
+    <string name="info_m6_interp">Un trend war gresk en un nerzh marc\'hata heñvel a dalvez e sav ar wrez buanoc\'h eget kent — ur sin eus ur c\'hharuster termek diskaret (pate termek sec\'het, tresistorioù o koshañ). Tommder uhel padus a buanaat an damm.</string>
+    <string name="info_m7_name">i_95p / i_max (A)</string>
+    <string name="info_m7_desc">Ken na strivoet eo ar pakad dre electrek. Reer uhel = striv uhel war ar c\'helloù hag war an tresistorioù galloud.</string>
+    <string name="info_m7_interp">C\'hlemmoù-skourj war ar mentadoù-se a ra mennozh eus un droioù marc\'hata dishin-agressiv (buanaat uhel, douar izel). Reerioù uhel a buanaat diskar ar batiri hag ar MOSFET.</string>
+    <string name="info_footer">Mezerezh enkorf digor enklask eo EUC SoH. Menveg hepken eo an disoc\'hoù. Roit lañs d\'ar surentez atav ha goulennit gant un teknisyen gouestlet evit divizoù endalc\'hañ.</string>
+    <string name="info_m8_name">I_phase2_Int (A²·s/km)</string>
+    <string name="info_m8_desc">Ur volz eus ar c\'harg termek hollek lakaet dre ar renkad galloud dre dro. Daoublet ar reer a werinadek ar wrez (efed reer²) — neuze ur prantad berr hag agressiv a c\'hall dougen muioc\'h a bouez termek eget un hir ha sioul. Normalaet dre c\'hilometrad evit ur c\'heñveriañ reizh etre troioù.</string>
+    <string name="info_m8_interp">Un dro eo pep poaz. Ur beg a dalvez e oa an prantad-se kreñv dre electrek. Ar linenn rikik (ahel dehou) a stoda ar doz termek hollek eus an dro 1 betek hiziv — implijit-an da vezañ gouest war istor hollek ar striv hoc\'h rod.\n\nDispoableb hepken pa varilh ho mezerezh marilhañ ar reer faz (EUC World pe WheelLog gant ar bann-se enaouet).</string>
+    <string name="info_s5_title">Lenn ar grafikoù : skouerioù</string>
+    <string name="info_graph_ok_title">Profil normal — rod stabil</string>
+    <string name="info_graph_ok_desc">R_eq_median a fluktu tro-dro d\'ur bazenn plad war milieroù a gilometradoù. Chom a ra ar poazioù er bandenn gwer-orañjez hep trend war gresk. Setu petra ra ur pakad yac\'h ha stabil.</string>
+    <string name="info_graph_ko_title">Profil en desped — dirift sklaer</string>
+    <string name="info_graph_ko_desc">R_eq_median a ya war gresk ingal eus ~0,12 Ω da greñv 0,40 Ω war 27 000 km, o treuziñ ar bandenn diwall ha diwezhatoc\'h talc\'had an Arvar. Begoù kreñv a ra an droioù diwezhañ. Diskar buanaet eo — abeg eo kement all ar tizh kreskiñ hag an talvoud absolo.</string>
+    <string name="info_graph_legend_green">Linenn wer : bandenn −1σ (dindan ar geidenn)</string>
+    <string name="info_graph_legend_orange">Linenn orañjez : talc\'had +1σ (diwall kentañ)</string>
+    <string name="info_graph_legend_red">Linenn rikik ruz : talc\'had an Arvar (µ + 2σ pe absolo)</string>
+    <string name="files_open_with">Digeriñ gant…</string>
+    <string name="darknessbot_toggle_label">Enkorfañ restroù DarknessBot (.dbb)</string>
+    <string name="darknessbot_warning_title">Roadennoù DarknessBot — resisder bevennet</string>
+    <string name="darknessbot_warning_body">Na zispartiañ a ra DarknessBot ar reer faz diouzh ar reer batiri. Ma kinnig hoc\'h rod ar reer faz (Gotway/Begode dreist-holl), jedadurioù R_eq ha R_batt a vo fizikel faos.\n\nEnaouit-an evit enklask hepken — na implijit-an ket da ziañfat stad yec\'hed gwirion ar batiri.</string>
+    <string name="darknessbot_warning_confirm">Enaouaat memkent</string>
+    <string name="darknessbot_warning_cancel">Nullañ</string>
+    <string name="import_archive_button">Enporzh ur c\'haravel</string>
+    <string name="import_confirm_title">Enporzh ur c\'haravel</string>
+    <string name="import_confirm_file">Restr : %1$s</string>
+    <string name="import_confirm_wheel_mac">MAC ar rod : %1$s</string>
+    <string name="import_confirm_file_count">Restroù er c\'haravel : %1$d</string>
+    <string name="import_confirm_no_manifest">Na endalc\'h ket ar c\'haravel-mañ ur manifest reizh. N\'eo ket bet krouet gant EUC SoH.</string>
+    <string name="import_confirm_warning">Enporzhit hepken ar c\'haravelioù krouet gant EUC SoH (furm anv restr : WheelName_SoH_YYYYMMDD_HHMMSS.zip). Gwiriaet e vo antinder ar c\'haravel a-raok an tennerañ.</string>
+    <string name="import_confirm_extract">Tennerañ</string>
+    <string name="info_s6_req_title">R_eq — menveg karg kevertin</string>
+    <string name="info_req_proxy_note">Ur enepstad na c\'hallfec\'h volzañ gant ur multimetre eo R_eq. Dielfennet eo diwar ken na gouezh tensiun ar pakad tra ma tenn ar rod ar reer, neuze e stoda ar c\'helloù, an tresistorioù galloud, ar chadennadur hag ar c\'hennedirioù en un niver hepken — ha kerc\'hat a ra gant ar wrez, ar stad-karg ha ken na marc\'hataet hoc\'h eus kreñv. Ar pennad-skrid war ar pezh emañ ar mezerezh-se diazezet a galv anezhañ ar Equivalent Load Proxy (ELP) abalamur d\'ar abeg-se resis. Trejait-an evel ur menveg hoc\'h eus da heuliañ ouzh hoc\'h istor hoc\'h-unan, ket evel un enepstad absolo en ohmoù.</string>
+    <string name="info_s6_req_body">Alc\'hwez Ohm : diskar tensiun = reer × enepstad. Pa denn ar rod ar reer, e kouezh tensiun ar pakad dindan ar pezh a vije e diskuizh. Ken na brasoc\'h ar diskar evit ar reer-heñvel, ken na uheloc\'h an enepstad.\n\nEvit pep tro e tibab ar mezerezh ar skwerioù war ur tizh &gt; 20 km/h gant ur reer a-bouez :\n\nR_eq = (V_idle − V_volzet) / |I_batiri|\n\nAr tensiun diskuizh lec\'hel eo V_idle (adsevel diwar prantadoù berr e reer izel e-pad an tro). Median eo R_eq_median eus an holl dalvoudoù dre skwer war an tro a-bezh.</string>
+    <string name="info_s6_vidle_title">V_idle — tensiun lec\'hel hep karg</string>
+    <string name="info_s6_vidle_body">Kemmañ a ra tensiun diskuizh ur batiri tra ma tilevar (efed ar stad-karg). Ober gant ur tensiun hepken e penn-kentañ un dro a rafe fazioù war prantadoù hir.\n\nAr mezerezh a gav prantadoù berr ma emañ ar reer tost da mann (|I| &lt; 3 A evit 5 s da nebeutañ, hep diskar tensiun spontus) hag entreizh a ra ur droc\'henn leun drezo. Reiñ a ra ur tensiun diskuizh lec\'hel evit pep prantad eus an dro, o heuliañ an SoC en-dro naturel hep ur volz SoC sklaer.</string>
+    <string name="info_s6_mosfet_title">R_mosfet ha R_batt — rannañ an enepstad</string>
+    <string name="info_s6_arrhenius_title">Reizhadur ar wrez da 25°C</string>
+    <string name="info_s6_arrhenius_body">Ur batiri yen a vol un enepstad diabarzh uheloc\'h eget un tomm — mem pa vije e perfekt yec\'hed. Evit keveriaadus an troioù etre ar rannvedoù e vez reizhet R_batt da un temperadur menveg a 25°C.\n\nAr reizhadur a implij ar c\'horfefadenn Arrhenius (ur patrom gimist standard evit gouzout penaos e kemmoù ar ratadoù — hag an enepstad — gant ar wrez) :\n\nR_25°C = R_volzet / exp((Ea/R_gas) × (1/T_vol − 1/298,15))\n\n20 kJ/mol eo Ea (energiezh aktivadur) dre ziouer, tipikel evit Li-ion. Ma strobinl ho marilhadoù nebeutañ 5°C eus kemm ar wrez, e c\'hall ar mezerezh kalibrat Ea ent emgefre diwar hoc\'h istor marc\'hata hoc\'h-unan.</string>
+    <string name="info_s6_i2int_title">I_phase2_Int — doz termek</string>
+    <string name="info_s6_i2int_body">Enkorfañ a ra ar mentad-mañ karrez ar reer faz war hirder an tro :\n\nI²_int = (∫ I_faz² dt) / T_tro\n\nJeded eo an enkorfadenn gant reolenn ar trapez o implijout an amzeriadur gwirion pa vez dispoableb, pe ur diskar 0,1 s. Karreziañ ar reer a ra anezhañ proporsionel d\'ar tomadur Joule — daoublet ar reer a werinadek ar wrez. Normalañ dre hirder an tro a ra un hir sioul hag ur prantad berr agressiv keveriadus dre dro.\n\nDiskouez a ra ar grafikoù an doz dre dro (ahel kleiz) hag ur som hollek eus an dro 1 da N (ahel dehou, linenn louet rikik).\n\nDispoableb eo I_phase2_Int hepken pa varilh ho marilier ar reer faz (EUC World pe WheelLog gant ar bann-se enaouet).</string>
+    <string name="info_expand_label">Munudoù teknikel</string>
+    <string name="info_collapse_label">Kuzhat ar munudoù</string>
+    <string name="info_s6_mosfet_tech">Jeded eo R_eq_median atav. Normalaet eo da 25°C dre Arrhenius da reiñ R_eq_median_25C.\n\nPa vez kefluniet ar parmetradoù MOSFET :\n  R_mosfet(T) = R_ds(on)_25°C × (1 + α × (T − 25)) + R_chadennadur\n  R_batt = max(0, R_eq_median − R_mosfet(T_plenn))\n  R_batt_median_25C = reizhadur Arrhenius R_batt\n\nHep kefluniañ MOSFET n\'eo ket jedet R_batt na R_batt_median_25C — na soñj ket ar c\'hod R_eq ≈ R_batt.</string>
+    <string name="info_s6_i2int_tech">I²_int = (∫ I_faz² dt) / T_tro\n\nJeded eo an enkorfadenn gant reolenn ar trapez o implijout an amzeriadur gwirion pa vez dispoableb, pe ur diskar 0,1 s. Karreziañ ar reer a ra ar mentad proporsionel d\'ar tomadur Joule (P = R·I²). Normalañ dre hirder an tro a ra an troioù hir sioul hag ar re berr agressiv keveriadus dre dro.\n\nDiskouez a ra ar grafikoù an doz dre dro (ahel kleiz) hag ur som hollek eus an dro 1 da N (ahel dehou, linenn louet rikik).</string>
+    <string name="import_warn_title">Enporzh ur c\'haravel EUC SoH</string>
+    <string name="import_warn_body">Ar c\'haravelioù ezporzhet gant EUC SoH hepken a c\'hall bezañ enporzhet. Gwiriaet e vo ar c\'haravel a-raok an tennerañ — pep karavel na c\'hallas ket ar gwiriañ a vo nac\'het.</string>
+    <string name="import_warn_filename_example">WheelName_SoH_YYYYMMDD_HHMMSS.zip</string>
+    <string name="import_warn_continue">Dibab ur c\'haravel</string>
+    <string name="import_extracting_title">O tennerañ ar c\'haravel…</string>
+    <string name="onboarding_next">War-lerc\'h</string>
+    <string name="onboarding_prev">A-raok</string>
+    <string name="onboarding_finish">Echuiñ</string>
+    <string name="onboarding_skip">Lezel a-gostez</string>
+    <string name="onboarding_welcome_title">Degemer mat er EUC SoH Analyzer</string>
+    <string name="onboarding_welcome_body">Dezrann a ra ar mezerezh-mañ ho marilhadoù marc\'hata EUC da heuliañ yec\'hed ar batiri hag an elektroneg galloud gant an amzer.\nGraomp ur tro berr eus ar c\'hallustedioù pennañ.</string>
+    <string name="onboarding_scan_title">Skañnit ho marilhadoù</string>
+    <string name="onboarding_scan_body">Pouezit war Hizivaat da glask restroù marilhañ WheelLog, EUC World ha DarknessBot war hoc\'h troc\'h.\nDiskouezet e vo ar roedoù kavet er roll dindan.</string>
+    <string name="onboarding_info_title">Lenn ar rann stouell</string>
+    <string name="onboarding_info_body">Lennit ar rann stouell da c\'houzout penaos e ya en-dro ar mezerezh, ha petra a jef e munudoù.</string>
+    <string name="onboarding_darknessbot_title">Enaouer DarknessBot</string>
+    <string name="onboarding_darknessbot_body">Enaouit an enaouer-mañ da enkorf restroù DarknessBot (.dbb) en dezrann.\nNotenn : bevennet eo resisder ar roadennoù DarknessBot evit lod a vrek\'hoù roedoù.</string>
+    <string name="onboarding_import_title">Enporzh ur c\'haravel EUC SoH</string>
+    <string name="onboarding_import_body">Dibabit ur c\'haravel EUC SoH da enporzh roadennoù war ho pellgomz ha enkorf istor ar rod en dezrann</string>
+    <string name="onboarding_analyze_title">Dezrann ur rod</string>
+    <string name="onboarding_analyze_body">Dibabit ur rod eus ar roll, ha pouezit war bouton an Dezrann da grogañ dezrann an SoH. Diskouezet e vo an disoc\'hoù pa vo echuet an processing.</string>
+    <string name="onboarding_export_title">Ezporzh ho disoc\'hoù</string>
+    <string name="onboarding_results_files_title">Munudoù ar restroù</string>
+    <string name="onboarding_results_files_body">Pouezit war bouton ar restroù da welout ar restroù marilhañ a zo implijet / nac\'het evit an dezrann.</string>
+    <string name="onboarding_results_charts_title">Grafikoù</string>
+    <string name="onboarding_results_charts_body">Pouezit war bouton ar c\'hrafikoù da welout ar grafikoù Gaussian, Trend, CUSUM ha Inflexion evit mentadoù hoc\'h rod.</string>
+    <string name="onboarding_results_export_pdf_title">Ezporzh PDF</string>
+    <string name="onboarding_results_export_pdf_body">Pouezit war an ikon PDF da ezporzh ur PDF a endalc\'h disoc\'hoù an dezrann e munudoù, o enkorf ar roadennoù hag an holl skeudennoù grafikoù.</string>
+    <string name="onboarding_results_export_csv_title">Ezporzh CSV</string>
+    <string name="onboarding_results_export_csv_body">Pouezit war an ikon CSV da ezporzh ur CSV gant diverradur an dezrann.</string>
+    <string name="onboarding_results_export_archive_title">Ezporzh ar c\'haravel</string>
+    <string name="onboarding_results_export_archive_body">Pouezit war ikon ar c\'haravel da ezporzh ur ZIP a endalc\'h ar danevell PDF, ar roadennoù CSV hag an holl skeudennoù grafikoù.</string>
+    <string name="onboarding_results_export_share_title">Rannañ an disoc\'hoù</string>
+    <string name="onboarding_results_export_share_body">Pa vez bet ganet ganeoc\'h ur restr (csv, pdf pe zip), e c\'hallit e rannañ dre ar bouton rannañ. Ar bouton rannañ a ra menveg ar restr diwezhañ ganet hepken</string>
+    <string name="onboarding_help_cd">Diskouez al leorniañ erbediñ</string>
+    <string name="onboarding_export_body">Goude an dezrann, e c\'hallit ezporzh an disoc\'hoù evel PDF, CSV pe ur c\'haravel ZIP leun eus ar skramm disoc\'hoù.</string>
+    <string name="onboarding_results_welcome_title">Roll general an disoc\'hoù</string>
+    <string name="onboarding_results_welcome_body">Diskouez a ra ar skramm-mañ mentadoù SoH ar rod dibabet.\nGallout a ra gwelout ar roadennoù munud, ar grafikoù hag ezporzh danevelloù.</string>
+    <string name="info_s3_tech">R_pack_nominal = S × r_cell / P\n\nS = niver a gelloù heñvelstumm (difinet diwar tensiun brasañ ar pakad)\nP = niver a chadennoù kelloù par-eeun (kefluniet, 1 dre ziouer)\nr_cell = enepstad diabarzh DC tipikel evit ur bell nevez eus ar gimist detektet\n\nGallout a ra an talvoud P bezañ lakaet er prenestr kefluniañ MOSFET. Na afetañ ket jediñ an enepstad — al liesment a zalc\'h c\'hlemm-skourj R_nominal hepken.</string>
+    <string name="info_m3_tech">R_mosfet_hot = R_ds(on)_25°C × (1 + α × (T_plenn − 25)) + R_chadennadur\n\nR_ds(on)_25°C = enepstad stad-enaouet eus an daolenn roadennoù MOSFET (enskrivet er c\'hefluniadurioù)\nα = c\'homfeziant termek linennel (0,007 /°C dre ziouer evit MOSFET Si)\nR_chadennadur = savetadur enepstad ar chadennadur (kefluniet)\n\nAbalamur m\'eo R_ds(on)_25°C un digemmenn sevel, na heuilh ket R_mosfet_hot goshañ an tresistorioù. War wel e teu ar diskar gwirion evel R_eq_median o kreskiñ tra chom a ra R_mosfet_hot plad.</string>
+    <string name="info_s6_mosfet_body">Jeded eo R_eq_median atav. Normalaet eo da 25°C dre Arrhenius da reiñ reqMedian25C — ar menveg karg kevertin eus ar guelhiad a-bezh (kelloù + MOSFET + chadennadur) reizhet eus ar wrez eo.\n\nN\'eo jedet R_batt (enepstad ar batiri dispartiet diouzh ar peurrest) hepken pa\'z eo kefluniet ar parmetradoù MOSFET :\nR_mosfet(T) = R_ds(on)_25°C × (1 + α × (T − 25)) + R_chadennadur\nR_batt = max(0, R_eq_median − R_mosfet(T_plenn))\nR_batt_median_25C = reizhadur Arrhenius R_batt\n\nHep kefluniañ MOSFET n\'eo diskouezet R_batt na R_batt_median_25C. Na soñj ket ar c\'hod R_eq ≈ R_batt — na glask ket ar rannañ nemetken.</string>
+    <string name="import_reading_manifest">O lenn ar c\'haravel…</string>
+    <string name="import_success_title">Enporzhadur berzhius</string>
+    <string name="import_success_body">Rod enporzhet : %1$s</string>
+    <string name="import_error_title">C\'hwitet eo an enporzhadur</string>
+    <string name="import_error_manifest_missing">Na endalc\'h ket ar c\'haravel-mañ ur manifest. N\'eo ket bet krouet gant EUC SoH pe siellet eo ar c\'haravel.</string>
+    <string name="import_error_hmac_invalid">Diresis eo sinadur ar c\'haravel. Gallout a ra ar c\'haravel bezañ bet kemmet er-maez eus EUC SoH.</string>
+    <string name="import_error_file_corrupted">Siellet eo unan pe vuioc\'h a restroù er c\'haravel. Na glot ket ar gwiriaadur SHA-256.</string>
+    <string name="import_error_unsupported_version">Skrivet eo bet ar c\'haravel-mañ gant ur stumm nevezoc\'h eus ar mezerezh. Hizivait EUC SoH da zigeriñ anezhañ.</string>
+    <string name="import_error_unexpected_entry">Endalc\'h a ra ar c\'haravel ur restr na zisklêr ket e vanifest. Gallout a ra bezañ bet trichelet.</string>
+    <string name="unknown_wheel">rod dianav</string>
+    <string name="info_s6_title">Penaos int jeded ar mentadoù</string>
 </resources>

@@ -258,4 +258,7 @@
     <string name="onboarding_results_export_share_title">結果を共有</string>
     <string name="onboarding_results_export_share_body">ファイル（csv、pdf、zip）を生成したら、「共有」ボタンで共有できます。「共有」ボタンは最後に生成したファイルのみを共有します</string>
     <string name="onboarding_help_cd">ようこそガイドを表示</string>
+    <string name="import_error_unsupported_version">このアーカイブはアプリの新しいバージョンによって作成されました。開くには EUC SoH を更新してください。</string>
+    <string name="import_error_unexpected_entry">アーカイブにマニフェストで宣言されていないファイルが含まれています。改ざんされている可能性があります。</string>
+    <string name="unknown_wheel">不明なホイール</string>
 </resources>

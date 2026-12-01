@@ -113,4 +113,150 @@
     <string name="mosfet_current_nparallel">Parallel: %1$dP</string>
     <string name="analyzing_phase">Analyzing</string>
     <string name="calibrating_phase">Calibrating</string>
+    <string name="analyze_button_mock">Bincika</string>
+    <string name="info_title">Game da EUC SoH</string>
+    <string name="offline_claim">Sirri da farko</string>
+    <string name="offline_claim_exlain">EUC SoH yana mai da hankali kan lissafin ƙididdiga daga binciken rubuce-rubucen EUC na gida. Duk komai yana faruwa kuma yana zaune a na\'urarka.</string>
+    <string name="offline_claim_text" formatted="false">EUC SoH yana aiki 100% ba tare da yanar gizo ba</string>
+    <string name="offline_claim_b1">Babu tattara bayanai</string>
+    <string name="offline_claim_b2">Babu musayar yanar gizo</string>
+    <string name="offline_claim_b3">Babu manhaja rufe</string>
+    <string name="offline_claim_b4">Babu ɓangare na uku</string>
+    <string name="info_s1_title">Abin da wannan kayan aikin yake yi — da abin da bai yi ba</string>
+    <string name="info_s1_does">EUC SoH yana karanta fayilolin CSV da WheelLog ko EUC World suke samarwa kuma yana bin diddigin yadda faket ɗin batir ɗinka ke ɗabi\'a a kan dubban kilomita. Babban tambayarsa: shin ya zama mafi wahala a tura gudana ta cikin faket? Kamar tsohuwar batir AA wadda har yanzu ke nuna 1.5 V amma ba za ta iya kunna fitilar LED mai haske ba, faket EUC mai tsufa yana asarar ikon bayar da gudana yadda ya kamata — ƙarfin volta yana faɗuwa ƙasa ƙarƙashin nauyi, zafi yana hawa. EUC SoH yana auna wannan karkatawa tafiya bayan tafiya kuma yana gargaɗe ka lokacin da ta wuce matakan muhimmanci.</string>
+    <string name="info_s1_does_not_title">Abin da BAI yi ba:</string>
+    <string name="info_s1_limit1">Ba ya hasashen tsawon rai daidai.</string>
+    <string name="info_s1_limit2">Ba ya maye gurbin gwaje-gwajen hannu (oscilloscope, zagayen caji/cirewa mai sarrafawa, ko na\'uraren binciken BMS — tsarin sarrafa batir).</string>
+    <string name="info_s1_limit3">Ba ya kwatanta tagullarka da na sauran masu gudu — kowace tagulla ita ce ma\'anaarta.</string>
+    <string name="info_s1_limit4">Alamu dangantaka ne, ba na kai tsaye ba: R_eq mai girma ba yana nufin batir ɗin yana da munci shi kaɗai ba — sai dai ya karkata daga ma\'ajinsa na baya. Kuma R_eq wakili ne, ba turjiya da aka auna ba: ana samunsa daga nisan da ƙarfin volta na faket ya faɗu ƙarƙashin nauyi, don haka karanta shi a matsayin ma\'aunin yadda da\'irar ƙarfi gaba ɗaya ta wahala a tura gudana ta ciki, ba a matsayin ohm da za ka iya tabbatarwa da multimita ba.</string>
+    <string name="info_s2_title">Yadda ake aiki da sakamakon</string>
+    <string name="info_s2_intro">Gargaɗin suna kwatanta kowace tafiya sabuwa da tarihin wannan tagulla ɗin. manhajar tana lissafin matsakaici da watsuwa ta yau da kullum daga duk tafiye-tafiye da suka wuce, kuma tana alamar nisan da ƙimar ƙarshe ke daga wannan ma\'aji:</string>
+    <string name="info_s2_alarm_danger_label">Haɗari — ba na al\'ada ba sarai</string>
+    <string name="info_s2_alarm_danger_desc">Ƙimar tana nesa wajen yankin al\'ada na wannan tagulla. Rage gudun hambararwa (hanzari mai ƙarfi, gudu da batir maras ƙarfi), duba haɗin kai, kuma yi la\'akari da binciken ƙwararru kafin kowace dogon tafiya.</string>
+    <string name="info_s2_alarm_orange_label">Gargaɗi — karkatawa da wuri</string>
+    <string name="info_s2_alarm_orange_desc">Ƙimar tana karkatawa daga ma\'ajinta. Babu gaggawa, amma yana da daraja a duba. Duba akai-akai.</string>
+    <string name="info_s2_alarm_green_label">Na al\'ada — a cikin yankin da ake tsammani</string>
+    <string name="info_s2_alarm_green_desc">Ma\'aunai a cikin yankin da ake tsammani don tarihin wannan tagulla.</string>
+    <string name="info_s2_action">Lokacin da gargaɗin haɗari ya kunne a R_eq ko R_batt: guje wa gudu da batir kusan maras komai, guje wa gudun hambararwa mai ci gaba (duwatsu masu ƙanƙara, nauyi mai nauyi). Yi amfani da jadawalin sauyi da CUSUM (dabarar ƙididdiga da ke gano lokacin da karkatawa a hankali ta zama mai muhimmanci) don samun lokacin da lalacewa ta fara.</string>
+    <string name="info_s3_title">Yadda manhajar ta san yadda turjiya « ta al\'ada » take</string>
+    <string name="info_s3_intro">Don sanin ko turjiyar da ka auna tana buƙatar gargaɗi, manhajar tana buƙatar ma\'ana: me faket sabo mai lafiya na irin wannan nau\'i zai auna? Yana kimanta shi ta atomatik daga mafi girman ƙarfin volta da ka ga a rubuce-rubucenka — babu buƙatar shigar da samfurin sel da hannu. Ƙarfin volta na faket mafi girma yana nufin sel fiye a jerin, wanda ke nufin turjiya gaba ɗaya mafi girma.\n\nDaga wannan mafi girman ƙarfin volta, manhajar tana ciro adadin sel a jerin kuma tana neman turjiya ta ciki ta yau da kullum don sabbin sel na wannan sinadari (tsari na 18650 ko 21700) daga takardun bayanan da aka wallafa.</string>
+    <string name="info_s3_formula">R_pack_nominal = S × r_cell / P\n\ninda S = adadin sel a jerin, P = adadin sel a layi ɗaya (mai daidaitawa, na asali 1)</string>
+    <string name="info_s3_detail">Wannan ƙimar ma\'ana tana aiki a matsayin tsaron lafiya na kai tsaye: ko da tagullarka ta kasance tana auna girma koyaushe (don haka ma\'ajin ƙididdiga ya riga ya matsa), gargaɗi zai kunna idan R_eq ya wuce ninkin da ake iya daidaitawa na ƙimar da ake tsammani na sabon faket (1.8× na asali). Wannan yana kama tagullolin da suka riga sun lalace lokacin da ka fara rubutawa.</string>
+    <string name="info_s3_example_title">Misali</string>
+    <string name="info_s3_example">Tagulla ta 100V tana da sel 24S yawanci. Da r_cell = 80 mΩ (21700 sabuwa) da P = 1: R_nominal = 24 × 0.080 / 1 = 1.92 Ω. R_eq_median da aka auna na 3.5 Ω zai zama ~1.8× na suna, yana kunna gargaɗin kai tsaye.</string>
+    <string name="info_s3_note">Za a iya saita ƙimar P a akwatin daidaita MOSFET (filin \"sel N a layi ɗaya\). Ba ya shafar lissafin turjiya — ninkin gargaɗin R_nominal kawai.</string>
+    <string name="info_s4_title">Ma\'aunai muhimmai da yadda ake karanta su</string>
+    <string name="info_m1_name">R_eq_median (mΩ)</string>
+    <string name="info_m1_desc">Babban lambar lafiya — ma\'aunin wakili, ba turjiya da za ka iya auna da multimita ba. Yana bin diddigin yadda da\'irar ƙarfi gaba ɗaya ke adawa da gudana a lokacin tafiya — kamar goguwa a cikin bututu. Mafi girma = turjiya fiye = ƙarfin volta da aka ɓata a ƙarƙashin nauyi fiye = margin na lafiya ƙasa.\n\nAn lissafa a matsayin tsakiyar duk samfuran sauri mai girma da nauyi mai girma a tafiya.</string>
+    <string name="info_m1_interp">R_eq_median shine babban kunna gargaɗi. Yana kama lalacewa ko\'ina asali — sel, transistor na ƙarfi (MOSFET), ko wayoyi — amma ba ya gaya maka abin da ya lalace.\n\nDon danganta karkatawa: SAG da R_batt hawa suna nuna sel; temp_board_max hawa da SAG tabbatacce yana nuna MOSFET. Sauran ma\'aunai suna bayyana abin da R_eq_median ya taƙaita.</string>
+    <string name="info_m2_name">R_batt_median_25C (mΩ)</string>
+    <string name="info_m2_desc">Turjiyar sel kawai — tare da gudummawar transistor na ƙarfi (MOSFET) da wayoyi an cire su. An gyara yanayin zafi zuwa 25°C domin tafiye-tafiyen hunturu da bazara su kasance masu kwatancin.\n\nAna samu ne kawai idan ka shigar da sigogin MOSFET a saituna. Ba da su ba, ana nuna R_eq_median_25C a maimakon — ya haɗa da da\'ira gaba ɗaya.</string>
+    <string name="info_m2_interp">Hawa a hankali a kan ɗaruruwan tafiye-tafiye = tsufata sel na al\'ada. Tsalle kwatsam = yiwuwar lalacewar sel, haɗin kai mara kyau, ko lalacewar BMS (tsarin sarrafa batir). Daidai yayin da R_eq ke hawa = sel suna da kyau, duba MOSFET ko wayoyi.</string>
+    <string name="info_m3_name">R_mosfet_hot (mΩ)</string>
+    <string name="info_m3_desc">Turjiyar da aka kiyasta ta transistor na ƙarfi (MOSFET) a yanayin zafin aiki. An lissafa daga turjiyar jihar-a na takardar bayanan da ka shigar, an saka ma\'auni ta yadda turjiya ke ƙaruwa da zafi. Samfuri ne tabbatacce — ba sabunta ba yayin da transistor ke tsufa.</string>
+    <string name="info_m3_interp">Saboda R_ds(on)_25°C lamba ce tabbatar a cikin samfurin, R_mosfet_hot ba ya bin tsufata MOSFET kai tsaye. Abin da ya kama shi ne canjin zafi a kewayen wannan ma\'aji tabbatacce.\n\nLalacewar MOSFET ta gaske (turjiyar jihar-jihar da ta karu saboda lalacewar oxide, gajiya na wayoyen haɗi, da sauransu) za ta bayyana a R_eq_median hawa da lokaci — ba a R_mosfet_hot shi kaɗai ba.\n\nAlamar binciken lalacewar MOSFET ita ce: R_eq_median yana tafiya sama + temp_board_max yana ƙaruwa a ƙarfi iri ɗaya + SAG yana kasancewa tabbatacce (sel har yanzu lafiya). Idan SAG da R_batt ma suna hawa, lalacewar ta fi faɗi.</string>
+    <string name="info_m4_name">sag_95p / sag_max (V)</string>
+    <string name="info_m4_desc">Yadda ƙarfin volta ke faɗuwa ƙarƙashin nauyi mai ƙarfi. Kamar matse da kumfa ruwa mai tauri: faket mai tsufa yana da aiki mai yawa don tura gudana ɗaya, kuma ƙarfin volta yana rusawa fiye. Ana auna shi a matsayin tazara tsakanin ƙarfin volta na hutu da ƙarfin volta na ainihi a lokutan buƙata mai girma.</string>
+    <string name="info_m4_interp">Sag mai girma yana rage tazara tsakanin ƙarfin volta na ainihi da matakin yanke na firmware. Haɗari musamman da batir maras ƙarfi ko a yanayi mai sanyi — firmware zai iya yanke ƙarfi ba zato ba tsammani a lokacin hanzari mai ƙarfi.</string>
+    <string name="info_m5_name">v_min_strong (V)</string>
+    <string name="info_m5_desc">Mafi ƙanƙanta ƙarfin volta da faket ya kai a lokacin nauyi mai ƙarfi. Yadda ya kusanci matakin yanke na firmware ɗinka, ƙasa da haka margin da kake da shi kafin yanke ƙarfi kwatsam.</string>
+    <string name="info_m5_interp">Rage da lokaci = margin na lafiya yana matsewa. Ƙimar da ta faɗi ƙasa da matakin yanke na firmware ɗinka tana nufin yanke ƙarfi kwatsam yana yiwuwa ƙarƙashin hanzari mai ƙarfi.</string>
+    <string name="info_m6_name">temp_board_max (°C)</string>
+    <string name="info_m6_desc">Mafi zafi da allon mai sarrafawa ya kai a lokacin tafiya. Ana amfani da shi a matsayin wakili na yanayin zafi a cikin transistor na ƙarfi, waɗanda ke aiki zafi fiye da saman allon amma ba za a iya aunansu kai tsaye daga rubuce-rubuce ba.</string>
+    <string name="info_m6_interp">Tafiya sama a ƙarfin gudana iri ɗaya yana nufin zafi yana taruwa da sauri fiye da da — alamar tafiyar zafi da ta lalace (man fetur mai bushe, transistor mai tsufa). Zafi mai girma mai ci gaba yana hanzarta lalacewa.</string>
+    <string name="info_m7_name">i_95p / i_max (A)</string>
+    <string name="info_m7_desc">Yadda ake tura faket ta lantarki. Gudana mai girma = matsi mai girma a sel da transistor na ƙarfi.</string>
+    <string name="info_m7_interp">Gargaɗe a waɗannan ma\'aunai suna nuna tafiye-tafiye na hambararwa ba na al\'ada ba (hanzari mai girma, ƙasa mai ƙanƙara). Gudana mai girma suna hanzarta lalacewar batir da MOSFET duk.</string>
+    <string name="info_footer">EUC SoH manhajar bincike ce mai tushe buɗe. Sakamakon alamu ne kawai. Ba da shakka ka ba da fifiko ga lafiya kuma ka shauri da ƙwararren fasaha don shawarar kula.</string>
+    <string name="info_m8_name">I_phase2_Int (A²·s/km)</string>
+    <string name="info_m8_desc">Ma\'aunin jimillar nauyin zafi da aka sanya ta matakin ƙarfi kowace tafiya. Sau biyu gudana yana huɗu-zawa zafi (tasirin gudana²) — don haka sauka gajera mai hambararwa zai iya ɗaukar nauyin zafi fiye da dogo mai nutsu. An daidaita kowace kilomita don kwatancin daidai tsakanin tafiye-tafiye.</string>
+    <string name="info_m8_interp">Kowace kaɗe tafiya ɗaya ce. Spike yana nufin wannan sauka ta kasance mai ƙarfi ta lantarki. Layin dashen (hannun dama) yana tara jimillar adadin zafi daga tafiya 1 zuwa yau — yi amfani da shi don kimanta tarihin matsi gaba ɗaya na tagullarka.\n\nAna samu ne kawai lokacin da manhajar rubutarka ta rubuta gudana na mataki (EUC World ko WheelLog da wannan ginshikin a kunna).</string>
+    <string name="info_s5_title">Karanta jadawalin: misalai</string>
+    <string name="info_graph_ok_title">Tsari na al\'ada — tagulla tabbatacciya</string>
+    <string name="info_graph_ok_desc">R_eq_median yana lilo a kewayen ma\'aji a kan dubban kilomita. Kaɗe suna kasancewa a cikin ɗagen kore-lemuɗi ba tare da tafiya sama ba. Wannan ne tsarin faket mai lafiya da tabbaci.</string>
+    <string name="info_graph_ko_title">Tsari maras al\'ada — karkatawa bayyanne</string>
+    <string name="info_graph_ko_desc">R_eq_median yana hawa a hankali daga ~0.12 Ω zuwa sama da 0.40 Ω a kan 27 000 km, yana ketare ɗagen gargaɗi kuma a ƙarshe matakin Haɗari. Sauƙoƙoƙin ƙarshe suna da spike masu ƙarfi. Lalacewa mai hanzari ce wannan — gudun hawa yana da muhimmanci kamar ƙimar kai tsaye.</string>
+    <string name="info_graph_legend_green">Layin kore: ɗagen −1σ (ƙasa da matsakaici)</string>
+    <string name="info_graph_legend_orange">Layin lemuɗi: matakin +1σ (gargaɗi da wuri)</string>
+    <string name="info_graph_legend_red">Layin dashen ja: matakin Haɗari (µ + 2σ ko kai tsaye)</string>
+    <string name="files_open_with">Buɗe da…</string>
+    <string name="darknessbot_toggle_label">Haɗa fayilolin DarknessBot (.dbb)</string>
+    <string name="darknessbot_warning_title">Bayanan DarknessBot — daidaito iyakataccen</string>
+    <string name="darknessbot_warning_body">DarknessBot ba ya bambanta gudana na mataki daga gudana na batir. Idan tagullarka ta bayyana gudana na mataki (Gotway/Begode musamman), lissafin R_eq da R_batt za su kasance marasa kyau ta zahiri.\n\nKunna don bincike kawai — kada ka yi amfani da shi don binciken yanayin lafiya na gaske na batir.</string>
+    <string name="darknessbot_warning_confirm">Kunna duk da haka</string>
+    <string name="darknessbot_warning_cancel">Soke</string>
+    <string name="import_archive_button">Shigo da labula</string>
+    <string name="import_confirm_title">Shigo da labula</string>
+    <string name="import_confirm_file">Fayil: %1$s</string>
+    <string name="import_confirm_wheel_mac">MAC na tagulla: %1$s</string>
+    <string name="import_confirm_file_count">Fayiloli a cikin labula: %1$d</string>
+    <string name="import_confirm_no_manifest">Wannan labula ba ta da manifest mai inganci. Ba EUC SoH ya ƙirƙire ta ba.</string>
+    <string name="import_confirm_warning">Shigo da labulolin da EUC SoH ya ƙirƙira kawai (tsarin sunan fayil: WheelName_SoH_YYYYMMDD_HHMMSS.zip). Za a tabbatar da cikakkiyar labula kafin fitarwa.</string>
+    <string name="import_confirm_extract">Fitar</string>
+    <string name="info_s6_req_title">R_eq — wakili na nauyi daidai</string>
+    <string name="info_req_proxy_note">R_eq ba turjiya ba ce da za ka iya auna da multimita. Ana samunsa daga nisan da ƙarfin volta na faket ya faɗu yayin da tagulla ke jan gudana, don haka yana haɗa sel, transistor na ƙarfi, wayoyi da haɗin kai a lamba ɗaya — kuma yana motsi da yanayin zafi, yanayin caji, da yadda ka yi gudu da ƙarfi. Takardar da wannan manhajar ta dogara da ita tana kiransa Equivalent Load Proxy (ELP) daidai don wannan dalili. Yi masa mu\'amala a matsayin ma\'aunin da kake bin diddigi da tarihinka, ba a matsayin turjiya kai tsaye a ohm ba.</string>
+    <string name="info_s6_req_body">Dokar Ohm: faɗuwar ƙarfin volta = gudana × turjiya. Lokacin da tagulla ta jan gudana, ƙarfin volta na faket yana faɗuwa ƙasa da abin da zai kasance a hutu. Mafi girman faɗuwa don gudana ɗaya, mafi girman turjiya.\n\nGa kowace tafiya, manhajar tana zaɓar samfuri a sauri &gt; 20 km/h da jan gudana mai muhimmanci:\n\nR_eq = (V_idle − V_da aka auna) / |I_batir|\n\nV_idle shine ƙarfin volta na hutu na gida (an sake gina shi daga ƴan lokutan gudana ƙasa a lokacin tafiya). R_eq_median ita ce tsakiyar duk ƙimar kowace samfuri a kan tafiya gaba ɗaya.</string>
+    <string name="info_s6_vidle_title">V_idle — ƙarfin volta na gida maras nauyi</string>
+    <string name="info_s6_vidle_body">Ƙarfin volta na hutu na batir yana canzawa yayin da yake cirewa (tasirin Yanayin Caji). Amfani da ƙarfin volta ɗaya daga farkon tafiya zai shigo da kurakurai a kan saukon mai tsawo.\n\nManhajar tana gano ƴan lokutan da gudana yake kusa da sifili (|I| &lt; 3 A a akalla 5 s, babu sauyin ƙarfin volta kwatsam) kuma tana tsara lanƙwasa mai santsi ta cikinsu. Wannan yana ba da ƙarfin volta na hutu na gida ga kowane lokaci na tafiya, bin diddigin SoC ta halitta ba tare da auna SoC bayyane ba.</string>
+    <string name="info_s6_mosfet_title">R_mosfet da R_batt — raba turjiya</string>
+    <string name="info_s6_arrhenius_title">Gyaran yanayin zafi zuwa 25°C</string>
+    <string name="info_s6_arrhenius_body">Batir mai sanyi yana auna turjiya ta ciki mafi girma da mai zafi — ko da cikin cikakkiyar lafiya. Don sanya tafiye-tafiye masu kwatancin a tsakanin lokuta, ana gyara R_batt zuwa yanayin zafi na ma\'ana na 25°C.\n\nGyaran yana amfani da lissafin Arrhenius (samfurin sunadarai na yau da kullum don yadda ƙima — da turjiya — ke canzawa da yanayin zafi):\n\nR_25°C = R_da aka auna / exp((Ea/R_gas) × (1/T_auna − 1/298.15))\n\nEa (makamashi na kunnawa) 20 kJ/mol ne na asali, na yau da kullum don Li-ion. Idan rubuce-rubucenka sun rufe a akalla 5°C na canjin yanayin zafi, manhajar tana iya daidaita Ea ta atomatik daga tarihin gudanka.</string>
+    <string name="info_s6_i2int_title">I_phase2_Int — adadin zafi</string>
+    <string name="info_s6_i2int_body">Wannan ma\'aunin yana haɗa murabba\'in gudana na mataki a kan tsawon tafiya:\n\nI²_int = (∫ I_mataki² dt) / T_tafiya\n\nAna lissafa haɗin da ka\'idar trapezoid ta amfani da alamu na lokaci na ainihi lokacin da suke samuwa, ko kasa na 0.1 s. Murabba\'in gudana yana sanya shi daidai da dumamar Joule — sau biyu gudana yana huɗu-zawa zafi. Daidaitawa da tsawon tafiya yana sa dogon tafiya mai nutsu da sauka gajera mai hambararwa su kasance masu kwatancin kowace tafiya.\n\nJadawalin yana nuna duka adadin kowace tafiya (hannun hagu) da jimillar tara daga tafiya 1 zuwa N (hannun dama, layin toka mai dashen).\n\nI_phase2_Int yana samuwa ne kawai lokacin da mai rubutunka ya rubuta gudana na mataki (EUC World ko WheelLog da wannan ginshikin a kunna).</string>
+    <string name="info_expand_label">Bayanai na fasaha</string>
+    <string name="info_collapse_label">Ɓoye bayanai</string>
+    <string name="info_s6_mosfet_tech">Ana lissafin R_eq_median koyaushe. An daidaita shi zuwa 25°C ta Arrhenius don ba da R_eq_median_25C.\n\nLokacin da sigogin MOSFET sun daidaita:\n  R_mosfet(T) = R_ds(on)_25°C × (1 + α × (T − 25)) + R_wayoyi\n  R_batt = max(0, R_eq_median − R_mosfet(T_allon))\n  R_batt_median_25C = gyaran Arrhenius na R_batt\n\nBa da daidaita MOSFET ba, ba a lissafa R_batt ko R_batt_median_25C — lambar ba ta ɗauka R_eq ≈ R_batt ba.</string>
+    <string name="info_s6_i2int_tech">I²_int = (∫ I_mataki² dt) / T_tafiya\n\nAna lissafa haɗin da ka\'idar trapezoid ta amfani da alamu na lokaci na ainihi lokacin da suke samuwa, ko kasa na 0.1 s. Murabba\'in gudana yana sa ma\'aunin ya zama daidai da dumamar Joule (P = R·I²). Daidaitawa da tsawon tafiya yana sa tafiye-tafiye masu tsawo masu nutsu da gajeje masu hambararwa su kasance masu kwatancin kowace tafiya.\n\nJadawalin yana nuna duka adadin kowace tafiya (hannun hagu) da jimillar tara daga tafiya 1 zuwa N (hannun dama, layin toka mai dashen).</string>
+    <string name="import_warn_title">Shigo da labula na EUC SoH</string>
+    <string name="import_warn_body">Labulolin da EUC SoH ya fitar kawai za a iya shigo da su. Za a tabbatar da labula kafin fitarwa — kowace labula da ta kasa tabbatarwa za a ƙi ta.</string>
+    <string name="import_warn_filename_example">WheelName_SoH_YYYYMMDD_HHMMSS.zip</string>
+    <string name="import_warn_continue">Zaɓi labula</string>
+    <string name="import_extracting_title">Ana fitar da labula…</string>
+    <string name="onboarding_next">Na gaba</string>
+    <string name="onboarding_prev">Na baya</string>
+    <string name="onboarding_finish">Kammala</string>
+    <string name="onboarding_skip">Tsallake</string>
+    <string name="onboarding_welcome_title">Barka da zuwa EUC SoH Analyzer</string>
+    <string name="onboarding_welcome_body">Wannan manhajar tana bincika rubuce-rubucen tafiye-tafiyenka na EUC don bin diddigin lafiyar batir da lantarkin ƙarfi da lokaci.\nMu yi zagayawa gajera na manyan fasaloli.</string>
+    <string name="onboarding_scan_title">Scan rubuce-rubucenka</string>
+    <string name="onboarding_scan_body">Danna Sabunta don neman fayilolin rubutu na WheelLog, EUC World da DarknessBot a na\'urarka.\nTagullolin da aka gano za su bayyana a cikin jerin da ke ƙasa.</string>
+    <string name="onboarding_info_title">Karanta sashin bayani</string>
+    <string name="onboarding_info_body">Karanta sashin bayani don fahimtar yadda manhajar take aiki, da abin da ta lissafa cikin dalla-dalla.</string>
+    <string name="onboarding_darknessbot_title">Kunna DarknessBot</string>
+    <string name="onboarding_darknessbot_body">Kunna wannan kunna don haɗa fayilolin DarknessBot (.dbb) a cikin bincike.\nLura: bayanan DarknessBot suna da daidaito iyakataccen ga wasu alamar tagulla.</string>
+    <string name="onboarding_import_title">Shigo da labula na EUC SoH</string>
+    <string name="onboarding_import_body">Zaɓi labula na EUC SoH don shigo da bayanai zuwa wayarka da haɗa tarihin tagulla a cikin bincike</string>
+    <string name="onboarding_analyze_title">Bincika tagulla</string>
+    <string name="onboarding_analyze_body">Zaɓi tagulla daga jerin, sannan ka danna maɓallin Bincika don fara binciken SoH. Sakamakon za su bayyana da daidaitawa ta kammala.</string>
+    <string name="onboarding_export_title">Fitar da sakamakonka</string>
+    <string name="onboarding_results_files_title">Bayanai na fayiloli</string>
+    <string name="onboarding_results_files_body">Danna maɓallin fayiloli don ganin fayilolin rubutu da ake amfani da su / ƙi don bincike.</string>
+    <string name="onboarding_results_charts_title">Jadawalai</string>
+    <string name="onboarding_results_charts_body">Danna maɓallin Jadawalai don ganin jadawalin Gaussian, Sauyi, CUSUM da Inflexion don ma\'aunai tagullarka.</string>
+    <string name="onboarding_results_export_pdf_title">Fitar da PDF</string>
+    <string name="onboarding_results_export_pdf_body">Danna alamar PDF don fitar da PDF ɗin da ke ɗauke da sakamakon bincike cikin dalla-dalla, haɗuwa da bayanai da duk hotunan jadawali.</string>
+    <string name="onboarding_results_export_csv_title">Fitar da CSV</string>
+    <string name="onboarding_results_export_csv_body">Danna alamar CSV don fitar da CSV tare da taƙaitaccen bincike.</string>
+    <string name="onboarding_results_export_archive_title">Fitar da labula</string>
+    <string name="onboarding_results_export_archive_body">Danna alamar labula don fitar da ZIP ɗin da ke ɗauke da rahoton PDF, bayanai CSV da duk hotunan jadawali.</string>
+    <string name="onboarding_results_export_share_title">Raba sakamako</string>
+    <string name="onboarding_results_export_share_body">Da zarar ka samar da fayil (csv, pdf ko zip), za ka iya raba shi da maɓallin raba. Maɓallin raba yana raba fayil ɗin da aka samar na ƙarshe kawai</string>
+    <string name="onboarding_help_cd">Nuna jagorar farawa</string>
+    <string name="onboarding_export_body">Bayan bincike, za ka iya fitar da sakamakon a matsayin PDF, CSV ko labula ZIP cikakkiya daga allon sakamako.</string>
+    <string name="onboarding_results_welcome_title">Taƙaitaccen sakamako</string>
+    <string name="onboarding_results_welcome_body">Wannan allo yana nuna ma\'aunai SoH na tagullar da aka zaɓa.\nZa ka iya ganin bayanai dalla-dalla, jadawalin da fitar da rahotanni.</string>
+    <string name="info_s3_tech">R_pack_nominal = S × r_cell / P\n\nS = adadin sel a jerin (an ciro daga mafi girman ƙarfin volta na faket)\nP = adadin jerin sel a layi ɗaya (mai daidaitawa, na asali 1)\nr_cell = turjiya ta ciki ta DC ta yau da kullum don sel sabuwa na sinadarin da aka gano\n\nZa a iya saita ƙimar P a akwatin daidaita MOSFET. Ba ta shafar lissafin turjiya — ninkin gargaɗin R_nominal kawai.</string>
+    <string name="info_m3_tech">R_mosfet_hot = R_ds(on)_25°C × (1 + α × (T_allon − 25)) + R_wayoyi\n\nR_ds(on)_25°C = turjiyar jihar-a daga takardar bayanan MOSFET (an shigar a saituna)\nα = lambar zafi layi (na asali 0.007 /°C don MOSFET Si)\nR_wayoyi = kiyasin turjiyar wayoyi (mai daidaitawa)\n\nSaboda R_ds(on)_25°C lamba ce tabbatar, R_mosfet_hot ba ya bin tsufata transistor. Lalacewar gaske tana bayyana a matsayin R_eq_median hawa yayin da R_mosfet_hot ke kasancewa daidai.</string>
+    <string name="info_s6_mosfet_body">Ana lissafin R_eq_median koyaushe. Sannan a daidaita shi zuwa 25°C ta Arrhenius don ba da reqMedian25C — wannan shine wakili na nauyi daidai na da\'ira gaba ɗaya (sel + MOSFET + wayoyi) da aka gyara daga yanayin zafi.\n\nAna lissafin R_batt (turjiyar batir da aka ware daga sauran) ne kawai lokacin da sigogin MOSFET sun daidaita:\nR_mosfet(T) = R_ds(on)_25°C × (1 + α × (T − 25)) + R_wayoyi\nR_batt = max(0, R_eq_median − R_mosfet(T_allon))\nR_batt_median_25C = gyaran Arrhenius na R_batt\n\nBa da daidaita MOSFET ba, ba a nuna R_batt ko R_batt_median_25C. Lambar ba ta ɗauka R_eq ≈ R_batt ba — ba ta gwada raba ba.</string>
+    <string name="import_reading_manifest">Karanta labula…</string>
+    <string name="import_success_title">Shigowa ta yi nasara</string>
+    <string name="import_success_body">An shigo da tagulla: %1$s</string>
+    <string name="import_error_title">Shigowa ta kasa</string>
+    <string name="import_error_manifest_missing">Wannan labula ba ta da manifest. Ba EUC SoH ya ƙirƙire ta ba ko labula ta lalace.</string>
+    <string name="import_error_hmac_invalid">Yanayin sa hannu na labula ba shi da inganci. Zai yiwu an canza labula wajen EUC SoH.</string>
+    <string name="import_error_file_corrupted">Fayil ɗaya ko fiye a cikin labula sun lalace. Jimillar tabbatarwa SHA-256 ba ta dace ba.</string>
+    <string name="import_error_unsupported_version">Wannan labula wata sigar manhaja mafi sabo ce ta rubuta. Sabunta EUC SoH don buɗe ta.</string>
+    <string name="import_error_unexpected_entry">Labula tana da fayil ɗin da manifest ɗinta bai ayyana ba. Zai yiwu an ɓata ta.</string>
+    <string name="unknown_wheel">tagulla maras sani</string>
+    <string name="info_s6_title">Yadda ake lissafin ma\'aunai</string>
 </resources>

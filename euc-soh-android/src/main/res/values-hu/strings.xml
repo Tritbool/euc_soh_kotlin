@@ -258,4 +258,7 @@
     <string name="onboarding_results_export_share_title">Eredmények megosztása</string>
     <string name="onboarding_results_export_share_body">Ha generáltál egy fájlt (csv, pdf vagy zip), a Megosztás gombbal oszthatod meg. A Megosztás gomb csak a legutóbb generált fájlt osztja meg</string>
     <string name="onboarding_help_cd">Üdvözlő útmutató megjelenítése</string>
+    <string name="import_error_unsupported_version">Ezt az archívumot az alkalmazás újabb verziója írta. Frissítse az EUC SoH-t a megnyitásához.</string>
+    <string name="import_error_unexpected_entry">Az archívum olyan fájlt tartalmaz, amelyet a jegyzék nem deklarál. Előfordulhat, hogy meghamisították.</string>
+    <string name="unknown_wheel">ismeretlen kerék</string>
 </resources>

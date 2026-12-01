@@ -258,4 +258,7 @@
     <string name="onboarding_results_export_share_title">Shiriki matokeo</string>
     <string name="onboarding_results_export_share_body">Unapotengeneza faili (csv, pdf au zip), unaweza kushiriki kwa kitufe cha Shiriki. Kitufe cha Shiriki hushiriki faili iliyotengenezwa mwisho tu</string>
     <string name="onboarding_help_cd">Onyesha mwongozo wa karibu</string>
+    <string name="import_error_unsupported_version">Hifadhi hii iliandikwa na toleo jipya la programu. Sasisha EUC SoH ili kui fungue.</string>
+    <string name="import_error_unexpected_entry">Hifadhi ina faili ambayo kielelezo chake hakikitangazi. Inawezekana imeharibiwa.</string>
+    <string name="unknown_wheel">gurudumu lisilojulikana</string>
 </resources>

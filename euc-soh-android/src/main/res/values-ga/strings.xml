@@ -113,4 +113,150 @@
     <string name="mosfet_current_nparallel">Comhthreomhar: %1$dP</string>
     <string name="analyzing_phase">Ag anailísiú</string>
     <string name="calibrating_phase">Ag calabrú</string>
+    <string name="analyze_button_mock">Déan anailís</string>
+    <string name="info_title">Maidir le EUC SoH</string>
+    <string name="offline_claim">Príobháideacht ar dtús</string>
+    <string name="offline_claim_exlain">Díríonn EUC SoH ar staitisticí a ríomh ó pharsáil logchomhad logánta EUC. Tarlaíonn gach rud agus fanann sé ar do ghléas.</string>
+    <string name="offline_claim_text" formatted="false">Oibríonn EUC SoH 100% as líne</string>
+    <string name="offline_claim_b1">Gan bailiú sonraí</string>
+    <string name="offline_claim_b2">Gan malartú líonra</string>
+    <string name="offline_claim_b3">Gan bogearraí dúnta</string>
+    <string name="offline_claim_b4">Gan tríú páirtí</string>
+    <string name="info_s1_title">Cad a dhéanann an uirlis seo — agus cad nach ndéanann</string>
+    <string name="info_s1_does">Leann EUC SoH na logchomhaid CSV a tháirgeann WheelLog nó EUC World agus leanann sé iompar do phaicéad ceallra thar na mílte ciliméadar. A phríomhcheist: an bhfuil sé ag éirí níos deacra sruth a bhrú tríd an bpacáid? Cosúil le ceallra AA sean a léann 1.5 V fós ach ní féidir LED geal a lasadh a thuilleadh, cailleann pacáid EUC atá ag aosú a cumas sruth a sheachadadh go glan — titeann an voltas níos mó faoi ualach, ardaíonn an teas. Tomhaiseann EUC SoH an saobhadh sin turas i ndiaidh turais agus tabharfaidh sé rabhadh duit nuair a sháraíonn sé tairsí suntasacha.</string>
+    <string name="info_s1_does_not_title">Cad NACH ndéanann:</string>
+    <string name="info_s1_limit1">Ní thuarann sé saolré beacht.</string>
+    <string name="info_s1_limit2">Ní chuireann sé in ionad tástálacha praiticiúla (ascailloscop, timthriall luchtaithe/díluchtaithe rialaithe, nó uirlis diagnóiseach BMS — córas bainistíche ceallra).</string>
+    <string name="info_s1_limit3">Ní chuireann sé do roth i gcomparáid le rothaí eile — is é gach roth a thagartha féin.</string>
+    <string name="info_s1_limit4">Coibhneasaíoch iad na táscairí, ní absalóideach: ciallaíonn R_eq ard nach bhfuil an ceallra go holc ina aonar — ach amháin go bhfuil sé tar éis saobhadh óna bhunlíne féin. Is seachfhreastalaí é R_eq, ní friotaíocht thomhaiste: tá sé asbhainte ó chomh fada agus a thiteann voltas an pacáid faoi ualach, mar sin léigh é mar innéacs de chomh deacair is atá sé sruth a bhrú tríd an gciorcad cumhachta ar fad, ní mar ohm is féidir leat a sheiceáil le ilthomhas.</string>
+    <string name="info_s2_title">Conas gníomhú ar na torthaí</string>
+    <string name="info_s2_intro">Cuireann na aláraim gach turas nua i gcomparáid le stair an rotha céanna. Ríomhann an feidhmchlár meán agus scaipeadh tipiciúil ó gach turas caite, agus marcálann sé chomh fada agus atá na luachanna is déanaí ón mbunlíne sin:</string>
+    <string name="info_s2_alarm_danger_label">Contúirt — go soiléir neamhghnáthach</string>
+    <string name="info_s2_alarm_danger_desc">Tá an luach i bhfad taobh amuigh den raon gnáthach don roth seo. Laghdaigh tiomáint ionsaitheach (luasghéarú láidir, tiomáint le ceallra íseal), seiceáil do chónaisc, agus smaoinigh ar inspeictíocht ghairmiúil sula ndéanann tú aon thuras fada.</string>
+    <string name="info_s2_alarm_orange_label">Rabhadh — saobhadh luath</string>
+    <string name="info_s2_alarm_orange_desc">Tá an luach ag saobhadh uaidh óna bhunlíne. Níl éiginnteach ann, ach fiú súil a choinneáil air. Seiceáil níos minice.</string>
+    <string name="info_s2_alarm_green_label">Gnáthach — laistigh den raon súilithe</string>
+    <string name="info_s2_alarm_green_desc">Tomhais laistigh den raon súilithe do stair an rotha seo.</string>
+    <string name="info_s2_action">Nuair a sheolann aláraim contúirte ar R_eq nó R_batt: sheachain tiomáint le ceallra beagnach folamh, sheachain tiomáint chrua leanúnach (cnóga géara, ualach trom). Úsáid na cairr treochta agus CUSUM (algartam staitistiúil a aimsíonn cathu a éiríonn saobhadh mall suntasach) chun a fháil amach cathu a thosaigh an díghrádú.</string>
+    <string name="info_s3_title">Conas is eol don fheidhmchlár cén chuma atá ar fhriotaíocht « ghnáthach »</string>
+    <string name="info_s3_intro">Chun a fháil amach an bhfuil do fhriotaíocht thomhaite ina cúis aláraim, teastaíonn tagairt ón bhfeidhmchlár: cad a thomhsódh pacáid nua fhlanúil den chineál céanna? Measann é go huathoibríoch ón voltas uasta a chonaic tú i do logchomhaid — ní gá sampla cille a iontráil de láimh. Ciallaíonn voltas pacáid níos airde níos mó cill i sraith, rud a chiallaíonn friotaíocht iomlán níos airde.\n\nÓn voltas uasta sin, asbhaineann an feidhmchlár líon na gcill i sraith agus cuardaíonn sé friotaíocht inmheánach tipiciúil do chealla nua den cheimic sin (formáid 18650 nó 21700) ó shonraí poiblí.</string>
+    <string name="info_s3_formula">R_pack_nominal = S × r_cell / P\n\náit a bfuil S = líon na gcill i sraith, P = líon na gcill i comhthreomhar (inshocraithe, 1 mar réamhshocrú)</string>
+    <string name="info_s3_detail">Feidhmíonn an luach tagartha seo mar líon sábháilteachta absalóideach: fiú má thomhais do roth i gcónaí ard (mar sin tá an bhunlíne staitistiúil bogtha cheana), seolfar aláraim má sháraíonn R_eq iolraí inshocraithe de luach súilithe pacáid nua (1.8× mar réamhshocrú). Aimsíonn sé seo rotha a bhí díghrádaithe cheana nuair a thosaigh tú ag logáil.</string>
+    <string name="info_s3_example_title">Sampla</string>
+    <string name="info_s3_example">Tá cealla 24S ag roth 100V de ghnáth. Le r_cell = 80 mΩ (21700 nua) agus P = 1: R_nominal = 24 × 0.080 / 1 = 1.92 Ω. Bheadh R_eq_median tomhaite de 3.5 Ω ~1.8× an t ainmniúil, ag seoladh na halárma absalóidí.</string>
+    <string name="info_s3_note">Is féidir an luach P a shocrú sa dialóg cumraíochta MOSFET (réimse \"N cill i comhthreomhar\). Ní chuireann sé isteach ar ríomh na friotaíochta — iolraí tairsí aláraim R_nominal amháin.</string>
+    <string name="info_s4_title">Príomhthomhais agus conas iad a léamh</string>
+    <string name="info_m1_name">R_eq_median (mΩ)</string>
+    <string name="info_m1_desc">An phríomhuimhir sláinte — innéacs seachfhreastalaí, ní friotaíocht is féidir leat a thomhas le ilthomhas. Leanann sé chomh crua agus a chuireann an ciorcad cumhachta ar fad cosc ar shreabhadh srutha le linn turais — cosúil le cuimilt i bhfeadán. Níos airde = níos mó friotaíochta = níos mó voltais caillte faoi ualach = níos lú imeall sábháilteachta.\n\nRíofaítear mar mheán na samplaí arda luais agus ardualacha go léir i dturas.</string>
+    <string name="info_m1_interp">Is é R_eq_median an príomh-thionscaí aláraim. Gabhann sé an díghrádú is cuma cén bunús — cealla, trasraitheoirí cumhachta (MOSFETanna), nó fíorú — ach ní insíonn sé duit cad atá teipthe.\n\nChun an saobhadh a chur i leith: léiríonn SAG agus R_batt ag ardú na cealla; léiríonn temp_board_max ag ardú le SAG cobhsaí na MOSFETanna. Míníonn na tomhais eile cad a ghearrann R_eq_median achoimre air.</string>
+    <string name="info_m2_name">R_batt_median_25C (mΩ)</string>
+    <string name="info_m2_desc">Friotaíocht na gcill amháin — le ranníocaíocht na dtrasraitheoirí cumhachta (MOSFETanna) agus an fhíorúite dealaithe amach. Ceartaithe ón teocht go 25°C ionas go bhfuil turais an gheimhridh agus an tsamhraidh inchomparáide.\n\nAr fáil amháin má chuir tú paraiméadair MOSFET isteach sna socruithe. Gan iad, taispeántar R_eq_median_25C ina ionad — cuimsíonn sé an ciorcad iomlán.</string>
+    <string name="info_m2_interp">Ardú mall thar na céadta turas = aosú gnáthach na gcill. Léim tobann = teip cille fhéideartha, cónasc droch, nó teip BMS (córas bainistíche ceallra). Cothánach agus R_eq ag ardú = tá na cealla go maith, féach ar na MOSFETanna nó an fíorú.</string>
+    <string name="info_m3_name">R_mosfet_hot (mΩ)</string>
+    <string name="info_m3_desc">Friotaíocht mheasta na dtrasraitheoirí cumhachta (MOSFETanna) ag a dteocht oibriúcháin. Ríofa ón bhfriotaíocht staid-ar den shonraí a chuir tú isteach, scálaithe ag méadú na friotaíochta leis an teas. Sampla seasta atá ann — ní nuashonraíonn sé de réir mar a aosann na trasraitheoirí.</string>
+    <string name="info_m3_interp">Toisc gur tairiseach seasta é R_ds(on)_25°C sa tsamhail, ní lean R_mosfet_hot aosú na MOSFET go díreach. Is é an t-athrú teirmeach timpeall an bhunlíne sheasta sin a ghabhann sé.\n\nFeicfear díghrádú fíor MOSFET (friotaíocht staid-ar méadaithe de bharr caitheamh ocsaíde, tuirse snáithíní ceangail, etc.) i R_eq_median ag ardú le himeacht ama — ní i R_mosfet_hot leis féin.\n\nIs é síniú diagnóiseach teipe MOSFET: R_eq_median i dtreocht suas + temp_board_max ag méadú faoi choinníollacha cumhachta inchomparáide + SAG ag fanacht coibhneasta cobhsaí (cealla fós flannúil). Má ardaíonn SAG agus R_batt freisin, tá an díghrádú níos forleithne.</string>
+    <string name="info_m4_name">sag_95p / sag_max (V)</string>
+    <string name="info_m4_desc">Cé chomh mór is a thiteann an voltas faoi ualach trom. Cosúil le buidéal uisce docht a bhrú: caithfidh pacáid atá ag aosú níos mó oibre a dhéanamh chun an sruth céanna a bhrú, agus titeann an voltas níos mó. Tomhaite mar an bhearna idir an voltas scíthe agus an voltas iarbhír le linn nóiméid éilimh ard.</string>
+    <string name="info_m4_interp">Laghdaíonn sag ard an bhearna idir an voltas iarbhír agus tairsí scoite an firmware. Contúirteach go háirithe le ceallra íseal nó i aimsir fhuar — d\'fhéadfadh an firmware an chumhacht a scoithead go tobann le linn luasghéaraithe láidir.</string>
+    <string name="info_m5_name">v_min_strong (V)</string>
+    <string name="info_m5_desc">An voltas is ísle a shroich an pacáid le linn nóiméid ualaigh throm. Is gaire a thagann sé do do thairsí scoite firmware, is lú imeall atá agat sula dtagann scoithead tobann cumhachta.</string>
+    <string name="info_m5_interp">Ag laghdú le himeacht ama = imeall sábháilteachta ag crapadh. Ciallaíonn luach a thiteann faoi thairsí scoite do firmware go bhfuil scoithead tobann cumhachta féideartha faoi luasghéarú láidir.</string>
+    <string name="info_m6_name">temp_board_max (°C)</string>
+    <string name="info_m6_desc">An teocht is airde a shroich bord an rialtóra le linn turais. Úsáidte mar sheachfhreastalaí ar theocht taobh istigh de na trasraitheoirí cumhachta, a ritheann níos teo d\'uachtar an bhorda ach ní féidir iad a thomhas go díreach ó na logchomhaid.</string>
+    <string name="info_m6_interp">Léiríonn treocht suas ag déine tiomána cosúil go dtagann teas chun cinn níos tapúla ná roimhe — comhartha seoltachta teirmí díghrádaithe (greamán teirmeach triomaithe, trasraitheoirí ag aosú). Luathaíonn teochta airde leanúnacha teip.</string>
+    <string name="info_m7_name">i_95p / i_max (A)</string>
+    <string name="info_m7_desc">Cé chomh crua is atá an pacáid á bhrú go leictreach. Sruth ard = strus ard ar na cealla agus ar na trasraitheoirí cumhachta.</string>
+    <string name="info_m7_interp">Léiríonn aláraim ar na tomhais seo seisiúin tiomána ionsaitheach neamhghnách (luasghéarú ard, talamh géar). Luathaíonn sruthanna airde díghrádú an ceallra agus na MOSFET araon.</string>
+    <string name="info_footer">Is bogearraí taighde foinse oscailte é EUC SoH. Táscairí amháin iad na torthaí. Tug príomhthábhacht sábháilteachta i gcónaí agus comhairleáil teicneolaí cáilithe do chinnidh cothabhála.</string>
+    <string name="info_m8_name">I_phase2_Int (A²·s/km)</string>
+    <string name="info_m8_desc">Tomhas ar an ualach teirmeach iomlán a cuireadh tríd an gcéim chumhachta in aghaidh an turais. Déanann dúbailt an tsruth ceithre h-iolrú den teas (iarmhairt sruth²) — mar sin d\'fhéadfadh seisiún gearr ionsaitheach níos mó meáchain theirmigh a iompar ná ceann fada ciúin. Normalaithe in aghaidh an chiliméadair le haghaidh comparáid chothrom idir turais.</string>
+    <string name="info_m8_interp">Is turas amháin gach pointe. Ciallaíonn spuaic go raibh an seisiún sin dian go leictreach. Carnann an líne briste (aisil dheas) an dáileog theirmeach iomlán ó thuras 1 go dtí inniu — úsáid é chun stair iomlán struis do rotha a mheas.\n\nAr fáil amháin nuair a thaifeadann d\'fheidhmchlár logtha sruth céime (EUC World nó WheelLog leis an gcolún sin cumasaithe).</string>
+    <string name="info_s5_title">Na cairr a léamh: samplaí</string>
+    <string name="info_graph_ok_title">Próifíl ghnáthach — roth cobhsaí</string>
+    <string name="info_graph_ok_desc">Luaineann R_eq_median timpeall bunlíne cothánach thar na mílte ciliméadar. Fanann na pointí laistigh den bhanda glas-oráiste gan treocht suas. Seo é cumha pacáid flannúil cobhsaí.</string>
+    <string name="info_graph_ko_title">Próifíl neamhghnáthach — saobhadh soiléir</string>
+    <string name="info_graph_ko_desc">Ardaíonn R_eq_median go seasta ó ~0.12 Ω go os cionn 0.40 Ω thar 27 000 km, ag trasnú an bhanda rabhaidh agus sa deireadh tairsí na Contúirte. Spuaicanna géara ag na seisiúin dheireanacha. Díghrádú luasghéaraithe atá seo — tá ráta an airde chomh tábhachtach leis an luach absalóideach.</string>
+    <string name="info_graph_legend_green">Líne ghlas: banda −1σ (faoin meán)</string>
+    <string name="info_graph_legend_orange">Líne oráiste: tairsí +1σ (rabhadh luath)</string>
+    <string name="info_graph_legend_red">Líne bhriste dhearg: tairsí na Contúirte (µ + 2σ nó absalóideach)</string>
+    <string name="files_open_with">Oscail le…</string>
+    <string name="darknessbot_toggle_label">Cuir comhaid DarknessBot (.dbb) san áireamh</string>
+    <string name="darknessbot_warning_title">Sonraí DarknessBot — cruinneas teoranta</string>
+    <string name="darknessbot_warning_body">Ní idirdhealaíonn DarknessBot sruth céime ó shruth ceallra. Nochtann do roth sruth céime (Gotway/Begode go háirithe), beidh ríomhaireachtaí R_eq agus R_batt mícheart go fisiciúil.\n\nCumasaigh le haghaidh taiscéalaíochta amháin — ná húsáid é chun staid sláinte iarbhír an cheallra a dhiagnóisiú.</string>
+    <string name="darknessbot_warning_confirm">Cumasaigh ar aon nós</string>
+    <string name="darknessbot_warning_cancel">Cealaigh</string>
+    <string name="import_archive_button">Iompórtáil cartlann</string>
+    <string name="import_confirm_title">Iompórtáil cartlann</string>
+    <string name="import_confirm_file">Comhad: %1$s</string>
+    <string name="import_confirm_wheel_mac">MAC an rotha: %1$s</string>
+    <string name="import_confirm_file_count">Comhaid sa chartlann: %1$d</string>
+    <string name="import_confirm_no_manifest">Níl mainifeist bailí sa chartlann seo. Níor cruthaíodh le EUC SoH í.</string>
+    <string name="import_confirm_warning">Iompórtáil cartlanna a cruthaíodh le EUC SoH amháin (formáid ainm comhaid: WheelName_SoH_YYYYMMDD_HHMMSS.zip). Déanfar sláine na cartlainne a fhíorú sula ndéanfar asbhaint.</string>
+    <string name="import_confirm_extract">Asbhain</string>
+    <string name="info_s6_req_title">R_eq — seachfhreastalaí ualach coibhéiseach</string>
+    <string name="info_req_proxy_note">Ní friotaíocht é R_eq is féidir leat a thomhas le ilthomhas. Tá sé asbhainte ó chomh fada agus a thiteann voltas an pacáid agus an roth ag tarraing sruth, mar sin cuimsíonn sé na cealla, na trasraitheoirí cumhachta, an fíorú agus na cónaisc i uimhir amháin — agus bogann sé leis an teocht, staid luchtaithe agus chomh crua agus a rinne tú tiomáint. Tugann an páipéar ar a bhfuil an feidhmchlár seo bunaithe an Equivalent Load Proxy (ELP) air ar an gcúis seo go díreach. Láimhsigh é mar innéacs a leanann tú i gcoinne do stair féin, ní mar fhriotaíocht absalóideach in ohm.</string>
+    <string name="info_s6_req_body">Dlí Ohm: titim voltais = sruth × friotaíocht. Nuair a tharraingíonn an roth sruth, titeann voltas an pacáid faoin luach a bheadh aige ag scíthe. Is mó an titim don sruth céanna, is airde an fhriotaíocht.\n\nDo gach turas, roghnaíonn an feidhmchlár samplaí ag luas &gt; 20 km/h le tarraing sruth suntasach:\n\nR_eq = (V_idle − V_tomhaite) / |I_ceallra|\n\nIs é V_idle an voltas scíthe logánta (aththógtha ó nóiméid ghearra srutha íseal le linn an turais). Is é R_eq_median meán na luachanna go léir in aghaidh an tsampla thar an dturas.</string>
+    <string name="info_s6_vidle_title">V_idle — voltas logánta gan lucht</string>
+    <string name="info_s6_vidle_body">Athraíonn voltas scíthe ceallra de réir mar a dhíluchtaíonn sé (iarmhairt Staid Luchtaithe). Thabharfadh voltas amháin ó thús turais earráidí isteach thar seisiúin fada.\n\nAimsíonn an feidhmchlár nóiméid ghearra a bhfuil an sruth gar do nialas (|I| &lt; 3 A ar a laghad 5 s, gan luaineachadh voltais tobann) agus idirshuíonn sé cuair réidh tríothu. Tugann sé seo voltas scíthe logánta do gach nóiméad den turas, ag leanúint SoC go nádúrtha gan tomhas SoC follasach.</string>
+    <string name="info_s6_mosfet_title">R_mosfet agus R_batt — an fhriotaíocht a roinnt</string>
+    <string name="info_s6_arrhenius_title">Ceartú teochta go 25°C</string>
+    <string name="info_s6_arrhenius_body">Tomhaiseann ceallra fuar friotaíocht inmheánach níos airde ná ceann te — fiú i bhfoirfe sláinte. Chun na turais a dhéanamh inchomparáide thar séasúir, ceartaítear R_batt go teocht tagartha 25°C.\n\nÚsáideann an ceartú cothromóid Arrhenius (sampla ceimice caighdeánach do conas a athraíonn rátaí — agus an fhriotaíocht — leis an teocht):\n\nR_25°C = R_tomhaite / exp((Ea/R_gas) × (1/T_vol − 1/298.15))\n\nIs é Ea (fuinneamh gníomhachtaithe) 20 kJ/mol mar réamhshocrú, tipiciúil do Li-ion. Má leathann do logchomhaid ar a laghad 5°C d\'athrú teochta, is féidir leis an bhfeidhmchlár Ea a chalabrú go huathoibríoch ó do stair tiomána féin.</string>
+    <string name="info_s6_i2int_title">I_phase2_Int — dáileog theirmeach</string>
+    <string name="info_s6_i2int_body">Suimeálann an tomhas seo cearnóg an tsrutha chéime thar fhad an turais:\n\nI²_int = (∫ I_céim² dt) / T_turas\n\nRíofaítear an tsuimeáil le riail an trapezóid ag úsáid na stampálacha iarbhír nuair atá siad ar fáil, nó titim 0.1 s. Trí sruth a chearnú bíonn sé comhréireach le héifeacht Joule — déanann dúbailt an tsruth ceithre h-iolrú den teas. Trí normalú le fad an turais bíonn turas fada ciúin agus turas gearr ionsaitheach inchomparáide in aghaidh an turais.\n\nTaispeánann an cairr an dáileog in aghaidh an turais (aisil chlé) agus suim charnach ó thuras 1 go N (aisil dheas, líne liath briste).\n\nTá I_phase2_Int ar fáil amháin nuair a thaifeadann do thaifeadadóir sruth céime (EUC World nó WheelLog leis an gcolún sin cumasaithe).</string>
+    <string name="info_expand_label">Sonraí teicniúla</string>
+    <string name="info_collapse_label">Folaigh na sonraí</string>
+    <string name="info_s6_mosfet_tech">Ríofaítear R_eq_median i gcónaí. Normalaítear é go 25°C trí Arrhenius chun R_eq_median_25C a thabhairt.\n\nNuair a bhíonn paraiméadair MOSFET cumraíochta:\n  R_mosfet(T) = R_ds(on)_25°C × (1 + α × (T − 25)) + R_fíorú\n  R_batt = max(0, R_eq_median − R_mosfet(T_bord))\n  R_batt_median_25C = ceartú Arrhenius R_batt\n\nGan chumraíocht MOSFET, ní ríofaítear R_batt ná R_batt_median_25C — ní ghlacann an cód le R_eq ≈ R_batt.</string>
+    <string name="info_s6_i2int_tech">I²_int = (∫ I_céim² dt) / T_turas\n\nRíofaítear an tsuimeáil le riail an trapezóid ag úsáid na stampálacha iarbhír nuair atá siad ar fáil, nó titim 0.1 s. Trí sruth a chearnú bíonn an tomhas comhréireach le héifeacht Joule (P = R·I²). Trí normalú le fad an turais bíonn turais fada ciúina agus gearra ionsaitheacha inchomparáide in aghaidh an turais.\n\nTaispeánann an cairr an dáileog in aghaidh an turais (aisil chlé) agus suim charnach ó thuras 1 go N (aisil dheas, líne liath briste).</string>
+    <string name="import_warn_title">Iompórtáil cartlann EUC SoH</string>
+    <string name="import_warn_body">Ní féidir cartlanna a onnmhairíodh le EUC SoH a iompórtáil amháin. Déanfar an chartlann a fhíorú sula ndéanfar asbhaint — diúltófar aon chartlann a theipeann ar fhíorú uirthi.</string>
+    <string name="import_warn_filename_example">WheelName_SoH_YYYYMMDD_HHMMSS.zip</string>
+    <string name="import_warn_continue">Roghnaigh cartlann</string>
+    <string name="import_extracting_title">Ag asbhaint na cartlainne…</string>
+    <string name="onboarding_next">Ar aghaidh</string>
+    <string name="onboarding_prev">Roimhe</string>
+    <string name="onboarding_finish">Críochnaigh</string>
+    <string name="onboarding_skip">Scipeáil</string>
+    <string name="onboarding_welcome_title">Fáilte go EUC SoH Analyzer</string>
+    <string name="onboarding_welcome_body">Déanann an feidhmchlár seo anailís ar do logchomhaid turais EUC chun sláinte an cheallra agus leictreonaic chumhachta a leanúint le himeacht ama.\nTógaimis cuairt ghearr ar na príomhghnéithe.</string>
+    <string name="onboarding_scan_title">Scan do logchomhaid</string>
+    <string name="onboarding_scan_body">Tapáil Athnuaigh chun logchomhaid WheelLog, EUC World agus DarknessBot a chuardach ar do ghléas.\nFeicfear na rotha braite sa liosta thíos.</string>
+    <string name="onboarding_info_title">Léigh an roinn eolais</string>
+    <string name="onboarding_info_body">Léigh an roinn eolais chun tuiscint a fháil ar conas a oibríonn an feidhmchlár, agus cad a ríomhann sé go mion.</string>
+    <string name="onboarding_darknessbot_title">Scor DarknessBot</string>
+    <string name="onboarding_darknessbot_body">Cumasaigh an scor seo chun comhaid DarknessBot (.dbb) a chur san áireamh san anailís.\nNóta: tá cruinneas teoranta ag sonraí DarknessBot do roinnt brandaí rotha.</string>
+    <string name="onboarding_import_title">Iompórtáil cartlann EUC SoH</string>
+    <string name="onboarding_import_body">Roghnaigh cartlann EUC SoH chun sonraí a iompórtáil go dtí do ghuthán agus stair an rotha a chur san áireamh san anailís</string>
+    <string name="onboarding_analyze_title">Déan anailís ar roth</string>
+    <string name="onboarding_analyze_body">Roghnaigh roth ón liosta, ansin tapáil an cnaipe Déan anailís chun anailís SoH a thosú. Feicfear na torthaí nuair a bheidh an phróiseáil críochnaithe.</string>
+    <string name="onboarding_export_title">Onnmhairigh do thorthaí</string>
+    <string name="onboarding_results_files_title">Sonraí comhad</string>
+    <string name="onboarding_results_files_body">Tapáil an cnaipe comhad chun na logchomhaid a úsáidtear / a dhiúltaítear don anailís a fheiceáil.</string>
+    <string name="onboarding_results_charts_title">Cairr</string>
+    <string name="onboarding_results_charts_body">Tapáil an cnaipe Cairr chun cairr Gaussian, Treocht, CUSUM agus Inflexiún a fheiceáil do thomhais do rotha.</string>
+    <string name="onboarding_results_export_pdf_title">Onnmhairigh PDF</string>
+    <string name="onboarding_results_export_pdf_body">Tapáil an deilbhín PDF chun PDF a onnmhairiú a bhfuil torthaí na hanailíse go mion ann, lena n-áirítear na sonraí agus gach íomhá chairr.</string>
+    <string name="onboarding_results_export_csv_title">Onnmhairigh CSV</string>
+    <string name="onboarding_results_export_csv_body">Tapáil an deilbhín CSV chun CSV a onnmhairiú le achoimre na hanailíse.</string>
+    <string name="onboarding_results_export_archive_title">Onnmhairigh an chartlann</string>
+    <string name="onboarding_results_export_archive_body">Tapáil deilbhín na cartlainne chun ZIP a onnmhairiú a bhfuil an tuarascáil PDF, na sonraí CSV agus gach íomhá chairr ann.</string>
+    <string name="onboarding_results_export_share_title">Comhroinn na torthaí</string>
+    <string name="onboarding_results_export_share_body">Nuair a ghineann tú comhad (csv, pdf nó zip), is féidir leat é a chomhroinn leis an gcnaipe comhroinnte. Comhroinneann an cnaipe comhroinnte an comhad is déanaí a gineadh amháin</string>
+    <string name="onboarding_help_cd">Taispeáin an treoir tosaigh</string>
+    <string name="onboarding_export_body">Tar éis na hanailíse, is féidir leat na torthaí a onnmhairiú mar PDF, CSV nó cartlann ZIP iomlán ó scáileán na dtorthaí.</string>
+    <string name="onboarding_results_welcome_title">Forbhreathnú ar na torthaí</string>
+    <string name="onboarding_results_welcome_body">Taispeánann an scáileán seo tomhais SoH an rotha roghnaithe.\nIs féidir leat na sonraí mionsonraithe, na cairr agus na tuarascálacha onnmhairithe a fheiceáil.</string>
+    <string name="info_s3_tech">R_pack_nominal = S × r_cell / P\n\nS = líon na gcill i sraith (asbhainte ó voltas uasta an pacáid)\nP = líon na sreangán cill i comhthreomhar (inshocraithe, 1 mar réamhshocrú)\nr_cell = friotaíocht inmheánach DC tipiciúil do chill nua den cheimic braite\n\nIs féidir an luach P a shocrú sa dialóg cumraíochta MOSFET. Ní chuireann sé isteach ar ríomh na friotaíochta — iolraí tairsí aláraim R_nominal amháin.</string>
+    <string name="info_m3_tech">R_mosfet_hot = R_ds(on)_25°C × (1 + α × (T_bord − 25)) + R_fíorú\n\nR_ds(on)_25°C = friotaíocht staid-ar ó shonraí MOSFET (iontráilte sna socruithe)\nα = comhéifeacht theirmeach líneach (0.007 /°C mar réamhshocrú do MOSFETanna Si)\nR_fíorú = meastachán friotaíochta an fhíorúite (inshocraithe)\n\nToisc gur tairiseach seasta é R_ds(on)_25°C, ní lean R_mosfet_hot aosú na dtrasraitheoirí. Feicfear díghrádú fíor mar R_eq_median ag ardú agus R_mosfet_hot ag fanacht cothánach.</string>
+    <string name="info_s6_mosfet_body">Ríofaítear R_eq_median i gcónaí. Normalaítear é go 25°C trí Arrhenius chun reqMedian25C a thabhairt — seo seachfhreastalaí an ualaigh choibhéisigh den chiorcad iomlán (cealla + MOSFETanna + fíorú) ceartaithe ón teocht.\n\nRíofaítear R_batt (friotaíocht an cheallra scartha ón gcuid eile) amháin nuair a bhíonn paraiméadair MOSFET cumraíochta:\nR_mosfet(T) = R_ds(on)_25°C × (1 + α × (T − 25)) + R_fíorú\nR_batt = max(0, R_eq_median − R_mosfet(T_bord))\nR_batt_median_25C = ceartú Arrhenius R_batt\n\nGan chumraíocht MOSFET, ní thaispeántar R_batt ná R_batt_median_25C. Ní ghlacann an cód le R_eq ≈ R_batt — ní dhéanann sé iarracht an roinnt ar chor ar bith.</string>
+    <string name="import_reading_manifest">Ag léamh na cartlainne…</string>
+    <string name="import_success_title">Iompórtáil rathúil</string>
+    <string name="import_success_body">Roth iompórtáilte: %1$s</string>
+    <string name="import_error_title">Theip ar an iompórtáil</string>
+    <string name="import_error_manifest_missing">Níl mainifeist sa chartlann seo. Níor cruthaíodh le EUC SoH í nó tá an chartlann millte.</string>
+    <string name="import_error_hmac_invalid">Tá síniú na cartlainne neamhbhailí. D\'fhéadfadh go raibh an chartlann mionathraithe taobh amuigh de EUC SoH.</string>
+    <string name="import_error_file_corrupted">Tá comhad amháin nó níos mó sa chartlann millte. Ní hagair an tsuim seiceála SHA-256.</string>
+    <string name="import_error_unsupported_version">Scríobhadh an chartlann seo le leagan níos nuaí den fheidhmchlár. Nuashonraigh EUC SoH chun í a oscailt.</string>
+    <string name="import_error_unexpected_entry">Tá comhad sa chartlann nach bhfuil a mainifeist ag fógra. D\'fhéadfadh go raibh tampering déanta uirthi.</string>
+    <string name="unknown_wheel">roth anaithnid</string>
+    <string name="info_s6_title">Conas a ríomhtar na tomhais</string>
 </resources>
