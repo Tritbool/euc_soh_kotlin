@@ -279,4 +279,7 @@
     <string name="onboarding_results_export_share_title">مشاركة النتائج</string>
     <string name="onboarding_results_export_share_body">عند إنشاء ملف (csv أو pdf أو zip) يمكنك مشاركته بزر مشاركة. زر مشاركة يرسل آخر ملف تم إنشاؤه فقط</string>
     <string name="onboarding_help_cd">إظهار دليل الترحيب</string>
+    <string name="import_error_unsupported_version">أنشأ هذا الأرشيف إصدار أحدث من التطبيق. حدِّث EUC SoH لفتحه.</string>
+    <string name="import_error_unexpected_entry">يحتوي الأرشيف على ملف لا يعلنه بيانه (manifest). قد يكون قد تعرّض للتلاعب.</string>
+    <string name="unknown_wheel">عجلة غير معروفة</string>
 </resources>

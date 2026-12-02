@@ -18,6 +18,7 @@
 
 plugins {
     kotlin("multiplatform")
+    kotlin("plugin.serialization")
     id("com.android.kotlin.multiplatform.library")
 }
 
@@ -38,6 +39,12 @@ kotlin {
         commonMain {
             dependencies {
                 implementation("org.jetbrains.kotlinx:kotlinx-coroutines-core:1.11.0")
+                // Archive contract (io.github.eucsoh.contract): manifest JSON codec.
+                implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.11.0")
+                // SHA-256 / HMAC-SHA256 that work on every Kotlin target, with no JVM
+                // dependency. Pure Kotlin, so core stays usable from a non-JVM consumer.
+                implementation("org.kotlincrypto.hash:sha2:0.8.0")
+                implementation("org.kotlincrypto.macs:hmac-sha2:0.8.0")
             }
         }
         commonTest {

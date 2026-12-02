@@ -258,4 +258,7 @@
     <string name="onboarding_results_export_share_title">Ergebnis teile</string>
     <string name="onboarding_results_export_share_body">Wenn du ei Datei erstellsch (csv, pdf oder zip), chasch sie mit em Teile-Chnopf teile. De Teile-Chnopf teilt nume di letscht erstellti Datei</string>
     <string name="onboarding_help_cd">Willkommens-Fieriger zeige</string>
+    <string name="import_error_unsupported_version">S Archiv isch von ere nöiere Version vo dr App gschriibe worde. Aktualisier EUC SoH, zum s z öffne.</string>
+    <string name="import_error_unexpected_entry">S Archiv enthält e Datei, wo iir Manifest nöd aagit. Es könt manipuliert worde sii.</string>
+    <string name="unknown_wheel">unbekanntes Rad</string>
 </resources>

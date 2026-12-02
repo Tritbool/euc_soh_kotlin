@@ -113,4 +113,150 @@
     <string name="mosfet_current_nparallel">Paralèle: %1$dP</string>
     <string name="analyzing_phase">In train d\'analiser</string>
     <string name="calibrating_phase">In train d\'calibrer</string>
+    <string name="analyze_button_mock">Analiser</string>
+    <string name="info_title">A propos d\'EUC SoH</string>
+    <string name="offline_claim">D\'abord l\'vie privée</string>
+    <string name="offline_claim_exlain">EUC SoH s\'occupe du calcul d\'statistiques à partir de l\'analyse des journaux locaux EUC. Tout i s\'passe pi y reste su vot\'appareil.</string>
+    <string name="offline_claim_text" formatted="false">EUC SoH marche à 100% sans connexion</string>
+    <string name="offline_claim_b1">Point d\'collecte edonnées</string>
+    <string name="offline_claim_b2">Point d\'échange réseau</string>
+    <string name="offline_claim_b3">Point ed\'liciel fermé</string>
+    <string name="offline_claim_b4">Point d\'tier</string>
+    <string name="info_s1_title">Che que ch\'st\'outil i fait — pi che qu\'i fait nin</string>
+    <string name="info_s1_does">EUC SoH i lit ch\'fichiers CSV faits pèr WheelLog o EUC World pi i suit ch\'comportement ed\'vot\'batterie pendant des milliers ed\'kilomètes. Si question principale : est-che que ch\'est d\'vnu pu difficile ed\'faire passer ch\'courant dins l\'bloc ? Comme eune pile AA vielle qu\'alle afiche co 1,5 V mais qu\'alle peut pu alumer eune LED claire, un bloc EUC qui vieillit i perd si capachité ed\'donner ch\'courant bin — l\'tension alle baisse pu d\'sous charge, ch\'caud i monte. EUC SoH i mesure cha dérive trajet après trajet pi i vous avertit quand alle passe ch\'sueuls significatifs.</string>
+    <string name="info_s1_does_not_title">Che qu\'i fait NIN :</string>
+    <string name="info_s1_limit1">I prédit nin eune durée ed\'vie exacte.</string>
+    <string name="info_s1_limit2">I remplace nin ch\'sages à la main (oscilloscope, cycle ed\'charge/décharge contrôlé, o un outil ed\'diagnostic BMS — système ed\'gestion d\'batterie).</string>
+    <string name="info_s1_limit3">I compare nin vot\'roue à ch\'autres pilotes — chaque roue alle est si propre référence.</string>
+    <string name="info_s1_limit4">Ch\'indicateurs isont relatifs, nin absolus : un R_eq haut i veut nin dire que ch\'batterie alle est mau in sò — seulement qu\'alle a dérivé ed\'si propre base passée. Pi R_eq ch\'est un indicateur, nin eune résistance mesurée : ch\'est déduit ed\'comin l\'tension du bloc alle baisse d\'sous charge, donq lisez-le comme un index ed\'comin tout ch\'circuit ed\'puissance i est difficile ed\'faire passer ch\'courant, nin comme ed\'ohms qu\'vos pourriez vérifier avec un multimètre.</string>
+    <string name="info_s2_title">Comin agir à partir ed\'s résultats</string>
+    <string name="info_s2_intro">Ch\'alarmes isont comparent chaque trajet neu à l\'histoire ed\'ch\'même roue. L\'application alle calcule eune moyenne pi eune dispersion typique ed\'tous ch\'trajets passés, pi alle marque comin ch\'darriéres valeurs isont écloignés ed\'ch\'te base :</string>
+    <string name="info_s2_alarm_danger_label">Dangier — clairement anormal</string>
+    <string name="info_s2_alarm_danger_desc">Ch\'valeur alle est bin hors ed\'l\'gamme normale pour ch\'te roue. Réduisez l\'conduite agressive (accélérations fortes, conduite avec eune batterie foible), vérifiez ch\'connecteurs, pi pinsez à eune inspection professionnelle avant tout long voyache.</string>
+    <string name="info_s2_alarm_orange_label">Avertissement — dérive à leu</string>
+    <string name="info_s2_alarm_orange_desc">Ch\'valeur alle dérive loin ed\'si base. Rin d\'pressant, mais cha vaut ch\'coup ed\'y faire attention. Vérifiez pu souvint.</string>
+    <string name="info_s2_alarm_green_label">Normal — dins l\'gamme attendue</string>
+    <string name="info_s2_alarm_green_desc">Métriques dins l\'gamme attendue pour l\'histoire ed\'ch\'te roue.</string>
+    <string name="info_s2_action">Quand eune alarme ed\'dangier alle se déclenche su R_eq o R_batt : évitez ed\'conduire avec eune batterie quasi vide, évitez l\'conduite dure continue (côtes fortes, charge pesante). Servez-vous ed\'s graphiques ed\'tendance pi CUSUM (un algorithme statistique qui détecte quand eune dérive lente alle devient significative) pour trouver quand l\'dégradation alle a cominché.</string>
+    <string name="info_s3_title">Comin qu\'l\'application alle sait à quoi eune résistance « normale » alle r\'sanne</string>
+    <string name="info_s3_intro">Pour savoir si vot\'résistance mesurée alle est d\'alerter, l\'application alle a b\'soin ed\'eune référence : qu\'est-che qu\'mesurerait un bloc neu pi in bon état ed\'ch\'même type ? Alle l\'estime automatiquement à partir ed\'l\'tension maximale vue dins vos journaux — point d\'besoin ed\'taper ch\'modèle ed\'cellule à la main. Eune tension ed\'bloc pu haute cha veut dire pu ed\'cellules in série, pi donq eune résistance totale pu haute.\n\nD\'ch\'te tension maximale, l\'application alle déduit ch\'nombre ed\'cellules in série pi alle cherche eune résistance interne typique pour des cellules neuves ed\'ch\'te chimie (format 18650 o 21700) dins des fiches techniques publiques.</string>
+    <string name="info_s3_formula">R_pack_nominal = S × r_cell / P\n\noù S = nombre ed\'cellules in série, P = nombre ed\'cellules in parallèle (configurable, pèr défault 1)</string>
+    <string name="info_s3_detail">Ch\'te valeur ed\'référence alle agit comme un filet ed\'sécurité absolu : même si vot\'roue alle a toudis mesuré haut (donq l\'base statistique alle est déjà déplacée), eune alarme alle se déclenche si R_eq alle passe un multiple configurable ed\'l\'valeur attendue d\'un bloc neu (pèr défault 1,8×). Cha rattrape ch\'roues qu\'étoaient déjà dégradées quand vos avez cominché à enregistrer.</string>
+    <string name="info_s3_example_title">Exemple</string>
+    <string name="info_s3_example">Eune roue ed\'100V alle a typiquement des cellules 24S. Avec r_cell = 80 mΩ (21700 neuve) pi P = 1 : R_nominal = 24 × 0,080 / 1 = 1,92 Ω. Un R_eq_median mesuré ed\'3,5 Ω cha s\'roait ~1,8× ch\'nominal, in déclenchant l\'alarme absolue.</string>
+    <string name="info_s3_note">Ch\'valeur P alle peut être mise dins l\'boîte ed\'configuration MOSFET (camp \"N cellules in parallèle\"). Alle affecte nin l\'calcul ed\'l\'résistance — seulement ch\'sueul d\'alarme R_nominal.</string>
+    <string name="info_s4_title">Métriques clés pi comin ch\'s\'lire</string>
+    <string name="info_m1_name">R_eq_median (mΩ)</string>
+    <string name="info_m1_desc">Ch\'nombre principal ed\'santé — un index indicatif, nin eune résistance qu\'vos pourriez mesurer avec un multimètre. I suit comin tout ch\'circuit ed\'puissance i résiste au flux ed\'courant pendant un trajet — comme eune friction dins un tube. Pu haut = pu ed\'résistance = pu ed\'tension perdue d\'sous charge = moins ed\'marge ed\'sécurité.\n\nCalculé comme l\'médiane ed\'tous ch\'échantillons à vitesse haute pi charge haute ed\'un trajet.</string>
+    <string name="info_m1_interp">R_eq_median ch\'est ch\'déclencheur d\'alarme principal. I capture l\'dégradation quelle qu\'soait l\'origine — cellules, transistors ed\'puissance (MOSFET), o câblage — mais i vous dit nin qu\'est-che qu\'i lâche.\n\nPour attribuer l\'dérive : SAG pi R_batt qui montent isont pointent vers ch\'cellules ; temp_board_max qui monte avec un SAG stable i pointe vers ch\'MOSFET. Ch\'autres métriques isont expliquent che que R_eq_median i résume.</string>
+    <string name="info_m2_name">R_batt_median_25C (mΩ)</string>
+    <string name="info_m2_desc">Ch\'résistance ed\'s cellules seulement — avec l\'apport ed\'s transistors ed\'puissance (MOSFET) pi du câblage retiré. Corrigée ed\'l\'température à 25°C pour qu\'ch\'trajets d\'hiver pi d\'été isont comparables.\n\nDisponible seulement si vos avez tapé ch\'paramètes MOSFET dins ch\'paramètes. Sans cha, R_eq_median_25C i est montré à s\'place — i comprend tout ch\'circuit.</string>
+    <string name="info_m2_interp">Augmentation lente su des centaines ed\'trajets = vieillissement normal ed\'s cellules. Bond su cò = possible lâche ed\'cellule, mauvais connecteur, o lâche du BMS (système ed\'gestion d\'batterie). Plat pendant qu\'R_eq i monte = ch\'cellules isont vont bin, r\'gardez ch\'MOSFET o ch\'câblage.</string>
+    <string name="info_m3_name">R_mosfet_hot (mΩ)</string>
+    <string name="info_m3_desc">Résistance estimée ed\'s transistors ed\'puissance (MOSFET) à leu température ed\'marche. Calculée à partir ed\'l\'résistance in conduction ed\'l\'fiche technique qu\'vos avez tapée, escalée pèr comin l\'résistance alle augmente avec ch\'caud. Ch\'est un modèle fixe — i s\'actualise nin quand ch\'transistors isont vieillissent.</string>
+    <string name="info_m3_interp">Pourceu que R_ds(on)_25°C ch\'est eune constante fixe dins l\'modèle, R_mosfet_hot i suit nin directement l\'vieillissement ed\'s MOSFET. Che qu\'i capture ch\'est l\'variation thermique à l\'entour ed\'ch\'te base fixe.\n\nL\'dégradation réelle ed\'s MOSFET (résistance in conduction augmentée pèr l\'usure ed\'l\'oxyde, fatigue ed\'s fils ed\'liaison, etc.) alle apparaîtra dins R_eq_median qui monte avec ch\'temps — nin dins R_mosfet_hot seul.\n\nL\'signature diagnostique ed\'eune lâche MOSFET alle est : R_eq_median in tendance à monter + temp_board_max in augmentation à des conditions ed\'puissance comparables + SAG qui reste relativement stable (cellules co in bon état). Si SAG pi R_batt isont montent itou, l\'dégradation alle est pu répandue.</string>
+    <string name="info_m4_name">sag_95p / sag_max (V)</string>
+    <string name="info_m4_desc">Comin l\'tension alle baisse d\'sous charge forte. Comme serrer eune bouteille ed\'eau dure : un bloc qui vieillit i a d\'travailler pu pour faire passer ch\'même courant, pi l\'tension alle s\'effondre pu. Mesuré comme l\'écart intre l\'tension ed\'repos pi l\'tension actuelle pendant ch\'moments ed\'demande haute.</string>
+    <string name="info_m4_interp">Un sag haut i réduit l\'écart intre l\'tension actuelle pi ch\'sueul ed\'coupure du micrologiciel. Bin dangierux à batterie foible o par temps froed — ch\'micrologiciel i peut couper ch\'courant inattindûment pendant eune accélération forte.</string>
+    <string name="info_m5_name">v_min_strong (V)</string>
+    <string name="info_m5_desc">L\'tension pu basse qu\'ch\'bloc i a atteint pendant un moment ed\'charge forte. Pu qu\'alle s\'aproche ed\'vot\'sueul ed\'coupure ed\'micrologiciel, moins d\'marge vos avez avant eune coupure ed\'courant su cò.</string>
+    <string name="info_m5_interp">In diminution avec ch\'temps = marge ed\'sécurité qu\'alle s\'rétrécit. Eune valeur qu\'alle baisse d\'sous ch\'sueul ed\'coupure ed\'vot\'micrologiciel cha veut dire qu\'eune coupure ed\'courant su cò alle est possible pendant eune accélération forte.</string>
+    <string name="info_m6_name">temp_board_max (°C)</string>
+    <string name="info_m6_desc">L\'température pu haute qu\'ch\'carte du contrôleur alle a atteint pendant un trajet. Utilisée comme indicateur ed\'l\'température dins ch\'transistors ed\'puissance, qui marchent pu cauds que l\'surface ed\'ch\'carte mais isont peuvent nin être mesurés directement à partir ed\'s journaux.</string>
+    <string name="info_m6_interp">Eune tendance à monter à eune intensité ed\'conduite similaire cha veut dire qu\'ch\'caud i s\'accumule pu à leu qu\'avant — un signe ed\'eune conductibilité thermique dégradée (pâte thermique séchée, transistors qui vieillissent). Des températures hautes continues isont accélèrent l\'lâche.</string>
+    <string name="info_m7_name">i_95p / i_max (A)</string>
+    <string name="info_m7_desc">Comin ch\'bloc i est poussé électriquement. Courant haut = contrainte haute tant pour ch\'cellules que pour ch\'transistors ed\'puissance.</string>
+    <string name="info_m7_interp">Des alarmes su ch\'s métriques isont indiquent des sessions ed\'conduite exceptionnellement agressives (accélération haute, terrain fort). Des courants hauts isont accélèrent tant l\'dégradation ed\'l\'batterie que ed\'s MOSFET.</string>
+    <string name="info_footer">EUC SoH ch\'est un logiciel ed\'recherche à source ouverte. Ch\'résultats isont sont indicatifs seulement. Mettez toudis l\'sécurité in priorité pi consultez un technicien qualifié pour ch\'décisions ed\'maintenance.</string>
+    <string name="info_m8_name">I_phase2_Int (A²·s/km)</string>
+    <string name="info_m8_desc">Eune mesure ed\'ch\'charge thermique totale mise à travers l\'étage ed\'puissance pèr trajet. Doubler ch\'courant i quadruple ch\'caud (effet courant²) — donq eune session courte pi agressive alle peut porter pu ed\'poids thermique qu\'eune longue pi calme. Normalisée pèr kilomètre pour eune comparaison justible intre ch\'trajets.</string>
+    <string name="info_m8_interp">Chaque point i est un trajet. Un pic cha veut dire qu\'ch\'te session alle étoait électriquement intense. L\'ligne pointillée (axe à dextre) alle accumule l\'dose thermique totale d\'ch\'trajet 1 à aujourd\'hui — servez-vous-en pour évaluer l\'histoire globale ed\'l\'contrainte ed\'vot\'roue.\n\nDisponible seulement quand vot\'application ed\'journaux alle enregistre ch\'courant ed\'phase (EUC World o WheelLog avec ch\'te colonne activée).</string>
+    <string name="info_s5_title">Lecture ed\'s graphiques : exemples</string>
+    <string name="info_graph_ok_title">Profil normal — roue stable</string>
+    <string name="info_graph_ok_desc">R_eq_median i fluctue à l\'entour ed\'eune base plate su des milliers ed\'kilomètes. Ch\'points isont restent dins l\'bande verte-orange sans tendance à monter. Ch\'est cha qu\'r\'sanne un bloc in bon état pi stable.</string>
+    <string name="info_graph_ko_title">Profil anormal — dérive claire</string>
+    <string name="info_graph_ko_desc">R_eq_median i monte régulièrement ed\'~0,12 Ω à pu ed\'0,40 Ω su 27 000 km, i traverse l\'bande d\'avertissement pi à la fin ch\'sueul ed\'Dangier. Ch\'darriéres sessions isont font des pics forts. Ch\'est eune dégradation accélérée — l\'vitesse ed\'montée alle compte autant que ch\'valeur absolue.</string>
+    <string name="info_graph_legend_green">Ligne verte : bande −1σ (d\'sous l\'moyenne)</string>
+    <string name="info_graph_legend_orange">Ligne orange : sueul +1σ (avertissement à leu)</string>
+    <string name="info_graph_legend_red">Ligne pointillée rouge : sueul ed\'Dangier (µ + 2σ o absolu)</string>
+    <string name="files_open_with">Ouvrir avec…</string>
+    <string name="darknessbot_toggle_label">Inclure ch\'fichiers DarknessBot (.dbb)</string>
+    <string name="darknessbot_warning_title">Données DarknessBot — précision limitée</string>
+    <string name="darknessbot_warning_body">Darkness i\'distingue nin l\'courant ed\'phase ed\'l\'courant ed\'batterie. Si vot\'roue alle expose l\'courant ed\'phase (Gotway/Begode in particulier), ch\'calculs R_eq pi R_batt isont seront physiquement faux.\n\nActivez-le seulement pour l\'exploration — servez-vous-en nin pour diagnostiquer l\'état ed\'santé réel ed\'l\'batterie.</string>
+    <string name="darknessbot_warning_confirm">Activer quand même</string>
+    <string name="darknessbot_warning_cancel">Annuler</string>
+    <string name="import_archive_button">Importer eune archive</string>
+    <string name="import_confirm_title">Importer eune archive</string>
+    <string name="import_confirm_file">Fichier : %1$s</string>
+    <string name="import_confirm_wheel_mac">MAC ed\'l\'roue : %1$s</string>
+    <string name="import_confirm_file_count">Fichiers dins l\'archive : %1$d</string>
+    <string name="import_confirm_no_manifest">Ch\'te archive alle contient nin un manifeste valide. Alle n\'a nin été faite pèr EUC SoH.</string>
+    <string name="import_confirm_warning">Importez seulement ch\'archives faites pèr EUC SoH (format ed\'nom ed\'fichier : WheelName_SoH_YYYYMMDD_HHMMSS.zip). L\'intégrité ed\'l\'archive alle sera vérifiée avant l\'extraction.</string>
+    <string name="import_confirm_extract">Extraire</string>
+    <string name="info_s6_req_title">R_eq — indicateur ed\'charge équivalente</string>
+    <string name="info_req_proxy_note">R_eq ch\'est nin eune résistance qu\'vos pourriez mesurer avec un multimètre. Ch\'est déduit ed\'comin l\'tension du bloc alle baisse pendant qu\'l\'roue alle tire l\'courant, donq i met ensemble ch\'cellules, ch\'transistors ed\'puissance, ch\'câblage pi ch\'connecteurs dins un seul nombre — pi i remue itou avec l\'température, l\'état ed\'charge pi comin fort vos avez conduit. L\'article su qui ch\'te application alle s\'appuie l\'appelle ch\'Equivalent Load Proxy (ELP) pour ch\'te raison précisément. Traitez-le comme un index qu\'vos suivez cont\'vot\'propre histoire, nin comme eune résistance absolue dins des ohms.</string>
+    <string name="info_s6_req_body">Loi ed\'Ohm : chute ed\'tension = courant × résistance. Quand l\'roue alle tire l\'courant, l\'tension du bloc alle baisse d\'sous che qu\'alle s\'roait à repos. Pu qu\'l\'chute alle est grande pour ch\'même courant, pu qu\'l\'résistance alle est haute.\n\nPèr chaque trajet, l\'application alle choisit ch\'échantillons à eune vitesse &gt; 20 km/h avec un courant significatif :\n\nR_eq = (V_idle − V_mesurée) / |I_batterie|\n\nV_idle ch\'est l\'tension ed\'repos locale (reconstruite à partir ed\'moments courts ed\'courant foible pendant l\'trajet). R_eq_median ch\'est l\'médiane ed\'toutes ch\'valeurs pèr échantillon ed\'l\'trajet.</string>
+    <string name="info_s6_vidle_title">V_idle — tension locale à vide</string>
+    <string name="info_s6_vidle_body">L\'tension ed\'repos ed\'eune batterie alle change comme alle se décharge (effet ed\'état ed\'charge). Utiliser eune seule tension d\'ch\'début ed\'eun trajet cha introduirait des erreurs su des sessions longues.\n\nL\'application alle trouve des moments courts où l\'courant i est près ed\'zéro (|I| &lt; 3 A pèr au moins 5 s, sans variation ed\'tension brutale) pi alle interpole eune courbe lisse à travers eux. Cha donne eune tension ed\'repos locale pèr chaque moment ed\'l\'trajet, in suivant l\'SoC naturellement sans eune mesure SoC explicite.</string>
+    <string name="info_s6_mosfet_title">R_mosfet pi R_batt — diviser l\'résistance</string>
+    <string name="info_s6_arrhenius_title">Correction ed\'l\'température à 25°C</string>
+    <string name="info_s6_arrhenius_body">Eune batterie froede alle afiche eune résistance interne pu haute qu\'eune chaude — même in parfaite santé. Pour rendre ch\'trajets comparables intre ch\'saisons, R_batt i est corrigé à eune température ed\'référence ed\'25°C.\n\nL\'correction alle utilise l\'équation d\'Arrhenius (un modèle ed\'chimie standard pour savoir comin ch\'vitesses — pi l\'résistance — isont changent avec l\'température) :\n\nR_25°C = R_mesurée / exp((Ea/R_gas) × (1/T_mes − 1/298,15))\n\nEa (énergie d\'activation) alle est pèr défault 20 kJ/mol, typique pour Li-ion. Si vos journaux isont couvrent au moins 5°C ed\'variation ed\'température, l\'application alle peut calibrer Ea automatiquement à partir ed\'vot\'propre histoire ed\'conduite.</string>
+    <string name="info_s6_i2int_title">I_phase2_Int — dose thermique</string>
+    <string name="info_s6_i2int_body">Ch\'te métrique alle intègre ch\'carré ed\'l\'courant ed\'phase su l\'durée ed\'l\'trajet :\n\nI²_int = (∫ I_phase² dt) / T_trajet\n\nL\'intégrale alle est calculée avec l\'règle ed\'trapèze in utilisant ch\'horodatages réels quand isont sont disponibles, o un repli ed\'0,1 s. Carrer l\'courant i le rend proportionnel à l\'échauffement Joule — doubler l\'courant i quadruple ch\'caud. Normaliser pèr l\'durée ed\'l\'trajet cha fait qu\'eun trajet long pi calme pi un trajet court pi agressif isont sont comparables pèr trajet.\n\nCh\'graphique i montre itou l\'dose pèr trajet (axe à senestre) pi eune somme cumulée d\'ch\'trajet 1 à N (axe à dextre, ligne grise pointillée).\n\nI_phase2_Int i est disponible seulement quand vot\'enregistreur i enregistre l\'courant ed\'phase (EUC World o WheelLog avec ch\'te colonne activée).</string>
+    <string name="info_expand_label">Détails techniques</string>
+    <string name="info_collapse_label">Cacher ch\'détails</string>
+    <string name="info_s3_tech">R_pack_nominal = S × r_cell / P\n\nS = nombre ed\'cellules in série (déduit ed\'l\'tension maximale ed\'ch\'bloc)\nP = nombre ed\'rangées ed\'cellules in parallèle (configurable, pèr défault 1)\nr_cell = résistance interne DC typique pèr eune cellule neuve ed\'l\'chimie détectée\n\nCh\'valeur P alle peut être mise dins l\'boîte ed\'configuration MOSFET. Alle affecte nin l\'calcul ed\'l\'résistance — seulement ch\'multiplicateur ed\'l\'sueul d\'alarme R_nominal.</string>
+    <string name="info_m3_tech">R_mosfet_hot = R_ds(on)_25°C × (1 + α × (T_carte − 25)) + R_câblage\n\nR_ds(on)_25°C = résistance in conduction d\'l\'fiche technique MOSFET (tapée dins ch\'paramètes)\nα = coefficient thermique linéaire (pèr défault 0,007 /°C pèr MOSFET Si)\nR_câblage = estimation ed\'l\'résistance ed\'ch\'câblage (configurable)\n\nPourceu que R_ds(on)_25°C ch\'est eune constante fixe, R_mosfet_hot i suit nin l\'vieillissement ed\'s transistors. L\'dégradation réelle alle apparaît comme R_eq_median qui monte pendant qu\'R_mosfet_hot i reste plat.</string>
+    <string name="info_s6_mosfet_tech">R_eq_median i est toudis calculé. I est normalisé à 25°C pèr Arrhenius pour donner R_eq_median_25C.\n\nQuand ch\'paramètes MOSFET isont sont configurés :\n  R_mosfet(T) = R_ds(on)_25°C × (1 + α × (T − 25)) + R_câblage\n  R_batt = max(0, R_eq_median − R_mosfet(T_carte))\n  R_batt_median_25C = correction Arrhenius ed\'R_batt\n\nSans configuration MOSFET, R_batt pi R_batt_median_25C isont sont nin calculés — ch\'code i suppose nin R_eq ≈ R_batt.</string>
+    <string name="info_s6_i2int_tech">I²_int = (∫ I_phase² dt) / T_trajet\n\nL\'intégrale alle est calculée avec l\'règle ed\'trapèze in utilisant ch\'horodatages réels quand isont sont disponibles, o un repli ed\'0,1 s. Carrer l\'courant i rend l\'métrique proportionnelle à l\'échauffement Joule (P = R·I²). Normaliser pèr l\'durée ed\'l\'trajet cha rend ch\'trajets longs pi calmes pi ch\'courts pi agressifs comparables pèr trajet.\n\nCh\'graphique i montre itou l\'dose pèr trajet (axe à senestre) pi eune somme cumulée d\'ch\'trajet 1 à N (axe à dextre, ligne grise pointillée).</string>
+    <string name="import_warn_title">Importer eune archive EUC SoH</string>
+    <string name="import_warn_body">Seulement ch\'archives exportées pèr EUC SoH isont peuvent être importées. L\'archive alle sera vérifiée avant l\'extraction — toute archive qu\'alle échoue l\'vérification alle sera refusée.</string>
+    <string name="import_warn_filename_example">WheelName_SoH_YYYYMMDD_HHMMSS.zip</string>
+    <string name="import_warn_continue">Choisir eune archive</string>
+    <string name="import_extracting_title">Extraction ed\'l\'archive…</string>
+    <string name="onboarding_next">Suivant</string>
+    <string name="onboarding_prev">Précédent</string>
+    <string name="onboarding_finish">Finir</string>
+    <string name="onboarding_skip">Passer</string>
+    <string name="onboarding_welcome_title">Binvenue dins EUC SoH Analyzer</string>
+    <string name="onboarding_welcome_body">Ch\'te application alle analyse vos journaux ed\'conduite EUC pour suivre l\'santé ed\'l\'batterie pi ed\'l\'électronique ed\'puissance avec ch\'temps.\nFaisons un tour rapide ed\'s foncionalités principales.</string>
+    <string name="onboarding_scan_title">Scruter vos journaux</string>
+    <string name="onboarding_scan_body">Touchez Actualiser pour chercher des fichiers ed\'journaux WheelLog, EUC World pi DarknessBot su vot\'appareil.\nCh\'roues détectées isont apparaîtront dins l\'liste ichi d\'sous.</string>
+    <string name="onboarding_info_title">Lire l\'section d\'information</string>
+    <string name="onboarding_info_body">Lisez l\'section d\'information pour comprendre comin qu\'l\'application alle marche, pi che qu\'alle calcule in détail.</string>
+    <string name="onboarding_darknessbot_title">Interrupteur DarknessBot</string>
+    <string name="onboarding_darknessbot_body">Activez ch\'te bascule pour inclure ch\'fichiers DarknessBot (.dbb) dins l\'analyse.\nNote : ch\'données DarknessBot isont ont eune précision limitée pèr certaines marques ed\'roues.</string>
+    <string name="onboarding_import_title">Importer eune archive EUC SoH</string>
+    <string name="onboarding_import_body">Choisissez eune archive EUC SoH pour importer des données su vot\'téléphone pi inclure l\'histoire ed\'l\'roue dins l\'analyse</string>
+    <string name="onboarding_analyze_title">Analyser eune roue</string>
+    <string name="onboarding_analyze_body">Choisissez eune roue dins l\'liste, pi touchez ch\'bouton Analyser pour comincher l\'analyse SoH. Ch\'résultats isont apparaîtront une fois qu\'l\'traitement i est fini.</string>
+    <string name="onboarding_export_title">Exporter vos résultats</string>
+    <string name="onboarding_results_files_title">Détails ed\'s fichiers</string>
+    <string name="onboarding_results_files_body">Touchez ch\'bouton fichiers pour voir ch\'fichiers ed\'journal qui sont utilisés / refusés pèr l\'analyse.</string>
+    <string name="onboarding_results_charts_title">Graphiques</string>
+    <string name="onboarding_results_charts_body">Touchez ch\'bouton Graphiques pour voir ch\'graphiques Gaussienne, Tendance, CUSUM pi Inflexion pèr ch\'métriques ed\'vot\'roue.</string>
+    <string name="onboarding_results_export_pdf_title">Exporter PDF</string>
+    <string name="onboarding_results_export_pdf_body">Touchez l\'icône PDF pour exporter un PDF qui contient ch\'résultats ed\'l\'analyse in détail, in incluant ch\'données pi toutes ch\'images ed\'graphiques.</string>
+    <string name="onboarding_results_export_csv_title">Exporter CSV</string>
+    <string name="onboarding_results_export_csv_body">Touchez l\'icône CSV pour exporter un CSV avec ch\'résumé ed\'l\'analyse.</string>
+    <string name="onboarding_results_export_archive_title">Exporter l\'archive</string>
+    <string name="onboarding_results_export_archive_body">Touchez l\'icône archive pour exporter un ZIP qui contient ch\'rapport PDF, ch\'données CSV pi toutes ch\'images ed\'graphiques.</string>
+    <string name="onboarding_results_export_share_title">Partager ch\'résultats</string>
+    <string name="onboarding_results_export_share_body">Une fois qu\'vos avez fait un fichier (csv, pdf o zip), vos pouvez l\'partager avec ch\'bouton ed\'partage. Ch\'bouton ed\'partage i partage seulement ch\'darrier fichier fait</string>
+    <string name="onboarding_help_cd">Montrer l\'guide ed\'mise in route</string>
+    <string name="onboarding_export_body">Après l\'analyse, vos pouvez exporter ch\'résultats comme PDF, CSV o eune archive ZIP complète depuis l\'écran ed\'s résultats.</string>
+    <string name="onboarding_results_welcome_title">Vue d\'ensemble ed\'s résultats</string>
+    <string name="onboarding_results_welcome_body">Ch\'te écran alle affiche ch\'métriques SoH pèr l\'roue choisie.\nVos pouvez voir ch\'données détaillées, ch\'graphiques pi exporter des rapports.</string>
+    <string name="info_s6_mosfet_body">R_eq_median i est toudis calculé. I est pi normalisé à 25°C pèr Arrhenius pour donner reqMedian25C — ch\'est l\'indicateur ed\'charge équivalente corrigé ed\'l\'température ed\'tout ch\'circuit (cellules + MOSFET + câblage).\n\nR_batt (l\'résistance ed\'l\'batterie isolée ed\'ch\'reste) alle est calculée seulement quand ch\'paramètes MOSFET isont sont configurés :\nR_mosfet(T) = R_ds(on)_25°C × (1 + α × (T − 25)) + R_câblage\nR_batt = max(0, R_eq_median − R_mosfet(T_carte))\nR_batt_median_25C = correction Arrhenius ed\'R_batt\n\nSans configuration MOSFET, R_batt pi R_batt_median_25C isont sont nin montrés. Ch\'code i suppose nin R_eq ≈ R_batt — i\'tente nin seulement l\'division.</string>
+    <string name="import_reading_manifest">Lecture ed\'l\'archive…</string>
+    <string name="import_success_title">Importation réussie</string>
+    <string name="import_success_body">Roue importée : %1$s</string>
+    <string name="import_error_title">Importation ratée</string>
+    <string name="import_error_manifest_missing">Ch\'te archive alle contient nin ed\'manifeste. Alle n\'a nin été faite pèr EUC SoH o l\'archive alle est abîmée.</string>
+    <string name="import_error_hmac_invalid">Ch\'signature ed\'l\'archive alle est invalide. L\'archive alle a peu être modifiée hors ed\'EUC SoH.</string>
+    <string name="import_error_file_corrupted">Un o pu fichiers dins l\'archive isont sont abîmés. L\'somme ed\'contrôle SHA-256 alle correspond nin.</string>
+    <string name="import_error_unsupported_version">Ch\'te archive alle a été écrite pèr eune version pu neuve ed\'l\'application. Mettez EUC SoH à jour pour l\'ouvrir.</string>
+    <string name="import_error_unexpected_entry">L\'archive alle contient un fichier qu\'si manifeste i\'déclare nin. Alle a peu être truquée.</string>
+    <string name="unknown_wheel">roue inconnue</string>
+    <string name="info_s6_title">Comin ch\'métriques isont sont calculées</string>
 </resources>

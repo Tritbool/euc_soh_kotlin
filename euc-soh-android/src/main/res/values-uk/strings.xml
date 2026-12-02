@@ -258,4 +258,7 @@
     <string name="onboarding_results_export_share_title">Поділитися результатами</string>
     <string name="onboarding_results_export_share_body">Коли ви згенеруєте файл (csv, pdf або zip), ви можете поділитися ним кнопкою Поділитися. Кнопка Поділитися надсилає лише останній згенерований файл</string>
     <string name="onboarding_help_cd">Показати привітальний посібник</string>
+    <string name="import_error_unsupported_version">Цей архів було створено новішою версією застосунку. Оновіть EUC SoH, щоб відкрити його.</string>
+    <string name="import_error_unexpected_entry">Архів містить файл, який не зазначений у його маніфесті. Можливо, його було підмінено.</string>
+    <string name="unknown_wheel">невідоме колесо</string>
 </resources>

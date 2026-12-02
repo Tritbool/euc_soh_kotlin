@@ -258,4 +258,7 @@
     <string name="onboarding_results_export_share_title">Condividi i risultati</string>
     <string name="onboarding_results_export_share_body">Quando hai generato un file (csv, pdf o zip), puoi condividerlo con il pulsante Condividi. Il pulsante Condividi condivide solo l\'ultimo file generato</string>
     <string name="onboarding_help_cd">Mostra la guida di benvenuto</string>
+    <string name="import_error_unsupported_version">Questo archivio è stato creato da una versione più recente dell\'app. Aggiorna EUC SoH per aprirlo.</string>
+    <string name="import_error_unexpected_entry">L\'archivio contiene un file che il suo manifesto non dichiara. Potrebbe essere stato manomesso.</string>
+    <string name="unknown_wheel">ruota sconosciuta</string>
 </resources>

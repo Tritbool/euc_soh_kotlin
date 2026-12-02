@@ -258,4 +258,7 @@
     <string name="onboarding_results_export_share_title">分享结果</string>
     <string name="onboarding_results_export_share_body">生成文件（csv、pdf 或 zip）后，您可以使用“分享”按钮分享它。“分享”按钮只分享最近生成的文件</string>
     <string name="onboarding_help_cd">显示欢迎向导</string>
+    <string name="import_error_unsupported_version">此归档由较新版本的应用程序写入。请更新 EUC SoH 以打开它。</string>
+    <string name="import_error_unexpected_entry">归档中包含其清单未声明的文件。它可能已被篡改。</string>
+    <string name="unknown_wheel">未知轮</string>
 </resources>

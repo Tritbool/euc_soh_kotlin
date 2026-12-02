@@ -113,4 +113,150 @@
     <string name="mosfet_current_nparallel">Parallel: %1$dP</string>
     <string name="analyzing_phase">Analyzing</string>
     <string name="calibrating_phase">Calibrating</string>
+    <string name="analyze_button_mock">Analizay</string>
+    <string name="info_title">EUC SoH-manta</string>
+    <string name="offline_claim">Ñawpaqtaqa privacidad</string>
+    <string name="offline_claim_exlain">EUC SoHqa lokal EUC willakuykuna t\'aqwisqanmanta estadisticakunata yupaymanmi hap\'ipakun. Llapan imapas qanpa kamayniyqim kachkan.</string>
+    <string name="offline_claim_text" formatted="false">EUC SoHqa 100% mana internetniyuqmi llam\'an</string>
+    <string name="offline_claim_b1">Mana datokuna huñuychu</string>
+    <string name="offline_claim_b2">Mana red tinkuychu</string>
+    <string name="offline_claim_b3">Mana hark\'asqa softwarechu</string>
+    <string name="offline_claim_b4">Mana kimsa kaq partechu</string>
+    <string name="info_s1_title">Imatam kay llam\'ana ruwan — imatam mana ruwanchu</string>
+    <string name="info_s1_does">EUC SoHqa WheelLog utaq EUC World paqarichisqan CSV willakuykunatam ñuqun, waranqa waranqa kilometrokunapim batiri pakaykiq kawsayninta qhatin. Hatun tapukuynin: aswan sasachá korriente pakayninta yaykuchiy? 1.5 V nisqata qhachiq ichaqa mana k\'anchaq LED k\'anchachiy atiq manañam kachkan chu ñawpaq pila AA hina, machuyaq EUC pakam korriente allinta qoy atiyta chinkachin — cargapi kachkaspa aswan voltaje urman, q\'uñi yapakun. EUC SoHqa sapa risqamanta chay tikrayta tupun, hatun kamachikuykunata yalliptinqam willasunki.</string>
+    <string name="info_s1_does_not_title">Imatam MANA ruwanchu:</string>
+    <string name="info_s1_limit1">Manam kawsay pachata allinta willanchu.</string>
+    <string name="info_s1_limit2">Manam makipi ruwasqa pruebata tikranchu (oscilloscope, controlasqa carga/descarga muyuy, utaq BMS diagnostico llam\'ana — batiri kamachiy sistema).</string>
+    <string name="info_s1_limit3">Manam ruedaykita huk apaqkunawan tupanachinchu — sapa ruedaqa kikin tupunmi.</string>
+    <string name="info_s1_limit4">Tupachisqam indicadorkunaqa, manam chiqapchu: hatun R_eqqa manam ninanchu batiriqa kikinpi mana allinchu — ñawpaq tupunmanta tikrakusqallantam. R_eqqa huk tupachinam, manam tupusqa resistenciachu: cargapi pakay voltaje hayk\'a urmasqanmantam yuyaymanasqa, chayrayku kayta ñawiy tukuy kallpa muyuta korriente yaykuchiy hayk\'a sasachasqanpa yupaynin hina, manam multimetro wan cheqay atiq ohmkunachu.</string>
+    <string name="info_s2_title">Imaynatam resultadokunaman hina llam\'ana</string>
+    <string name="info_s2_intro">Alarmakunaqa musuq sapa risqata chay kikin ruedaq ñawpaq willakuyninwan tupanachin. Appqa ñawpaq llapa risqakunamanta chawpita huk t\'ikrayta yupan, chay tupumanta qhipa chaninkuna hayk\'a karu kasqantam rikuchin:</string>
+    <string name="info_s2_alarm_danger_label">Peligru — chiqaq mana kaqllachu</string>
+    <string name="info_s2_alarm_danger_desc">Kay chaninqa ancha karum kay ruedaq sapa kaq rangonmanta. Pisiyachiy sinchi apayta (sinchi utqhay, pisi batiripi apay), tinkuchiqkunata qhaway, hinaspa hatun ñanman risqaykita manaraq rispa maestrawan qhachikuy.</string>
+    <string name="info_s2_alarm_orange_label">Willakuy — ñawpaq tikray</string>
+    <string name="info_s2_alarm_orange_desc">Chaninqa tupunmanta karuyachkan. Manam imapas ñakaykuychu, ichaqa qhawina. Aswan kutita qhaway.</string>
+    <string name="info_s2_alarm_green_label">Kaqlla — suyasqa rangopi</string>
+    <string name="info_s2_alarm_green_desc">Kay ruedaq ñawpaq willakuyninpaq suyasqa rangopi kaq tupukuna.</string>
+    <string name="info_s2_action">Peligru alarma R_eq utaq R_batt patapi k\'anchaptin: ama yaqa ch\'usaq batiripi apaychu, ama sinchi apayta sayachinchu (sinchi qhiqta, llasaq carga). CUSUM wan tendencia grafikakunata (estadistica algoritmo, llumpay tikray hatunyaptin rikuchiq) servichikuy mayqen pachapim pisiyay qallarirqan chayta tarinaykipaq.</string>
+    <string name="info_s3_title">Imaynatam appqa yachan « kaqlla » resistencia imayna kasqanta</string>
+    <string name="info_s3_intro">Yachanaykipaq sichus tupusqayki resistencia alarmachasqa, appqa tuputa munan: imatam musuq allin pakam kaqlla ritrunchik tupunman? Payqa kikinmanta yuyaymanan willakuykunapi aswan hatun voltaje rikusqanmanta — manam makipi clula modeloykita churanaykichu. Aswan hatun pakamanta voltajeqa aswan achka clula sierrapi, chaytaq aswan hatun llapan resistenciam.\n\nChay aswan hatun voltajemanta, appqa sierrapi clula yupayta yuyaymanan, chay ritmupa (18650 utaq 21700 rikch\'ay) musuq clulakunapaq sapa kaq uku resistenciata ñawpaq willakuykunamanta maskan.</string>
+    <string name="info_s3_formula">R_pack_nominal = S × r_cell / P\n\nmaypichus S = sierrapi clula yupay, P = paralelopim clula yupay (churasqa atina, 1 ñawpaq kaq)</string>
+    <string name="info_s3_detail">Kay tupu chaninqa chiqap waqaycha red hina llam\'an: ruedaykiqa sapa kuti hatunta tupurqan chaypas (chayrayku estadistica ñawpaq kaqqa kuyurisqañam), alarma k\'anchariy R_eq musuq pakamapa suyasqa chaninpa churasqa atina mirayninta yalliptinqa (1,8 ñawpaq kaq). Kayqa ñawpaqta qillqayta qallarirqanki chay ñam pisiyarisqa ruedakunata hap\'in.</string>
+    <string name="info_s3_example_title">Qhawarichiy</string>
+    <string name="info_s3_example">100V ruedaqqa 24S clulakunam kan. r_cell = 80 mΩ (musuq 21700) wan P = 1 kaptin: R_nominal = 24 × 0.080 / 1 = 1.92 Ω. 3.5 Ω tupusqa R_eq_medianqa ~1.8× nominal kanman, chiqap alarmata k\'anchachispa.</string>
+    <string name="info_s3_note">P chaninta MOSFET churana rimaypi churay atikun (\"N clula paralelopim\" pachapi). Manam resistencia yupayman yaykunchu — R_nominal alarma kamachikuy mirayllaman.</string>
+    <string name="info_s4_title">Hatun tupukuna imayna ñawinapas</string>
+    <string name="info_m1_name">R_eq_median (mΩ)</string>
+    <string name="info_m1_desc">Hatun allin kay yupay — huk tupachina yupay, manam multimetro wan tupuy atiq resistenciachu. Risqapi korriente puririyta kallpa muyu llapan hayk\'a hark\'asqantam qhatin — tubopi k\'aspiy hina. Aswan hatun = aswan resistencia = cargapi chinkasqa aswan voltaje = aswan pisi waqaycha ñan.\n\nRisqapi hatun utqhay hatun carga muestrakunapa medianan hina yupasqa.</string>
+    <string name="info_m1_interp">R_eq_medianmi hatun alarma k\'anchachiq. Maymanta kasqanman hina pisiyayta hap\'in — clulakuna, kallpa tansistorunkuna (MOSFET), utaq alambrekuna — ichaqa manam willasqkichu imachus p\'akikuchkan chayta.\n\nTikrayta churanapaq: SAG R_batt yapakuqqa clulakunamanmi rikuchin; temp_board_max yapakuq SAG takyaq kaptinqa MOSFETkunaman. Wak tupukunaqa R_eq_median pisiyachisqantam willanku.</string>
+    <string name="info_m2_name">R_batt_median_25C (mΩ)</string>
+    <string name="info_m2_desc">Clulakunallaq resistencian — kallpa tansistorunkunaq (MOSFET) alambrekunaq yanapaynin qichusqa. Ruri wata kawsaykuna tupanachina kananpaq q\'uñimanta 25°C-man allinchasqa.\n\nChurasqa kachkan sichus MOSFET parametrokunata churanakunaman qillqarqanki chaylla. Chayna kaptinqa, R_eq_median_25C-mi rikuchisqa — tukuy muyutam hap\'in.</string>
+    <string name="info_m2_interp">Pisi-pisimanta yapakuy pachak risqakunapi = clulakunaq kaqlla machuyaynin. Qunqayta saltay = clula p\'akikuy atina, mana allin tinkuchiq, utaq BMS (batiri kamachiy sistema) p\'akikuy. R_eq yapakuchkaptin kaqlla = allinmi clulakuna, MOSFETkunata utaq alambrekunata qhaway.</string>
+    <string name="info_m3_name">R_mosfet_hot (mΩ)</string>
+    <string name="info_m3_desc">Kallpa tansistorunkunaq (MOSFET) llam\'ana q\'uñyninpi suyasqa resistencian. Qillqasqayki ñawpaq willakuy paqarichisqa resistencia-manta yupasqa, q\'uñiwan resistencia hayk\'a yapakusqanwan tupachisqa. Huk sayasqa modelom — tansistorunkuna machuyasqanman hina manam musuqyanchu.</string>
+    <string name="info_m3_interp">R_ds(on)_25°C modelopi sayasqa kaqlla kaptin, R_mosfet_hotqa manam chiqaqta MOSFETkunaq machuyayninta qhatinchu. Chay sayasqa ñawpaq kaq muyuriqpi q\'uñi tikraytam hap\'in.\n\nChiqaq MOSFET pisiyay (estado-on resistencia yapakuy oxido wan bond ñak\'aymanta, etc.) R_eq_median pachawan yapakuypi rikurimun — manam R_mosfet_hot kikillanpichu.\n\nMOSFET p\'akikuy diagnostico siñalninqa kaymi: R_eq_median ñanpi pataman + temp_board_max yapakuy kaqlla kallpa kaykunapi + SAG takyaq qhipakuy (clulakunaqa allinraq). SAG R_batt yapakuptinkuqa, aswan hatunmi pisiyay.</string>
+    <string name="info_m4_name">sag_95p / sag_max (V)</string>
+    <string name="info_m4_desc">Sinchi cargapi voltaje hayk\'a urmasqan. Sinchi yakuta tuquy hina: machuyaq pakamqa aswan llam\'anan kikin korriente yaykuchinanpaq, voltajetaq aswan urman. Samay voltaje chiqaq voltaje tupachisqa t\'iqi hina tupusqa, hatuna mañakuy pachakunapi.</string>
+    <string name="info_m4_interp">Hatun sagqa chiqaq voltaje firmware paqarichiy kamachikuywan t\'iqita pisiyachin. Aswan peligrom pisi batiripi utaq chiri pachapi — firmwareqa qunqayta kallpata waqichinman sinchi utqhay pachapi.</string>
+    <string name="info_m5_name">v_min_strong (V)</string>
+    <string name="info_m5_desc">Pakamapa aswan pisi voltajen sinchi carga pachapi tarisqan. Firmware paqarichiy kamachikiykiman hayk\'a qayllasqanman hina, aswan pisi ñanmi kan qunqayta kallpa waqichiyman.</string>
+    <string name="info_m5_interp">Pachawan urmay = waqaycha ñan ñiwiyay. Firmware paqarichiy kamachikuy urayman chanin urmayqa ninmi qunqayta kallpa waqichiy atina kasqanta sinchi utqhaypi.</string>
+    <string name="info_m6_name">temp_board_max (°C)</string>
+    <string name="info_m6_desc">Ruedaq kamachiq tablankunaq aswan hatun q\'uñynin huk risqapi. Kallpa tansistorunkunaq (MOSFET) uku q\'uñyninpaq tupachina hina servichikun, tablapa hawanmanta aswan q\'uñita llam\'anku ichaqa willakuykunamanta chiqaqta mana tupuy atina.</string>
+    <string name="info_m6_interp">Pataman ñan kaqlla sinchi apaypi q\'uñi ñawpaqmanta aswan utqayta huñukusqantam rikuchin — q\'uñi apana pisiyaypa siñalnin (ch\'akichasqa pasta termika, machuyaq tansistorunkuna). Hatun q\'uñi sayaqqa p\'akikuyta utqhayachin.</string>
+    <string name="info_m7_name">i_95p / i_max (A)</string>
+    <string name="info_m7_desc">Pakamapa elektrikopi hayk\'a ñit\'isqa kasqan. Hatun korriente = hatun ñak\'ay clulakunapi kallpa tansistorunkunapipas.</string>
+    <string name="info_m7_interp">Kay tupukunapi alarmakunaqa ancha sinchi apay pachakunatam rikuchin (hatun utqhay, sinchi allpa). Hatun korrientekunaqa batiri MOSFET pisiyayta utqhayachinku.</string>
+    <string name="info_footer">EUC SoHqa kichasqa pukyuta maskay software. Resultadokunaqa rikuchinlla. Sapa kuti waqaychata ñawpaqman churay, allin yachaq tecnicowan rimariy allichay kamachikuykunapaq.</string>
+    <string name="info_m8_name">I_phase2_Int (A²·s/km)</string>
+    <string name="info_m8_desc">Sapa risqapi kallpa pataman churasqa llapa q\'uñi ñit\'i tupuy. Korrienta iskayyachiyqa tawa kutita q\'uñita mirachin (korriente² ruway) — chayrayku huch\'uy sinchi pacham aswan q\'uñi llasayta apanman suni q\'aqlla kaqmanta. Sapa kilometroman tupachisqa allina kananpaq risqakuna chawpipi.</string>
+    <string name="info_m8_interp">Sapa puntoqa huk risqam. Spike ninmi chay pacha elektrikopi sinchi kasqanta. P\'itisqa siq\'i (paña patapi) 1 kaq risqamanta kununkama llapa q\'uñi dosista huñun — servichikuy ruedaykiq llapa ñak\'ay ñawpaq willakuyninta chaninchanaykipaq.\n\nKanqa sichus willakuy app-ki korriente de fase qillqachkan chaylla (EUC World utaq WheelLog chay columnawan k\'anchachisqa).</string>
+    <string name="info_s5_title">Grafikakuna ñawiy: qhawarichiykuna</string>
+    <string name="info_graph_ok_title">Kaqlla rikch\'ay — takyaq rueda</string>
+    <string name="info_graph_ok_desc">R_eq_medianqa takyaq ñawpaq kaq muyuriqpi t\'ikrakun waranqa waranqa kilometrokunapi. Puntokunaqa q\'illu-q\'illu (k\'umpu) chiru ukhupim qhipakunku pataman ñanwan mana. Kaymi allin takyaq pakamapa rikch\'aynin.</string>
+    <string name="info_graph_ko_title">Mana kaqlla rikch\'ay — chiqaq tikray</string>
+    <string name="info_graph_ko_desc">R_eq_medianqa 27 000 km-pi ~0.12 Ω-manta 0.40 Ω-manta patamanmi pisi-pisimanta yapakun, willakuy chiruta yallaspa tukuytaq Peligru kamachikuyta. Qhipa pachakunaqa sinchi spikeniyuqmi. Kaymi utqhayachisqa pisiyay — yapakuy utqaymi chiqap chanin hina importantem.</string>
+    <string name="info_graph_legend_green">Q\'illu siq\'i: −1σ chiru (chawpimanta uray)</string>
+    <string name="info_graph_legend_orange">Q\'illu-puka siq\'i: +1σ kamachikuy (ñawpaq willakuy)</string>
+    <string name="info_graph_legend_red">Puka p\'itisqa siq\'i: Peligru kamachikuy (µ + 2σ utaq chiqap)</string>
+    <string name="files_open_with">Kichay kaywan…</string>
+    <string name="darknessbot_toggle_label">Yapay DarknessBot willakuykunata (.dbb)</string>
+    <string name="darknessbot_warning_title">DarknessBot datokuna — pisi chiqap kay</string>
+    <string name="darknessbot_warning_body">DarknessBotqa manam korriente de fase korriente de batirimanta t\'aqanchu. Ruedayki korriente de fase rikuchiptinqa (Gotway/Begode aswan), R_eq R_batt yupaykunaqa fisicapi llutam kanqa.\n\nMaskaypaqlla k\'anchachiy — ama servichikuy chiqaq batiri allin kayninta diagnosticanapaqchu.</string>
+    <string name="darknessbot_warning_confirm">K\'anchachiy chaypas</string>
+    <string name="darknessbot_warning_cancel">Saqiy</string>
+    <string name="import_archive_button">Apamuy archivota</string>
+    <string name="import_confirm_title">Apamuy archivota</string>
+    <string name="import_confirm_file">Archivo: %1$s</string>
+    <string name="import_confirm_wheel_mac">Ruedaq MAC: %1$s</string>
+    <string name="import_confirm_file_count">Archivokuna archivopi: %1$d</string>
+    <string name="import_confirm_no_manifest">Kay archivomanqa manam allin manifestochu kachkan. Manam EUC SoH ruwasqanchu.</string>
+    <string name="import_confirm_warning">EUC SoH ruwasqan archivokunallata apamuy (archivo sutip rikch\'aynin: WheelName_SoH_YYYYMMDD_HHMMSS.zip). Archivopa allin kaynintam qhawayqa manaraq hurquspa.</string>
+    <string name="import_confirm_extract">Hurquy</string>
+    <string name="info_s6_req_title">R_eq — kaqlla carga tupachina</string>
+    <string name="info_req_proxy_note">R_eqqa manam multimetro wan tupuy atiq resistenciachu. Ruedaq korriente aysachkaptin pakamapa voltaje hayk\'a urmasqanmantam yuyaymanasqa, chayrayku clulakunata, kallpa tansistorunkunata, alambrekunata tinkuchiqkunata huk yupayman huñun — q\'uñiwan, carga kaywan, hayk\'a sinchi apasqaykiwanpasmi kuyun. Kay app paqarimusqan papeltaq Equivalent Load Proxy (ELP) nin chayrayku. Kayta kikin ñawpaq willakuyniykiwan qhatisqa yupay hina hap\'iy, manam chiqap resistencia ohm-pi hinachu.</string>
+    <string name="info_s6_req_body">Ohm paqarichisqan: voltaje urmay = korriente × resistencia. Ruedaq korrienteta aysaptin, samaypi kanman karqa chaymanta uraymanmi pakamapa voltaje. Kikin korriente paqta aswan hatun urmayqa, aswan hatunmi resistencia.\n\nSapa risqapi, appqa 20 km/h-manta patan utqhaypi allin korriente aysayniyuq kaqkunatam akllan:\n\nR_eq = (V_idle − V_tupusqa) / |I_batiri|\n\nV_idleqa lokal samay voltajem (risqapi pisi korriente pachakunamanta watawasqa). R_eq_medianqa llapa sapa-muestra chaninkunaq mediananmi tukuy risqapi.</string>
+    <string name="info_s6_vidle_title">V_idle — lokal mana carganiyuq voltaje</string>
+    <string name="info_s6_vidle_body">Batiriq samay voltajenmi tikrakun cargata qichukusqanman hina (State of Charge ruway). Huk risqapa qallariyninmanta huk voltajeta servichikuyqa unay pachakunapi pantaykunata apamunman.\n\nAppqa pisi pachakunatam tarin maypichus korriente cero-man qaylla (|I| &lt; 3 A 5 s-paq, mana qunqayta voltaje kuyuy) chaykunantakuyta siq\'ita ruwan. Kayqa sapa risqapa pachapaq lokal samay voltajeta qon, SoC-ta kikinmanta qhatin mana chiqaq SoC tupuywan.</string>
+    <string name="info_s6_mosfet_title">R_mosfet R_batt — resistenciata rakiy</string>
+    <string name="info_s6_arrhenius_title">Q\'uñi allinchay 25°C-man</string>
+    <string name="info_s6_arrhenius_body">Chiri batiriqa q\'uñi batirimanta aswan hatun uku resistenciatam tupun — allin allin kachkaptinpas. Watakunapa risqakunata tupachina kananpaq, R_batt-ta 25°C tupu q\'uñyman allinchanku.\n\nAllinchayqa Arrhenius ecuaciontam servichikun (yachay suti quyma modelo, imaynatas utqaykuna — resistencia — q\'uñiwan tikrakun):\n\nR_25°C = R_tupusqa / exp((Ea/R_gas) × (1/T_tup − 1/298.15))\n\nEa (activacion kallpa) 20 kJ/mol ñawpaq kaq, Li-ion-paq kaqlla. Willakuykiqa 5°C-paq q\'uñi tikrayta hap\'iptinqa, appqa kikinmanta Ea-ta allinchanmi kikin apay ñawpaq willakuyniykimanta.</string>
+    <string name="info_s6_i2int_title">I_phase2_Int — q\'uñi dosis</string>
+    <string name="info_s6_i2int_body">Kay tupuqa korriente de faseq tawa-kuchunta risqapa unayninpi huñun:\n\nI²_int = (∫ I_fase² dt) / T_risqa\n\nIntegralqa trapecio kamachikuywanmi yupasqa chiqaq pachakunata servichikuspa tarisqa kaptin, utaq 0.1 urmay. Korrienteta tawa-kuchuyachiqqa Joule q\'uñuyachiywan kaqllamanmi — korrienteta iskayyachiyqa tawa kutita q\'uñita mirachin. Risqapa unayninwan tupachiyqa suni q\'aqlla risqata huch\'uy sinchi pachawan risqakama tupachin.\n\nGrafikoqa sapa-risqa dosista (lluq\'i patapi) huñusqa yapayta 1 kaq risqamanta N-kama (paña patapi, gris p\'itisqa siq\'i) rikuchin.\n\nI_phase2_Intqa qillqaqpa korriente de fase qillqachkan chaylla (EUC World utaq WheelLog chay columnawan k\'anchachisqa).</string>
+    <string name="info_expand_label">Técnico sut\'ikuna</string>
+    <string name="info_collapse_label">Pakanay sut\'ikunata</string>
+    <string name="info_s6_mosfet_tech">R_eq_medianqa sapa kutim yupasqa. 25°C-man tupachisqa Arrhenius wan R_eq_median_25C-qta qon.\n\nMOSFET parametrokuna churasqa kachkaptin:\n  R_mosfet(T) = R_ds(on)_25°C × (1 + α × (T − 25)) + R_alambrekuna\n  R_batt = max(0, R_eq_median − R_mosfet(T_tabla))\n  R_batt_median_25C = R_batt Arrhenius allinchay\n\nMana MOSFET churasqa kaptinqa, manam R_batt R_batt_median_25C yupasqachu — codigoqa manam R_eq ≈ R_batt nisqata hap\'inchu.</string>
+    <string name="info_s6_i2int_tech">I²_int = (∫ I_fase² dt) / T_risqa\n\nIntegralqa trapecio kamachikuywanmi yupasqa chiqaq pachakunata servichikuspa tarisqa kaptin, utaq 0.1 urmay. Korrienteta tawa-kuchuyachiqqa tuputa Joule q\'uñuyachiywan kaqllamanmi (P = R·I²). Risqapa unayninwan tupachiyqa suni q\'aqlla risqakunata huch\'uy sinchi kaqkunawan risqakama tupachin.\n\nGrafikoqa sapa-risqa dosista (lluq\'i patapi) huñusqa yapayta 1 kaq risqamanta N-kama (paña patapi, gris p\'itisqa siq\'i) rikuchin.</string>
+    <string name="import_warn_title">Apamuy EUC SoH archivota</string>
+    <string name="import_warn_body">EUC SoH apachisqan archivokunallatam apamuy atikun. Archivota qhawayqa manaraq hurquspa — mayqen archivopas qhawaypi p\'akikuqqa manam chaskisqachu kanqa.</string>
+    <string name="import_warn_filename_example">WheelName_SoH_YYYYMMDD_HHMMSS.zip</string>
+    <string name="import_warn_continue">Akllay archivota</string>
+    <string name="import_extracting_title">Archivota hurquspa…</string>
+    <string name="onboarding_next">Qhipan</string>
+    <string name="onboarding_prev">Ñawpaq</string>
+    <string name="onboarding_finish">Tukuchiy</string>
+    <string name="onboarding_skip">Llipiy</string>
+    <string name="onboarding_welcome_title">Allin hamuyki EUC SoH Analyzer-man</string>
+    <string name="onboarding_welcome_body">Kay appqa EUC risqayki willakuykunata analizan batiri kallpa electronica allin kayninta pachawan qhatinanpaq.\nRuwasun pisi muyuy hatun ruwaykunata.</string>
+    <string name="onboarding_scan_title">Willakuykunata taripay</string>
+    <string name="onboarding_scan_body">Musuqyachiy-ta ñit\'iy kamachiykuna WheelLog, EUC World DarknessBot willakuy archivokunata kamayniykipaq maskanaykipaq.\nTarisqa ruedakunaqa kay uraypi rikurimunqa.</string>
+    <string name="onboarding_info_title">Willakuy parteta ñawiy</string>
+    <string name="onboarding_info_body">Willakuy parteta ñawiy imaynatas app llam\'achkan, imatam sut\'ita yupachkan chayta yachanaykipaq.</string>
+    <string name="onboarding_darknessbot_title">DarknessBot k\'anchachina</string>
+    <string name="onboarding_darknessbot_body">Kay switch-ta k\'anchachiy DarknessBot (.dbb) archivokunata analizaman yapinaykipaq.\nNota: DarknessBot datokunaqa pisi chiqap kayniyuqmi wakin rueda marcaqpaq.</string>
+    <string name="onboarding_import_title">Apamuy EUC SoH archivota</string>
+    <string name="onboarding_import_body">Akllay EUC SoH archivota datokunata teléfonoykiman apamunaykipaq rueda ñawpaq willakuyninta analizaman yapinaykipaq</string>
+    <string name="onboarding_analyze_title">Huk ruedata analizay</string>
+    <string name="onboarding_analyze_body">Llistamanta huk ruedata akllay, chaymantataq Analizay ñit\'ita ñit\'iy SoH analizata qallarinaykipaq. Resultadokunaqa llam\'achiy tukusqanmantam rikurimunqa.</string>
+    <string name="onboarding_export_title">Resultadokunata apachiy</string>
+    <string name="onboarding_export_body">Analizay qhipaman, PDF, CSV utaq hunt\'a ZIP archive hina resultadokunata apachiy atinki resultadokuna pantallamanta.</string>
+    <string name="onboarding_results_welcome_title">Resultadokunaq llapan qhawaynin</string>
+    <string name="onboarding_results_welcome_body">Kay pantallam akllasqa rueda SoH tupunkunata rikuchin.\nSut\'i datokunata, grafikakunata rikuy atinki, repurtetakunata apachiyta.</string>
+    <string name="onboarding_results_files_title">Archivokunaq sut\'inkuna</string>
+    <string name="onboarding_results_files_body">Archivokuna ñit\'ita ñit\'iy analizapaq servichikusqa / mana chaskisqa willakuy archivokunata rikunaykipaq.</string>
+    <string name="onboarding_results_charts_title">Grafikakuna</string>
+    <string name="onboarding_results_charts_body">Grafikakuna ñit\'ita ñit\'iy ruedaykiq tupunkunapaq Gaussian, Tendencia, CUSUM Inflexion grafikakunata rikunaykipaq.</string>
+    <string name="onboarding_results_export_pdf_title">Apachiy PDF</string>
+    <string name="onboarding_results_export_pdf_body">PDF rikch\'ayta ñit\'iy huk PDF-ta apachinaykipaq analizaypa resultadokunata sut\'ita hap\'isqanta, datokunata llapa grafika rikch\'aykunatawan.</string>
+    <string name="onboarding_results_export_csv_title">Apachiy CSV</string>
+    <string name="onboarding_results_export_csv_body">CSV rikch\'ayta ñit\'iy huk CSV-ta apachinaykipaq analizay pisiyachisqanwan.</string>
+    <string name="onboarding_results_export_archive_title">Apachiy archivota</string>
+    <string name="onboarding_results_export_archive_body">Archive rikch\'ayta ñit\'iy huk ZIP-ta apachinaykipaq PDF repurteta, CSV datokunata llapa grafika rikch\'aykunatawan hap\'isqanta.</string>
+    <string name="onboarding_results_export_share_title">Rakiy resultadokunata</string>
+    <string name="onboarding_results_export_share_body">Huk archivota ruwasqayki qhipaman (csv, pdf utaq zip), rakiy ñit\'iwan rakiy atinki. Rakiy ñit\'iqa qhipa ruwasqa archivollatam rakin</string>
+    <string name="onboarding_help_cd">Rikuchiy qallariy yanapata</string>
+    <string name="info_s3_tech">R_pack_nominal = S × r_cell / P\n\nS = sierrapi clula yupay (pakamapa aswan hatun voltajenmanta yuyaymanasqa)\nP = paralelopim clula siq\'ikunaq yupaynin (churasqa atina, 1 ñawpaq kaq)\nr_cell = tarisqa ritmupa musuq clulapa DC uku resistencia kaqllan\n\nP chaninta MOSFET churana rimaypi churay atikun. Manam resistencia yupayman yaykunchu — R_nominal alarma kamachikuy mirayllaman.</string>
+    <string name="info_m3_tech">R_mosfet_hot = R_ds(on)_25°C × (1 + α × (T_tabla − 25)) + R_alambrekuna\n\nR_ds(on)_25°C = estado-on resistencia MOSFET ñawpaq willakuymanta (churanakunapi qillqasqa)\nα = lineal q\'uñi tupu (0.007 /°C ñawpaq kaq Si MOSFET-paq)\nR_alambrekuna = alambrekunaq resistencian suyasqa (churasqa atina)\n\nR_ds(on)_25°C sayasqa kaqlla kaptin, R_mosfet_hotqa manam tansistorunkunaq machuyayninta qhatinchu. Chiqaq pisiyayqa R_eq_median yapakuypi rikurimun R_mosfet_hot kaqlla qhipakuchkaptin.</string>
+    <string name="info_s6_mosfet_body">R_eq_medianqa sapa kutim yupasqa. Chaymantataq Arrhenius wan 25°C-man tupachisqa reqMedian25C-qta qon — kaymi tukuy muyuqa (clulakuna + MOSFET + alambrekuna) q\'uñimanta allinchasqa kaqlla carga tupachina.\n\nR_batt-ta (batiriq sapachasqa resistencian) yupanku MOSFET parametrokuna churasqa kachkaptinlla:\nR_mosfet(T) = R_ds(on)_25°C × (1 + α × (T − 25)) + R_alambrekuna\nR_batt = max(0, R_eq_median − R_mosfet(T_tabla))\nR_batt_median_25C = R_batt Arrhenius allinchay\n\nMana MOSFET churasqa kaptinqa, manam R_batt R_batt_median_25C rikuchisqachu. Codigoqa manam R_eq ≈ R_batt nisqata hap\'inchu — manam rakiyta munanchu.</string>
+    <string name="import_reading_manifest">Archivota ñawichispa…</string>
+    <string name="import_success_title">Allin apamu</string>
+    <string name="import_success_body">Apamusqa rueda: %1$s</string>
+    <string name="import_error_title">Manam apamuy atirqanchu</string>
+    <string name="import_error_manifest_missing">Kay archivomanqa manam manifestochu kachkan. Manam EUC SoH ruwasqanchu utaq archivom p\'akikun.</string>
+    <string name="import_error_hmac_invalid">Archivopa siñalninqa manam allinchu. EUC SoH-manta hawpim archivota tikrarqunku.</string>
+    <string name="import_error_file_corrupted">Archivopi huk utaq aswan archivokunam p\'akikun. SHA-256 tupuyqa manam tupanchu.</string>
+    <string name="import_error_unsupported_version">Apppa aswan musuq kaqninmi kay archivota qillqarqan. EUC SoH-ta musuqyachiy kichanaykipaq.</string>
+    <string name="import_error_unexpected_entry">Archivom kachkan huk archivo manifeston mana willasqanta. Facilitasqam kanman.</string>
+    <string name="unknown_wheel">mana yachasqa rueda</string>
+    <string name="info_s6_title">Imaynatam tupukuna yupasqa kanku</string>
 </resources>

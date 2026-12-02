@@ -113,4 +113,150 @@
     <string name="mosfet_current_nparallel">Parallel: %1$dP</string>
     <string name="analyzing_phase">Analyzing</string>
     <string name="calibrating_phase">Calibrating</string>
+    <string name="analyze_button_mock">Saytu</string>
+    <string name="info_title">Ci wàllu EUC SoH</string>
+    <string name="offline_claim">Përëpp mooy njëkk</string>
+    <string name="offline_claim_exlain">EUC SoH dafa gën a seyyi ci natt statistik yi joge ci xooli kayit-yoon yu EUC yu nekk ci barab bi. Lépp dafay am te dafay des ci sa jumaa.</string>
+    <string name="offline_claim_text" formatted="false">EUC SoH dafay dox 100% bu nekkul ci network</string>
+    <string name="offline_claim_b1">Amul booliku xam-xam</string>
+    <string name="offline_claim_b2">Amul wéccoo network</string>
+    <string name="offline_claim_b3">Amul logiseel bu tëj</string>
+    <string name="offline_claim_b4">Amul beneen ku ñetteel</string>
+    <string name="info_s1_title">Li tool bii def — ak li mu deful</string>
+    <string name="info_s1_does">EUC SoH dafay jàng kayit-yoon CSV yi WheelLog walla EUC World indil, te topp ni sa pake batiri di doxee ci junniy kilomeeter. Laajam bu mag: ndax gën a jafe na yóbbu kuraŋ bi ci pake bi? Ni benn batiri AA bu yàgg bu wone fa 1.5 V waaye mënul a rëdd benn LED bu leer, benn pake EUC bu di dootu dafay ñàkk kàttanam ngir joxe kuraŋ bi bu baax — wóltas bi dafay wàcc gën a bari su karg bi nekke, tàngaay bi yéeg. EUC SoH dafay natt wëlbati bii yoon bu nekk tey indi laaj su àggee ci ay buntu yu am solo.</string>
+    <string name="info_s1_does_not_title">Li mu DEFUL:</string>
+    <string name="info_s1_limit1">Du xam dundin bu dëgg.</string>
+    <string name="info_s1_limit2">Du wutal seytu yu loxo (oscilloscope, wërngalu karg/diskarg bu ñu kontrol, walla benn tool diagnostik BMS — sistema gëstu batiri).</string>
+    <string name="info_s1_limit3">Du méngale sa roe ak weneen kiñaatkat — roe bu nekk mooy dayoom boppam.</string>
+    <string name="info_s1_limit4">Alama yi dañu aju, du yu dëgg: R_eq bu kawe du tekki ne batiri bi dafa bon moom bopp — ne dafa wëlbati joge ci dayoom bu jiitu rekk. Te R_eq benn wutal la, du benn resistàns bu ñu natt: mu ngi joge ci sorewaay bi wóltasu pake bi wàcc su karg bi nekke, kon nanu ko jàng ni benn index bu wone ni wërngal kàttan gi yépp jafee ngir yóbbu kuraŋ bi ci biiram, du ni ay ohm yoo mën a seetlu ak multimeter.</string>
+    <string name="info_s2_title">Naka lañuy doxee ci njéexital yi</string>
+    <string name="info_s2_intro">Alarm yi dañuy méngale yoon bu nekk bu bees ak taariix roe bobu. Aplikasion bi dafay natt benn dayo ak tasaaroo bu common joge ci yoon yépp yi jiitu, te di màndarga ni dayo yi mujj soree dayo bobu:</string>
+    <string name="info_s2_alarm_danger_label">Dogal — lu wuute te leer</string>
+    <string name="info_s2_alarm_danger_desc">Dayo bi dafa sore loolu barab bu normal bu roe bii. Wàññi aroos bu metti (yaatal bu metti, aroos ak batiri bu néew), seetlu sa konektër, te xalaat benn seetlu bu xam-xam lu benn yoon bu gudd gu nekk laata.</string>
+    <string name="info_s2_alarm_orange_label">Laaj — wëlbati bu luum</string>
+    <string name="info_s2_alarm_orange_desc">Dayo bi dafay wëlbati joge ci dayoom am. Amul lu am solo, waaye am na solo nu seetlu ko. Seetlu ko gën a bari.</string>
+    <string name="info_s2_alarm_green_label">Normal — ci biir barab bu ñu xaar</string>
+    <string name="info_s2_alarm_green_desc">Natt yi ci biir barab bu ñu xaar ngir taariix roe bii.</string>
+    <string name="info_s2_action">Su benn alarm dogal di tëdd ci R_eq walla R_batt: bañ a aroos ak batiri bu jeex, bañ a aroos bu metti bu wey (tëdd yu kawe, karg bu diis). Jëfandikoo wërngal trend ak CUSUM (benn algoritmu statistik bu gis su wëlbati bu yeex di doon lu am solo) ngir gis su wàññik gi door.</string>
+    <string name="info_s3_title">Naka la aplikasion bi xamee ni « normal » resistàns mel</string>
+    <string name="info_s3_intro">Ngir xam ndax sa resistàns bu ñu natt dafa wara alarm, aplikasion bi dafa soxla benn dayo: lan la pake bu bees bu wér bu melni dina natt? Dafay natt ko boppam joge ci wóltas bi gën a kawe bu nga gis ci sa kayit-yoon — amul soxla nga bind modeel sel bi ak loxo. Wóltasu pake bu gën a kawe dafay tekki sel yu gën a bari ci seri, loolu di tekki resistàns bu total bu gën a kawe.\n\nJoge ci wóltas bu kawe bobu, aplikasion bi dafay génne limu sel yi ci seri te di seet benn resistàns bu biir bu common ngir sel yu bees yu chimie bobu (form 18650 walla 21700) ci ay kayit yu ñu wone.</string>
+    <string name="info_s3_formula">R_pack_nominal = S × r_cell / P\n\nfu S = limu sel yi ci seri, P = limu sel yi ci paralel (man a soppi, 1 mooy default)</string>
+    <string name="info_s3_detail">Dayo dayoo bii dafay dox ni benn network bu sëmm bu dëgg: su sa roe daa natt kawe saa su nekk (kon dayo statistik bi daa dem na), benn alarm dina tëdd su R_eq rombee benn multipliyeer bu man a soppi bu dayo bu batiri bu bees bu ñu xaar (1,8× ni default). Lii dafay jël roe yi wàññikuwoon ba pare bi nga dooré bind.</string>
+    <string name="info_s3_example_title">Misal</string>
+    <string name="info_s3_example">Benn roe bu 100V am na sel 24S lu common. Ak r_cell = 80 mΩ (21700 bu bees) ak P = 1: R_nominal = 24 × 0.080 / 1 = 1.92 Ω. Benn R_eq_median bu ñu natt bu 3.5 Ω dina doon ~1.8× nominal, di tëdd alarm bu dëgg.</string>
+    <string name="info_s3_note">Man na nga teg dayo P bi ci biir boete konfigurasion MOSFET (barab \"N sel ci paralel\"). Du laal nattug resistàns bi — multipliyeeru buntu alarm R_nominal rekk.</string>
+    <string name="info_s4_title">Natt yu mag ak naka lañu leen di jàng</string>
+    <string name="info_m1_name">R_eq_median (mΩ)</string>
+    <string name="info_m1_desc">Limu santé bu mag bi — benn index bu wutal, du benn resistàns bu nga mën a natt ak multimeter. Dafay topp ni wërngal kàttan gi yépp di téye doxaliinu kuraŋ bi ci biir yoon bi — ni rustr ci biir tuyau. Bu kawe = resistàns bu gën a bari = wóltas bu gën a bari bu ñu perdu ci karg = plas bu gën a tuuti ngir sëmm.\n\nNu koy natt ni median bu echantiyon yu gaawaar bu kawe ak karg bu kawe yépp ci biir yoon.</string>
+    <string name="info_m1_interp">R_eq_median mooy tëddug alarm bu mag bi. Dafay jël wàññik gi lu kàttan gi doon — sel, transistor kàttan (MOSFET), walla cable — waaye du la wax lan moo tàmbali.\n\nNgir joxe wëlbati bi: SAG ak R_batt yuy yéeg dañuy wone sel yi; temp_board_max buy yéeg ak SAG bu taxaw dafay wone MOSFET yi. Natt yi ci des dañuy leeral li R_eq_median tënk.</string>
+    <string name="info_m2_name">R_batt_median_25C (mΩ)</string>
+    <string name="info_m2_desc">Resistànsu sel yi rekk — ak wàllu transistor kàttan yi (MOSFET) ak cable bi ñu dinde ko. Ñu defar tàngaay bi ba 25°C ngir yoon yi ci wow ak bennat a méngóo.\n\nAm na rekk su nga bind parameetr MOSFET yi ci réglage. Bu ñu nekkeul, dañuy wone R_eq_median_25C ci plaasam — dafa ëmb wërngal gi yépp.</string>
+    <string name="info_m2_interp">Yéeg bu yeex ci téemiy yoon = dootu sel bu normal. Tëdd bu tob = mën na nekk sel bu tàmbali, konektër bu bon, walla BMS (sistema gëstu batiri) bu tàmbali. Taxaw su R_eq di yéeg = sel yi baax na, seetlu MOSFET yi walla cable bi.</string>
+    <string name="info_m3_name">R_mosfet_hot (mΩ)</string>
+    <string name="info_m3_desc">Resistàns bu ñu natt bu transistor kàttan yi (MOSFET) ci seen tàngaayu liggéey. Ñu ko natt joge ci resistàns bu état-ar bu kayit bi nga bind, ñu ko nattale ak ni resistàns bi di yokkoo ak tàngaay bi. Benn modeel bu taxaw la — du wutalu su transistor yi di dootoo.</string>
+    <string name="info_m3_interp">Ndax R_ds(on)_25°C benn dayo bu taxaw la ci modeel bi, R_mosfet_hot du topp dootu MOSFET yi direk. Li mu jël mooy soppiku tàngaay bi wër dayo bu taxaw bobu.\n\nWàññik gu dëgg gu MOSFET (resistàns bu état-ar bu yokk ndax ñaawalu oxyde, kàccu ay fil yu lëkkale, etc.) dina feeñ ci R_eq median buy yéeg ak waxtu — du ci R_mosfet_hot moom rekk.\n\nAlama diagnostik bu tàmbali MOSFET mooy: R_eq_median buy dem kaw + temp_board max buy yokk ci anamu kàttan yu méngóo + SAG buy des bu taxaw (sel yi wér fa). Su SAG ak R_batt itam di yéeg, wàññik gi gën a yaatu.</string>
+    <string name="info_m4_name">sag_95p / sag_max (V)</string>
+    <string name="info_m4_desc">Ni wóltas bi wàccee su karg bu metti nekke. Ni nga noppi benn boutel ndox bu dëgër: pake bu dootoo dafa wara liggéey gën a bari ngir yóbbu kuraŋ bi yam, te wóltas bi dafay wàcc gën. Ñu koy natt ni diggante bi nekk ci wóltas bu noppi ak wóltas bu dëgg ci jamono yu laaj bu kawe.</string>
+    <string name="info_m4_interp">Sag bu kawe dafay wàññi diggante bi nekk ci wóltas bu dëgg ak buntu tëj bu firmware. Dogal lu rëy su batiri bi néew walla su jawwu ji sedd — firmware bi mën na tëj kàttan bi te nga xaarul ko su yaatal bu metti di am.</string>
+    <string name="info_m5_name">v_min_strong (V)</string>
+    <string name="info_m5_desc">Wóltas bi gën a suufe bi pake bi àgg ci jamono bu karg bu metti. Lu mu gën a jege buntu tëj bu firmware am, lu gën a tuuti plas nga am laata benn tëj kàttan bu tob.</string>
+    <string name="info_m5_interp">Buy wàcc ak waxtu = plas bu sëmm buy wàññiku. Dayo bu wàcc su buntu tëj bu firmware am tekki na ne tëj kàttan bu tob mën na am su yaatal bu metti di am.</string>
+    <string name="info_m6_name">temp_board_max (°C)</string>
+    <string name="info_m6_desc">Tàngaay bi gën a kawe bi tabliye kontrolër bi àgg ci benn yoon. Ñu koy jëfandikoo ni wutal tàngaay bi ci biir transistor kàttan yi, ñooy dox gën a tàng face tabliye bi waaye mënunu leen a natt direk joge ci kayit-yoon yi.</string>
+    <string name="info_m6_interp">Benn trend bu dem kaw ci doole aroos bu nirook dafay tekki ne tàngaay bi dafay booloo gën a gaaw ni pa — benn alama bu conductibilité thermique bu yàqu (pâte thermique bu wow, transistor yuy dootu). Tàngaay yu kawe yuy wey dañuy yaatal tàmbali.</string>
+    <string name="info_m7_name">i_95p / i_max (A)</string>
+    <string name="info_m7_desc">Ni pake bi ñu koy pusu ci wàllu kuraŋ. Kuraŋ bu kawe = coono bu kawe ci sel yi ak transistor kàttan yi.</string>
+    <string name="info_m7_interp">Alarm ci natt yii dañuy wone ay jamono yu aroos bu aroos lool (yaatal bu kawe, suuf bu tëdd). Kuraŋ yu kawe dañuy yaatal wàññiku batiri bi ak MOSFET yi ñoom ñaar.</string>
+    <string name="info_footer">EUC SoH benn logiseelu seetlu bu ubbiku la. Njeexital yi ay wutal rekk lañu. Joxe sëmm ko kàttan saa su nekk te laaj benn technicien bu am sertifikaa ngir ay dogalu entretien.</string>
+    <string name="info_m8_name">I_phase2_Int (A²·s/km)</string>
+    <string name="info_m8_desc">Benn natt bu charge thermique bu total bu ñu yóbbu ci wàllu kàttan gi ci yoon bu nekk. Ful kuraŋ bi dafay ful-fal tàngaay bi (efet kuraŋ²) — kon benn jamono bu gàtt bu aroos mën na yóbbu diis gu tàngaay gën a bari ni benn bu gudd bu dal. Ñu ko normalisé ci kilomeeter bu nekk ngir méngale bu jub ci diggante yoon yi.</string>
+    <string name="info_m8_interp">Point bu nekk benn yoon la. Benn spike dafay tekki ne jamono bobu dafa doon lu kàttan ci wàllu kuraŋ. Lign bu piqure bi (axal ndeyjoor) dafay booloo dose thermique bu total joge ci yoon 1 ba tey — jëfandikoo ko ngir natt taariixu coono bu total bu sa roe.\n\nAm na rekk su sa aplikasion kayit di bind kuraŋ bu phase (EUC World walla WheelLog ak colonne bobu activé).</string>
+    <string name="info_s5_title">Jàng wërngal yi: ay misal</string>
+    <string name="info_graph_ok_title">Profil bu normal — roe bu taxaw</string>
+    <string name="info_graph_ok_desc">R_eq_median dafay wëlbati ci wetu benn dayo bu plat ci junniy kilomeeter. Point yi dañuy des ci biir band vert-oras bu amul trend bu dem kaw. Lii mooy meloanu pake bu wér bu taxaw.</string>
+    <string name="info_graph_ko_title">Profil bu wuute — wëlbati bu leer</string>
+    <string name="info_graph_ko_desc">R_eq_median dafay yéeg ci anam bu dëgër joge ~0.12 Ω ba ëpp 0.40 Ω ci 27 000 km, di traversé band laaj bi te mujj buntu Dogal bi. Jamono yi mujj am nañu ay spike yu metti. Wàññik bu gaaw la bii — gaawaayu yéeg bi am na solo ni dayo bu dëgg.</string>
+    <string name="info_graph_legend_green">Lign vert: band −1σ (su dayo bi)</string>
+    <string name="info_graph_legend_orange">Lign oras: buntu +1σ (laaj bu luum)</string>
+    <string name="info_graph_legend_red">Lign bu piqure bu xonq: buntu Dogal (µ + 2σ walla bu dëgg)</string>
+    <string name="files_open_with">Ubbiku ak…</string>
+    <string name="darknessbot_toggle_label">Boole fayil DarknessBot (.dbb)</string>
+    <string name="darknessbot_warning_title">Xam-xam DarknessBot — dëgg bu limited</string>
+    <string name="darknessbot_warning_body">DarknessBot du xàjj kuraŋ bu phase ak kuraŋ bu batiri. Su sa roe wonee kuraŋ bu phase (Gotway/Begode rawatina), natt R_eq ak R_batt dinañu doon lu bon ci wàllu physique.\n\nActivé ko ngir seetlu rekk — bañ a ko jëfandikoo ngir diagnostik état santé bu dëgg bu batiri bi.</string>
+    <string name="darknessbot_warning_confirm">Activé ko lépp</string>
+    <string name="darknessbot_warning_cancel">Annulé</string>
+    <string name="import_archive_button">Importé archive</string>
+    <string name="import_confirm_title">Importé archive</string>
+    <string name="import_confirm_file">Fayil: %1$s</string>
+    <string name="import_confirm_wheel_mac">MAC bu roe bi: %1$s</string>
+    <string name="import_confirm_file_count">Fayil ci archive bi: %1$d</string>
+    <string name="import_confirm_no_manifest">Archive bii amul manifest bu valid. Du EUC SoH moo ko def.</string>
+    <string name="import_confirm_warning">Importé ay archive yu EUC SoH def rekk (form turu fayil: WheelName_SoH_YYYYMMDD_HHMMSS.zip). Dinañu seetlu intégrité archive bi laata extraction.</string>
+    <string name="import_confirm_extract">Génne</string>
+    <string name="info_s6_req_title">R_eq — wutal charge bu méngóo</string>
+    <string name="info_req_proxy_note">R_eq du benn resistàns bu nga mën a natt ak multimeter. Mu ngi joge ci sorewaay bi wóltasu pake bi wàcc fekk roe bi di namp kuraŋ, kon dafay boole sel yi, transistor kàttan yi, cable bi ak konektër yi ci benn lim — te dafay dem itam ak tàngaay bi, état charge, ak ni nga aroosée doole. Kayit bi aplikasion bii sukkandiku ci moom dafay woowe ko Equivalent Load Proxy (ELP) ndax loolu dëgg. Jàpp ko ni benn index bu nga topp ak sa taariix bopp, du ni benn resistàns bu dëgg ci ohm.</string>
+    <string name="info_s6_req_body">Sartu Ohm: wàccu wóltas = kuraŋ × resistàns. Su roe bi nampe kuraŋ, wóltasu pake bi dafay wàcc su li muy doon su noppee. Lu wàcc bi gën a mag ngir kuraŋ bi yam, lu resistàns bi gën a kawe.\n\nCi yoon bu nekk, aplikasion bi dafay tànn ay echantiyon ci gaawaar &gt; 20 km/h ak nampu kuraŋ bu am solo:\n\nR_eq = (V_idle − V_bu ñu natt) / |I_batiri|\n\nV_idle mooy wóltas bu noppi bu barab (ñu ko defaraat joge ci ay jamono yu gàtt yu kuraŋ bu suufe ci biir yoon bi). R_eq_median mooy median bu dayo yépp ci echantiyon bu nekk ci yoon bi yépp.</string>
+    <string name="info_s6_vidle_title">V_idle — wóltas bu barab bu amul karg</string>
+    <string name="info_s6_vidle_body">Wóltas bu noppi bu batiri dafay soppiku su di diskargé (efet état charge). Jëfandikoo benn wóltas joge ci ndoorteelu yoon dina indi ay njuumte ci ay jamono yu gudd.\n\nAplikasion bi dafay gis ay jamono yu gàtt fu kuraŋ bi jegee zero (|I| &lt; 3 A ngir lu néew 5 s, amul wëlbati wóltas bu tob) te di interpolé benn courbe bu nool ci biiram. Loolu dafay joxe wóltas bu noppi bu barab ngir jamono bu nekk ci yoon bi, di topp SoC ci anam bu naturel bu amul natt SoC bu leer.</string>
+    <string name="info_s6_mosfet_title">R_mosfet ak R_batt — xaaj resistàns bi</string>
+    <string name="info_s6_arrhenius_title">Defar tàngaay bi ba 25°C</string>
+    <string name="info_s6_arrhenius_body">Benn batiri bu sedd dafay natt resistàns bu biir bu gën a kawe ni benn bu tàng — su fekkee wér na bu baax. Ngir def yoon yi ñu méngóo ci diggante sawar yi, dañuy defar R_batt ba benn tàngaayu dayo bu 25°C.\n\nDefar bi dafay jëfandikoo équation Arrhenius (benn modeel bu chimie bu standard ngir xam naka la ay gaawaar — ak resistàns bi — di soppikoo ak tàngaay bi):\n\nR_25°C = R_bu ñu natt / exp((Ea/R_gas) × (1/T_natt − 1/298.15))\n\nEa (kàttanu activasion) 20 kJ/mol la ni default, bu common ngir Li-ion. Su sa kayit-yoon yoree lu néew 5°C bu soppiku tàngaay, aplikasion bi mën na calibré Ea boppam joge ci sa taariix aroos.</string>
+    <string name="info_s6_i2int_title">I_phase2_Int — dose thermique</string>
+    <string name="info_s6_i2int_body">Natt bii dafay intégral carré bu kuraŋ bu phase ci guddaayu yoon bi:\n\nI²_int = (∫ I_phase² dt) / T_yoon\n\nDañuy nattee intégrale bi ak règle du trapèze di jëfandikoo ay tampon yu dëgg su ñu amee, walla wàccu 0.1 s. Carré kuraŋ bi dafay def ko méngóo ak tàngay Joule — ful kuraŋ bi dafay ful-fal tàngaay bi. Normalisé ak guddaayu yoon bi dafay def yoon bu gudd bu dal ak jamono bu gàtt bu aroos ñu méngóo ci yoon bu nekk.\n\nWërngal bi dafay wone ñaari dose ci yoon bu nekk (axal cammoñ) ak benn somme cumulée joge ci yoon 1 ba N (axal ndeyjoor, lign bu gris bu piqure).\n\nI_phase2_Int am na rekk su sa bindkat di bind kuraŋ bu phase (EUC World walla WheelLog ak colonne bobu activé).</string>
+    <string name="info_expand_label">Ay leeral yu technique</string>
+    <string name="info_collapse_label">Nëbb leeral yi</string>
+    <string name="info_s6_mosfet_tech">Dañuy natt R_eq_median saa su nekk. Ñu ko normalisé ba 25°C ak Arrhenius ngir joxe R_eq_median_25C.\n\nSu parameetr MOSFET yi configuré:\n  R_mosfet(T) = R_ds(on)_25°C × (1 + α × (T − 25)) + R_cable\n  R_batt = max(0, R_eq_median − R_mosfet(T_tabliye))\n  R_batt_median_25C = defar Arrhenius bu R_batt\n\nBu configurasion MOSFET nekkeul, duñu natt R_batt walla R_batt_median_25C — code bi du jàpp R_eq ≈ R_batt.</string>
+    <string name="info_s6_i2int_tech">I²_int = (∫ I_phase² dt) / T_yoon\n\nDañuy nattee intégrale bi ak règle du trapèze di jëfandikoo ay tampon yu dëgg su ñu amee, walla wàccu 0.1 s. Carré kuraŋ bi dafay def natt bi méngóo ak tàngay Joule (P = R·I²). Normalisé ak guddaayu yoon bi dafay def yoon yu gudd yu dal ak yu gàtt yu aroos ñu méngóo ci yoon bu nekk.\n\nWërngal bi dafay wone ñaari dose ci yoon bu nekk (axal cammoñ) ak benn somme cumulée joge ci yoon 1 ba N (axal ndeyjoor, lign bu gris bu piqure).</string>
+    <string name="import_warn_title">Importé benn archive EUC SoH</string>
+    <string name="import_warn_body">Ay archive yu EUC SoH exporté rekk lañu mën a importé. Dinañu seetlu archive bi laata extraction — bépp archive bu faate seetlu dinañu ko-refuse.</string>
+    <string name="import_warn_filename_example">WheelName_SoH_YYYYMMDD_HHMMSS.zip</string>
+    <string name="import_warn_continue">Tànn archive</string>
+    <string name="import_extracting_title">Génne archive bi…</string>
+    <string name="onboarding_next">Bi ci topp</string>
+    <string name="onboarding_prev">Bi jiitu</string>
+    <string name="onboarding_finish">Matal</string>
+    <string name="onboarding_skip">Sàppati</string>
+    <string name="onboarding_welcome_title">Dalal ci EUC SoH Analyzer</string>
+    <string name="onboarding_welcome_body">Aplikasion bii dafay saytu sa kayit-yoon yu aroos yu EUC ngir topp santé batiri bi ak électronique kàttan gi ak waxtu.\nNu def benn wëer bu gàtt ci liggéey yu mag yi.</string>
+    <string name="onboarding_scan_title">Scan sa kayit-yoon yi</string>
+    <string name="onboarding_scan_body">Tappal Wutal ngir seet ay fayil kayit-yoon WheelLog, EUC World ak DarknessBot ci sa jumaa.\nRoe yi ñu gant dinañu feeñ ci liste bi ci suuf.</string>
+    <string name="onboarding_info_title">Jàng wàllu xibaar bi</string>
+    <string name="onboarding_info_body">Jàng wàllu xibaar bi ngir xam naka la aplikasion bi di doxee, ak li mu natt ci détail.</string>
+    <string name="onboarding_darknessbot_title">Toggle DarknessBot</string>
+    <string name="onboarding_darknessbot_body">Activé interrupteur bii ngir boole fayil DarknessBot (.dbb) ci saytu bi.\nNote: xam-xam DarknessBot am na dëgg bu limited ngir ay marque roe yu bari.</string>
+    <string name="onboarding_import_title">Importé benn archive EUC SoH</string>
+    <string name="onboarding_import_body">Tànn benn archive EUC SoH ngir importé xam-xam ci sa telefon bu boole taariixu roe bi ci saytu bi</string>
+    <string name="onboarding_analyze_title">Saytu benn roe</string>
+    <string name="onboarding_analyze_body">Tànn benn roe ci liste bi, ginnaa nga tapp bouton Saytu bi ngir door saytu SoH bi. Njeexital yi dinañu feeñ su traitement bi mattee.</string>
+    <string name="onboarding_export_title">Exporté sa njeexital yi</string>
+    <string name="onboarding_results_files_title">Leeral fayil yi</string>
+    <string name="onboarding_results_files_body">Tappal bouton fayil yi ngir gis fayil kayit-yoon yi ñuy jëfandikoo / refuse ngir saytu bi.</string>
+    <string name="onboarding_results_charts_title">Wërngal yi</string>
+    <string name="onboarding_results_charts_body">Tappal bouton Wërngal yi ngir gis wërngal Gaussian, Trend, CUSUM ak Inflexion ngir natt yu sa roe.</string>
+    <string name="onboarding_results_export_pdf_title">Exporté PDF</string>
+    <string name="onboarding_results_export_pdf_body">Tappal icône PDF bi ngir exporté benn PDF bu ëmb njeexital yu saytu bi ci détail, boole xam-xam yi ak ñaata nataal wërngal.</string>
+    <string name="onboarding_results_export_csv_title">Exporté CSV</string>
+    <string name="onboarding_results_export_csv_body">Tappal icône CSV bi ngir exporté benn CSV ak tënk bu saytu bi.</string>
+    <string name="onboarding_results_export_archive_title">Exporté archive bi</string>
+    <string name="onboarding_results_export_archive_body">Tappal icône archive bi ngir exporté benn ZIP bu ëmb rapport PDF bi, xam-xam CSV yi ak ñaata nataal wërngal.</string>
+    <string name="onboarding_results_export_share_title">Séddoo njeexital yi</string>
+    <string name="onboarding_results_export_share_body">Su nga génnee benn fayil (csv, pdf walla zip), mën nga ko séddoo ak bouton séddoo bi. Bouton séddoo bi dafay séddoo fayil bu mujj bu ñu génne rekk</string>
+    <string name="onboarding_help_cd">Wone jàngoro bi</string>
+    <string name="onboarding_export_body">Ginnaa saytu bi, nga mën a exporté njeexital yi ni PDF, CSV walla archive ZIP bu mat joge ci écran njeexital yi.</string>
+    <string name="onboarding_results_welcome_title">Xool bu total bu njeexital yi</string>
+    <string name="onboarding_results_welcome_body">Écran bii dafay wone natt SoH yu roe bi nga tànn.\nMën nga gis xam-xam yu détail, wërngal yi ak exporté ay rapport.</string>
+    <string name="info_s3_tech">R_pack_nominal = S × r_cell / P\n\nS = limu sel yi ci seri (mu joge ci wóltas bu kawe bu pake bi)\nP = limu ay rëdd sel ci paralel (man a soppi, 1 mooy default)\nr_cell = resistàns bu biir bu DC bu common ngir benn sel bu bees bu chimie bi ñu gis\n\nMan na nga teg dayo P bi ci biir boete configurasion MOSFET. Du laal nattug resistàns bi — multipliyeeru buntu alarm R_nominal rekk.</string>
+    <string name="info_m3_tech">R_mosfet_hot = R_ds(on)_25°C × (1 + α × (T_tabliye − 25)) + R_cable\n\nR_ds(on)_25°C = resistàns bu état-ar joge ci kayitu MOSFET (ñu ko bind ci réglage)\nα = coefficient thermique bu ligne (default 0.007 /°C ngir MOSFET Si)\nR_cable = natt resistànsu cable bi (man a soppi)\n\nNdax R_ds(on)_25°C benn dayo bu taxaw la, R_mosfet_hot du topp dootu transistor yi. Wàññik gu dëgg dafay feeñ ni R_eq_median buy yéeg fekk R_mosfet_hot di des bu plat.</string>
+    <string name="info_s6_mosfet_body">Dañuy natt R_eq_median saa su nekk. Ñu ko normalisé ba 25°C ak Arrhenius ngir joxe reqMedian25C — mooy wutal charge bu méngóo bu wërngal gi yépp (sel + MOSFET + cable) bu ñu defar joge ci tàngaay bi.\n\nDañuy natt R_batt (resistànsu batiri bi ñu xàjjale ak li des) rekk su parameetr MOSFET yi configuré:\nR_mosfet(T) = R_ds(on)_25°C × (1 + α × (T − 25)) + R_cable\nR_batt = max(0, R_eq_median − R_mosfet(T_tabliye))\nR_batt_median_25C = defar Arrhenius bu R_batt\n\nBu konfigurasion MOSFET nekkeul, duñu wone R_batt walla R_batt_median_25C. Code bi du jàpp R_eq ≈ R_batt — du gëstu xaaj bi mën.</string>
+    <string name="import_reading_manifest">Jàng archive bi…</string>
+    <string name="import_success_title">Import bu bàmmeel</string>
+    <string name="import_success_body">Roe bu ñu importé: %1$s</string>
+    <string name="import_error_title">Import dafa faate</string>
+    <string name="import_error_manifest_missing">Archive bii amul manifest. Du EUC SoH moo ko def walla archive bi dafa yàqu.</string>
+    <string name="import_error_hmac_invalid">Signature archive bi validul. Mën na ne archive bi dañu ko soppi ci biti EUC SoH.</string>
+    <string name="import_error_file_corrupted">Benn fayil walla lu ko ëpp ci archive bi dañu yàqu. Somme de contrôle SHA-256 dafa méngóowul.</string>
+    <string name="import_error_unsupported_version">Benn version bu gën a bees bu aplikasion bi moo bind archive bii. Update EUC SoH ngir ubbiku ko.</string>
+    <string name="import_error_unexpected_entry">Archive bi am na benn fayil bu manifest am waxul. Mën na ne dañu ko toucher.</string>
+    <string name="unknown_wheel">roe bu ñu xamul</string>
+    <string name="info_s6_title">Naka lañuy nattee natt yi</string>
 </resources>

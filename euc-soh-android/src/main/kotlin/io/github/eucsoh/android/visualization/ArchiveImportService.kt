@@ -22,152 +22,194 @@ import android.content.Context
 import android.net.Uri
 import android.util.Log
 import androidx.documentfile.provider.DocumentFile
+import io.github.eucsoh.android.R
+import io.github.eucsoh.contract.ArchiveEntryNames
+import io.github.eucsoh.contract.ArchiveManifest
+import io.github.eucsoh.contract.ArchiveManifestCodec
+import io.github.eucsoh.contract.ContentDigest
+import io.github.eucsoh.contract.FileSetVerifier
+import io.github.eucsoh.contract.IntegrityResult
+import io.github.eucsoh.contract.ManifestParseResult
+import io.github.eucsoh.contract.UndeclaredEntryPolicy
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
-import java.security.MessageDigest
+import java.io.InputStream
 import java.util.zip.ZipInputStream
 
+/** Outcome of an import, in the coarse codes the import dialog already speaks. */
 sealed class ImportResult {
     data class Success(val wheelMac: String) : ImportResult()
     data class Error(val reason: String) : ImportResult()
 }
 
+/**
+ * Reads an archive back: verifies it end to end, then writes it into a folder the user
+ * picked.
+ *
+ * The Android half of the contract. What the archive *means* — the manifest, its
+ * signature, the digests, which names are acceptable — is decided by
+ * `io.github.eucsoh.contract`; what stays here is ZIP and SAF plumbing.
+ *
+ * Three passes over the ZIP, each streaming:
+ * 1. read `manifest.json` and check its signature,
+ * 2. hash every declared entry,
+ * 3. only once the archive is known good, write it out.
+ *
+ * Pass 2 does not write, so a tampered or truncated archive never leaves half an import
+ * in the user's folder — the property the buffered implementation had for free. In
+ * exchange it decompresses the data twice; both are linear, and this trades memory
+ * (the old code held the whole archive in RAM) rather than adding a round trip.
+ */
 class ArchiveImportService(private val context: Context) {
 
     companion object {
         private const val TAG = "ArchiveImportService"
-        private const val MANIFEST_ENTRY = "manifest.json"
+        private const val COPY_BUFFER_SIZE = 8 * 1024
+
+        /** Used when the failure is on our side of the fence, not in the archive. */
+        private const val REASON_FILE_CORRUPTED = "file_corrupted"
     }
 
-    /**
-     * Imports a ZIP archive selected via SAF.
-     *
-     * Steps:
-     * 1. Open ZIP from [zipUri]
-     * 2. Read manifest.json — if absent: Error("manifest_missing")
-     * 3. Parse JSON into ArchiveManifest
-     * 4. Verify HMAC — if invalid: Error("hmac_invalid")
-     * 5. Verify SHA256 of each declared file — if mismatch: Error("file_corrupted")
-     * 6. Extract all files (except manifest.json) into [destUri] (SAF DocumentFile)
-     * 7. Return Success(wheelMac)
-     */
-    suspend fun import(zipUri: Uri, destUri: Uri, onProgress: (Float) -> Unit = {}): ImportResult = withContext(Dispatchers.IO) {
-        try {
-            // First pass: read manifest and collect file hashes
-            val manifestJson: String
-            val fileHashes = mutableMapOf<String, String>()
-            val fileContents = mutableMapOf<String, ByteArray>()
+    suspend fun import(
+        zipUri: Uri,
+        destUri: Uri,
+        onProgress: (Float) -> Unit = {}
+    ): ImportResult = withContext(Dispatchers.IO) {
+        // Pass 1 — the manifest, and whether it is the one that was signed.
+        val parsed = readManifestDocument(zipUri)
+            ?: return@withContext ImportResult.Error(IntegrityResult.ManifestMissing.reasonCode)
 
-            context.contentResolver.openInputStream(zipUri)?.use { rawStream ->
-                ZipInputStream(rawStream).use { zis ->
-                    var entry = zis.nextEntry
-                    while (entry != null) {
-                        if (!entry.isDirectory) {
-                            val bytes = zis.readBytes()
-                            if (entry.name == MANIFEST_ENTRY) {
-                                fileContents[MANIFEST_ENTRY] = bytes
-                            } else {
-                                fileContents[entry.name] = bytes
-                                val sha256 = MessageDigest.getInstance("SHA-256")
-                                    .digest(bytes)
-                                    .joinToString("") { "%02x".format(it) }
-                                fileHashes[entry.name] = sha256
-                            }
-                        }
-                        zis.closeEntry()
-                        entry = zis.nextEntry
-                    }
-                }
-            } ?: return@withContext ImportResult.Error("manifest_missing")
-
-            // Step 2: Check manifest exists
-            val manifestBytes = fileContents[MANIFEST_ENTRY]
-                ?: return@withContext ImportResult.Error("manifest_missing")
-            manifestJson = String(manifestBytes, Charsets.UTF_8)
-
-            // Step 3: Parse manifest
-            val manifest = try {
-                ArchiveManifest.fromJson(manifestJson)
-            } catch (e: Exception) {
-                Log.e(TAG, "Failed to parse manifest: ${e.message}")
-                return@withContext ImportResult.Error("manifest_missing")
-            }
-
-            // Step 4: Verify HMAC
-            if (!manifest.verify(ArchiveHmacKey.SECRET)) {
-                Log.w(TAG, "HMAC verification failed")
-                return@withContext ImportResult.Error("hmac_invalid")
-            }
-
-            // Step 5: Verify SHA256 of each declared file
-            for (fileEntry in manifest.files) {
-                val actualHash = fileHashes[fileEntry.name]
-                if (actualHash == null) {
-                    Log.w(TAG, "File declared in manifest but missing from ZIP: ${fileEntry.name}")
-                    return@withContext ImportResult.Error("file_corrupted")
-                }
-                if (actualHash != fileEntry.sha256) {
-                    Log.w(TAG, "SHA256 mismatch for ${fileEntry.name}: expected=${fileEntry.sha256}, actual=$actualHash")
-                    return@withContext ImportResult.Error("file_corrupted")
-                }
-            }
-
-            // Step 6: Extract all files (except manifest.json) into destUri
-            val destDoc = DocumentFile.fromTreeUri(context, destUri)
-                ?: return@withContext ImportResult.Error("file_corrupted")
-
-            val filesToExtract = fileContents.entries.filter { it.key != MANIFEST_ENTRY }
-            val total = filesToExtract.size.coerceAtLeast(1)
-            filesToExtract.forEachIndexed { index, (name, bytes) ->
-                writeFileToDocumentTree(destDoc, name, bytes)
-                onProgress((index + 1).toFloat() / total)
-            }
-
-            Log.d(TAG, "Import successful: wheelMac=${manifest.wheelMac}")
-            ImportResult.Success(manifest.wheelMac)
-        } catch (e: Exception) {
-            Log.e(TAG, "Import failed: ${e.message}", e)
-            ImportResult.Error("file_corrupted")
+        val signature = ArchiveManifestCodec.verify(parsed, ArchiveHmacKey.SECRET)
+        if (!signature.isValid) {
+            Log.w(TAG, "Signature rejected: ${signature.detail}")
+            return@withContext ImportResult.Error(signature.reasonCode)
         }
+        val manifest = parsed.manifest
+
+        // Pass 2 — every declared entry, hashed but not written.
+        val contents = verifyContents(zipUri, manifest, onProgress)
+        if (!contents.isValid) {
+            Log.w(TAG, "Content check failed: ${contents.detail}")
+            return@withContext ImportResult.Error(contents.reasonCode)
+        }
+
+        // Pass 3 — the archive is good; write it out.
+        val destDoc = DocumentFile.fromTreeUri(context, destUri)
+            ?: return@withContext ImportResult.Error(REASON_FILE_CORRUPTED)
+
+        var written = 0
+        val total = manifest.files.size.coerceAtLeast(1)
+        val extracted = forEachEntry(zipUri) { name, input ->
+            if (name == ArchiveEntryNames.MANIFEST) return@forEachEntry true
+            val ok = runCatching { writeFileToDocumentTree(destDoc, name, input) }
+                .onFailure { Log.e(TAG, "Cannot write $name: ${it.message}") }
+                .isSuccess
+            written++
+            onProgress(0.5f + 0.5f * written / total)
+            ok
+        }
+        if (!extracted) return@withContext ImportResult.Error(REASON_FILE_CORRUPTED)
+
+        Log.d(TAG, "Import successful: wheelMac=${manifest.wheelMac}")
+        ImportResult.Success(manifest.wheelMac ?: context.getString(R.string.unknown_wheel))
     }
 
     /**
-     * Reads the manifest from a ZIP without extracting files.
-     * Used to display confirmation info before import.
+     * Reads the manifest without extracting anything, so the confirm dialog can show
+     * what is about to be imported.
      */
     suspend fun readManifest(zipUri: Uri): ArchiveManifest? = withContext(Dispatchers.IO) {
-        try {
-            context.contentResolver.openInputStream(zipUri)?.use { rawStream ->
-                ZipInputStream(rawStream).use { zis ->
-                    var entry = zis.nextEntry
-                    while (entry != null) {
-                        if (entry.name == MANIFEST_ENTRY) {
-                            val bytes = zis.readBytes()
-                            zis.closeEntry()
-                            return@withContext ArchiveManifest.fromJson(String(bytes, Charsets.UTF_8))
-                        }
-                        zis.closeEntry()
-                        entry = zis.nextEntry
+        readManifestDocument(zipUri)?.manifest
+    }
+
+    private fun readManifestDocument(zipUri: Uri): ManifestParseResult.Parsed? {
+        var parsed: ManifestParseResult.Parsed? = null
+        forEachEntry(zipUri) { name, input ->
+            if (name == ArchiveEntryNames.MANIFEST) {
+                parsed = when (val result = ArchiveManifestCodec.parse(input.readBytes().decodeToString())) {
+                    is ManifestParseResult.Parsed -> result
+                    is ManifestParseResult.Malformed -> {
+                        Log.e(TAG, "Manifest unreadable: ${result.cause}")
+                        null
                     }
                 }
+                false
+            } else {
+                true
             }
-            null
-        } catch (e: Exception) {
-            Log.e(TAG, "Failed to read manifest: ${e.message}")
-            null
         }
+        return parsed
     }
 
     /**
-     * Writes a file into the SAF document tree, creating subdirectories as needed.
+     * Hashes every entry and hands the digests to core. Progress runs to 50%; the
+     * remaining half belongs to extraction.
      */
-    private fun writeFileToDocumentTree(root: DocumentFile, relativePath: String, bytes: ByteArray) {
+    private fun verifyContents(
+        zipUri: Uri,
+        manifest: ArchiveManifest,
+        onProgress: (Float) -> Unit
+    ): IntegrityResult {
+        val verifier = FileSetVerifier(manifest, UndeclaredEntryPolicy.Warn)
+        var failure: IntegrityResult? = null
+        var done = 0
+        val total = manifest.files.size.coerceAtLeast(1)
+
+        forEachEntry(zipUri) { name, input ->
+            val digest = verifier.digestFor(name)
+            copy(input, digest)
+            failure = verifier.complete(name, digest)
+            done++
+            onProgress(0.5f * done / total)
+            failure == null
+        }
+
+        val result = failure ?: verifier.finish()
+        verifier.unexpectedEntries.forEach {
+            Log.w(TAG, "Imported an entry the manifest does not declare: $it")
+        }
+        return result
+    }
+
+    /**
+     * Walks the ZIP, handing each entry's stream to [body]. Returns true only if the
+     * walk ran to completion — false means the archive could not be opened, or [body]
+     * stopped it.
+     */
+    private fun forEachEntry(zipUri: Uri, body: (name: String, input: InputStream) -> Boolean): Boolean {
+        val stream = try {
+            context.contentResolver.openInputStream(zipUri) ?: return false
+        } catch (e: Exception) {
+            Log.e(TAG, "Cannot open the archive: ${e.message}")
+            return false
+        }
+        stream.use {
+            ZipInputStream(it).use { zis ->
+                var entry = zis.nextEntry
+                while (entry != null) {
+                    if (!entry.isDirectory && !body(entry.name, zis)) return false
+                    zis.closeEntry()
+                    entry = zis.nextEntry
+                }
+            }
+        }
+        return true
+    }
+
+    private fun copy(input: InputStream, digest: ContentDigest) {
+        val buffer = ByteArray(COPY_BUFFER_SIZE)
+        while (true) {
+            val read = input.read(buffer)
+            if (read < 0) break
+            digest.update(buffer, 0, read)
+        }
+    }
+
+    /** Writes one entry under [root], creating folders along the way. */
+    private fun writeFileToDocumentTree(root: DocumentFile, relativePath: String, input: InputStream) {
         val segments = relativePath.split("/")
         var current = root
-
-        // Create directories for all segments except the last (which is the file)
-        for (i in 0 until segments.size - 1) {
-            val dirName = segments[i]
+        for (dirName in segments.dropLast(1)) {
             current = current.findFile(dirName)
                 ?: current.createDirectory(dirName)
                 ?: throw IllegalStateException("Cannot create directory: $dirName")
@@ -177,18 +219,15 @@ class ArchiveImportService(private val context: Context) {
         val mimeType = when {
             fileName.endsWith(".pdf") -> "application/pdf"
             fileName.endsWith(".csv") -> "text/csv"
-            fileName.endsWith(".dbb") -> "application/octet-stream"
             else -> "application/octet-stream"
         }
 
-        val existingFile = current.findFile(fileName)
-        existingFile?.delete()
-
-        val newFile = current.createFile(mimeType, fileName)
+        current.findFile(fileName)?.delete()
+        val target = current.createFile(mimeType, fileName)
             ?: throw IllegalStateException("Cannot create file: $fileName")
 
-        context.contentResolver.openOutputStream(newFile.uri)?.use { out ->
-            out.write(bytes)
-        }
+        context.contentResolver.openOutputStream(target.uri)?.use { output ->
+            input.copyTo(output, COPY_BUFFER_SIZE)
+        } ?: throw IllegalStateException("Cannot open ${target.uri} for writing")
     }
 }

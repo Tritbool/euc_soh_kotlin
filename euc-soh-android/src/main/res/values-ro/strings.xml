@@ -258,4 +258,7 @@
     <string name="onboarding_results_export_share_title">Partajează rezultatele</string>
     <string name="onboarding_results_export_share_body">Când ai generat un fișier (csv, pdf sau zip), îl poți partaja cu butonul Partajează. Butonul Partajează trimite doar ultimul fișier generat</string>
     <string name="onboarding_help_cd">Afișează ghidul de bun venit</string>
+    <string name="import_error_unsupported_version">Această arhivă a fost scrisă de o versiune mai nouă a aplicației. Actualizează EUC SoH pentru a o deschide.</string>
+    <string name="import_error_unexpected_entry">Arhiva conține un fișier pe care manifestul său nu îl declară. Este posibil să fi fost falsificată.</string>
+    <string name="unknown_wheel">roată necunoscută</string>
 </resources>

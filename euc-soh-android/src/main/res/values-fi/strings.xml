@@ -258,4 +258,7 @@
     <string name="onboarding_results_export_share_title">Jaa tulokset</string>
     <string name="onboarding_results_export_share_body">Kun olet generoinut tiedoston (csv, pdf tai zip), voit jakaa sen Jaa-painikkeella. Jaa-painike jakaa vain viimeksi generoidun tiedoston</string>
     <string name="onboarding_help_cd">Näytä tervetulonisivut</string>
+    <string name="import_error_unsupported_version">Tämän arkiston on kirjoittanut sovelluksen uudempi versio. Päivitä EUC SoH avataksesi sen.</string>
+    <string name="import_error_unexpected_entry">Arkisto sisältää tiedoston, jota sen manifesti ei ilmoita. Se on saatettu väärentää.</string>
+    <string name="unknown_wheel">tuntematon pyörä</string>
 </resources>

@@ -258,4 +258,7 @@
     <string name="onboarding_results_export_share_title">Dela resultat</string>
     <string name="onboarding_results_export_share_body">När du har genererat en fil (csv, pdf eller zip) kan du dela den med Dela-knappen. Dela-knappen delar endast den senast genererade filen</string>
     <string name="onboarding_help_cd">Visa välkomnande guide</string>
+    <string name="import_error_unsupported_version">Det här arkivet skrevs av en nyare version av appen. Uppdatera EUC SoH för att öppna det.</string>
+    <string name="import_error_unexpected_entry">Arkivet innehåller en fil som dess manifest inte anger. Den kan ha manipulerats.</string>
+    <string name="unknown_wheel">okänt hjul</string>
 </resources>

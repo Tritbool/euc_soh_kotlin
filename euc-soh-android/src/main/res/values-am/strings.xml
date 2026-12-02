@@ -113,4 +113,150 @@
     <string name="mosfet_current_nparallel">Parallel: %1$dP</string>
     <string name="analyzing_phase">Analyzing</string>
     <string name="calibrating_phase">Calibrating</string>
+    <string name="analyze_button_mock">ተንትን</string>
+    <string name="info_title">ስለ EUC SoH</string>
+    <string name="offline_claim">ግላዊነት ቀድሞ</string>
+    <string name="offline_claim_exlain">EUC SoH በአካባቢው ባሉ የEUC መዝገቦች ማንበብ ላይ የተመሰረተ ስታቲስቲክስ ማስላት ላይ ያተኩራል። ሁሉም ነገር በመሣሪያዎ ላይ ይከሰታል እና በዚያው ይቆያል።</string>
+    <string name="offline_claim_text" formatted="false">EUC SoH 100% ያለ አውታረ መረብ ይሰራል</string>
+    <string name="offline_claim_b1">የውሂብ ሰብሰብ የለም</string>
+    <string name="offline_claim_b2">የአውታረ መረብ ፍላጎት የለም</string>
+    <string name="offline_claim_b3">የተዘጋ ምንጭ ሶፍትዌር የለም</string>
+    <string name="offline_claim_b4">ሶስተኛ ወገን የለም</string>
+    <string name="info_s1_title">ይህ መሣሪያ የሚያደርገው — እና የማያደርገው</string>
+    <string name="info_s1_does">EUC SoH በWheelLog ወይም በEUC World የተመረቱ CSV መዝገቦችን ያነባል፣ በአራተኞች ኪሎ ሜትሮች ላይ የባትሪ ጥቅልዎን ባህሪ ይከታተላል። ዋና ጥያቄው፦ በጥቅሉ ውስጥ ከረንት ማሳለፍ እየከበደ ነውን? እንደ 1.5 V ሳይለውጥ የሚያሳይ ነገር ግን ብሩህ LED ማበሪያ የማይችል አሮጌ የAA ባትሪ፣ እየገፋ የሄደ EUC ጥቅል ከረንት በንጹህ መንገድ የመስጠት አቅሙን ያጣል — በጭነት ሥር ቮልቴጅ በበለጠ ሁኔታ ይወርዳል፣ ሙቀት ይጨምራል። EUC SoH ይህንን መዛባት ጉዞ በጉዞ ይለካል፣ ትርጉም ባላቸው ገደቦች ሲሻገርም ያስጠንቅቅዎታል።</string>
+    <string name="info_s1_does_not_title">የማያደርገው፦</string>
+    <string name="info_s1_limit1">ትክክለኛ የሕይወት ዘመን አይተነይም።</string>
+    <string name="info_s1_limit2">በእጅ የሚደረጉ ሙከራዎችን (ኦሲሎስኮፕ፣ የተቆጣጠረ የጭነት/የፍሳሽ ዑደት፣ ወይም የBMS — የባትሪ አስተዳደር ስርዓት — የሐኪም ማወቂያ መሣሪያ) አይተካም።</string>
+    <string name="info_s1_limit3">ጎማዎን ከሌሎች አሽከርካሪዎች ጋር አያወዳድርም — እያንዳንዱ ጎማ የራሱ ማጣቀሻ ነው።</string>
+    <string name="info_s1_limit4">ማመልከቾች አንጻራዊ ናቸው፣ ፍጹም አይደሉም፦ ከፍተኛ R_eq ማለት ባትሪው በራሱ መብሰሉ ማለት አይደለም — ከራሱ ያለፈው መሠረት መዛባቱን ብቻ ነው። እንዲሁም R_eq የተለካ ተቃውሞ ሳይሆን መተኪያ ነው፦ በጭነት ሥር የጥቅሉ ቮልቴጅ ምን ያህል እንደሚወርድ ነው የተደመደመው፣ ስለዚህ እንደ መለኪያ ያንብቡት — አጠቃላይ የኃይል ዑደቱ ከረንት ለማሳለፍ ምን ያህል እንደሚከብድ የሚያሳይ መለኪያ እንጂ በሚልቲሜትር ሊያረጋግጡት የሚችሉ ኦሞች አይደሉም።</string>
+    <string name="info_s2_title">በውጤቶች ላይ እንዴት መወሰን እንዳለብዎ</string>
+    <string name="info_s2_intro">ማንቂያዎች እያንዳንዱን አዲስ ጉዞ ከዚያው ጎማ ታሪክ ጋር ያወዳድራሉ። መተግበሪያው ከአለፉት ጉዞዎች ሁሉ አማካይ እና መደበኛ ስርጭት ያሰላል፣ የመጨረሻዎቹ ዋጋዎች ከዚያ መሠረት ምን ያህል እንደራቁ ይጠቁማል፦</string>
+    <string name="info_s2_alarm_danger_label">አደጋ — በግልጽ ያልተለመደ</string>
+    <string name="info_s2_alarm_danger_desc">ዋጋው ለዚህ ጎማ ከመደበኛው ክልል በጣም ውጭ ነው። ጥቃት የሚደርስ ማሽከርከር (ከባድ ማፈንገጥ፣ ዝቅተኛ ባትሪ ሲኖር ማሽከርከር) ይቀንሱ፣ አገናኞችዎን ያረጋግጡ፣ እና ማንኛውም ረጅም ጉዞ ከመጀመርዎ በፊት የሙሁር ምርመራ ያስቡ።</string>
+    <string name="info_s2_alarm_orange_label">ማስጠንቀቂያ — ቀደምት መዛባት</string>
+    <string name="info_s2_alarm_orange_desc">ዋጋው ከመሠረቱ እየራቀ ነው። ዕጣ ፈንታ የለም፣ ነገር ግን ትኩረት መስጠት ይገባል። በተደጋጋሚ ያረጋግጡ።</string>
+    <string name="info_s2_alarm_green_label">መደበኛ — በሚጠበቀው ክልል ውስጥ</string>
+    <string name="info_s2_alarm_green_desc">የዚህ ጎማ ታሪክ የሚጠበቀው ክልል ውስጥ ያሉ መለኪያዎች።</string>
+    <string name="info_s2_action">በR_eq ወይም R_batt ላይ የአደጋ ማንቂያ ሲነሳ፦ ማለፊያ ባትሪ ሳለ ማሽከርከር ያስወግዱ፣ የተቀጠለ ከባድ ማሽከርከር (ከፍተኛ ተራሮች፣ ከባድ ጭነት) ያስወግዱ። መዛባቱ መቼ እንደጀመረ ለማግኘት የአዝማሚያ እና CUSUM ገበታዎችን (ቀስ ያለ መዛባት ጉልህ ሲሆን የሚለይ ስታቲስቲካዊ አልጎሪዝም) ይጠቀሙ።</string>
+    <string name="info_s3_title">መተግበሪያው «መደበኛ» ተቃውሞ እንዴት እንደሚመስል እንዴት ያውቃል</string>
+    <string name="info_s3_intro">የተለካው ተቃውሞዎ ማንቂያ መስጠቱን ለማወቅ መተግበሪያው ማጣቀሻ ይፈልጋል፦ ከዚህ ዓይነት አዲስ እና ጤናማ ጥቅል ምን ይለካ ነበር? ከመዝገቦችዎ የታየው ከፍተኛ ቮልቴጅ በመነሳት በራስ-ሰር ይገምታል — የሴል ሞዴልን በእጅ መግባት አያስፈልግም። ከፍተኛ የጥቅል ቮልቴጅ ማለት በተከታታይ የበለጡ ሴሎች ማለት ነው፣ ይህም ከፍተኛ አጠቃላይ ተቃውሞ ማለት ነው።\n\nከዚያ ከፍተኛ ቮልቴጅ፣ መተግበሪያው በተከታታይ ያሉ ሴሎች ብዛት ይደምድማል፣ እና የዚያ ኬሚስትሪ አዳዲስ ሴሎች መደበኛ የውስጥ ተቃውሞ በሕዝብ የውሂብ ሉሆች ውስጥ ይፈልጋል (18650 ወይም 21700 ቅርጸት)።</string>
+    <string name="info_s3_formula">R_pack_nominal = S × r_cell / P\n\nእዚህ ላይ S = በተከታታይ ያሉ ሴሎች ብዛት፣ P = በትይዩ ያሉ ሴሎች ብዛት (የሚስተካከል፣ ነብረ-ሂሳብ 1)</string>
+    <string name="info_s3_detail">ይህ የማጣቀሻ ዋጋ እንደ ፍጹም የደህንነት መረቃ ያገለግላል፦ ጎማዎ ሁልጊዜ ከፍተኛ ቢለካም (ስለዚህ ስታቲስቲካዊው መሠረት ቀድሞ ተዛብሯል)፣ R_eq አዲስ ጥቅል ከሚጠበቀው ዋጋ የሚስተካከል ብዜት ከሻገር ማንቂያ ይነሳል (ነብረ-ሂሳብ 1.8×)። ይህ መዝገብ መጀመርዎ በፊት ቀድሞ የተሽረሙ ጎማዎችን ይይዛል።</string>
+    <string name="info_s3_example_title">ምሳሌ</string>
+    <string name="info_s3_example">የ100V ጎማ ብዙ ጊዜ 24S ሴሎች አሉት። ከ r_cell = 80 mΩ (አዲስ 21700) እና P = 1 ጋር፦ R_nominal = 24 × 0.080 / 1 = 1.92 Ω። የተለካ 3.5 Ω R_eq_median ~1.8× መደበኛ ይሆናል፣ ፍጹም ማንቂያውን በማነሳት።</string>
+    <string name="info_s3_note">P ዋጋ በMOSFET የቅንብር ውይይት ውስጥ ሊቀመጥ ይችላል (መስክ \"N ሴሎች በትይዩ\")። የተቃውሞ ስሌት ላይ ተጽዕኖ አያሳድርም — የR_nominal ማንቂያ ገደብ ብዜት ላይ ብቻ።</string>
+    <string name="info_s4_title">ዋና መለኪያዎች እና እንዴት መያዝ እንዳለባቸው</string>
+    <string name="info_m1_name">R_eq_median (mΩ)</string>
+    <string name="info_m1_desc">ዋናው የጤና ቁጥር — መተኪያ ማውጫ፣ በሚልቲሜትር ሊለኩ የሚችሉ ተቃውሞ አይደለም። ጉዞ ወቅት አጠቃላይ የኃይል ዑደቱ የከረንት ፍሰትን ምን ያህል እንደሚቃወም ይከታተላል — በቧንቧ ውስጥ ባለ ሰበቃ ላይ። ከፍተኛ = የበለጠ ተቃውሞ = በጭነት ሥር የጠፋ የበለጠ ቮልቴጅ = ያነሰ የደህንነት ትርፍ።\n\nበጉዞ ውስጥ ባሉ ከፍተኛ ፍጥነት እና ከፍተኛ ጭነት ናሙናዎች ሁሉ ማካካሻ ሆኖ ይሰላል።</string>
+    <string name="info_m1_interp">R_eq_median ዋናው የማንቂያ አነሳሽ ነው። መሠረቱ ምንም ይሁን ምን መሽረትን ይይዛል — ሴሎች፣ የኃይል ትራንዚስተሮች (MOSFETs)፣ ወይም ገመዶች — ነገር ግን ምን እንደሚበላሸ አይነግርዎትም።\n\nመዛባቱን ለመመደብ፦ እየጨመሩ ያሉ SAG እና R_batt ወደ ሴሎች ያመለክታሉ፤ ቋሚ SAG ሳለ እየጨመረ ያለ temp_board_max ወደ MOSFETs ያመለክታል። ሌሎቹ መለኪያዎች R_eq_median የሚያጠቃልለውን ያብራራሉ።</string>
+    <string name="info_m2_name">R_batt_median_25C (mΩ)</string>
+    <string name="info_m2_desc">የሴሎች ብቻ ተቃውሞ — የኃይል ትራንዚስተሮች (MOSFETs) እና የገመዶች አስተዋጽኦ ቀንሶ። የክረምት እና የበጋ ጉዞዎች እንዲነጻጸሩ የሙቀት መጠን ወደ 25°C ተስተካክሏል።\n\nበቅንብሮች ውስጥ MOSFET መለኪያዎችን ከገባዎት ብቻ ይገኛል። ያለ እነሱ፣ R_eq_median_25C በቦታው ይታያል — አጠቃላይ ዑደቱን ያካትታል።</string>
+    <string name="info_m2_interp">በመቶዎች በሚቆጠሩ ጉዞዎች ላይ ቀስ ያለ ጭማሪ = የሴሎች መደበኛ መሽረት። ድንገተኛ ሸክላ = የሴል መበላሸት፣ የተበላሸ አገናኝ፣ ወይም የBMS (የባትሪ አስተዳደር ስርዓት) መጥፎት ሊሆን ይችላል። R_eq እየጨመረ ሳለ ጠፍጣፋ = ሴሎች ጥሩ ናቸው፣ MOSFETs ወይም ገመዶችን ይመልከቱ።</string>
+    <string name="info_m3_name">R_mosfet_hot (mΩ)</string>
+    <string name="info_m3_desc">በሚሰሩበት የሙቀት መጠን ላይ የኃይል ትራንዚስተሮች (MOSFETs) የተገመተ ተቃውሞ። ካስገቡት የውሂብ ሉህ የማስጀመሪያ ተቃውሞ የተሰላ፣ ሙቀት ሲጨምር ተቃውሞው ምን ያህል እንደሚጨምር በማዛመድ። ይህ ቋሚ ሞዴል ነው — ትራንዚስተሮች ሲያረጉ አያዘምነውም።</string>
+    <string name="info_m3_interp">R_ds(on)_25°C በሞዴሉ ውስጥ ቋሚ ቋሚ ስለሆነ፣ R_mosfet_hot በቀጥታ የMOSFETsን መሽረት አይከታተልም። የሚይዘው በዚያ ቋሚ መሠረት ዙሪያ ያለ የሙቀት ለውጥ ነው።\n\nእውነተኛ የMOSFET መሽረት (በኦክሳይድ ማሽከርከር፣ በማገናኛ ገመዶች ውኃታት ምክንያት የጨመረ የማስጀመሪያ ሁኔታ ተቃውሞ፣ ወዘተ) R_eq_median በጊዜ ሂደት እየጨመረ ሲሄድ ይታያል — በR_mosfet_hot ብቻ አይደለም።\n\nየMOSFET መጥፎት የሐኪም ማወቂያ ምልክቱ፦ R_eq_median ወደ ላይ በሚያዝምድበት ጊዜ + temp_board_max ተመሳሳይ የኃይት ሁኔታዎች ላይ እየጨመረ + SAG አንጻራዊ በሆነ መንገድ ቋሚ ሆኖ መቀጠሩ (ሴሎች ገና ጤናማ)። SAG እና R_batt እርስ በርስ ከጨመሩ፣ መሽረቱ የሰፋ ነው።</string>
+    <string name="info_m4_name">sag_95p / sag_max (V)</string>
+    <string name="info_m4_desc">ከባድ ጭነት ሥር ቮልቴጅ ምን ያህል እንደሚወርድ። ጠንካራ የውሃ ጠርሙስ መጭመት ላይ፦ እየገፋ የሄደ ጥቅል ተመሳሳይ ከረንት ለማሳለ፭ የበለጠ ሥራ ማድረግ አለበት፣ ቮልቴጅም በበለጠ ሁኔታ ይሰባበራል። በከፍተኛ ጥያቄ ሰዓታት ውስጥ በእረፍት ቮልቴጅ እና በእውነተኛ ቮልቴጅ መካከል ያለ ልዩነት ተብሎ ይለካል።</string>
+    <string name="info_m4_interp">ከፍተኛ sag በእውነተኛ ቮልቴጅ እና በፊርምዌሩ መቁረጫ ገደብ መካከል ያለውን ልዩነት ያሳንሳል። በዝቅተኛ ባትሪ ወይም በቀዝቃዛ አየር ላይ በተለይ አደገኛ ነው — ፊርምዌሩ በከባድ ማፈንገጥ ወቅት ኃይሉን ያለ አስቀድሞ ሊቆርጥ ይችላል።</string>
+    <string name="info_m5_name">v_min_strong (V)</string>
+    <string name="info_m5_desc">በከባድ ጭነት ሰዓት ጥቅሉ ያገኘው ዝቅተኛው ቮልቴጅ። ወደ ፊርምዌርዎ መቁረጫ ቮልቴጅ ምን ያህል ይቀርባል፣ ድንገተኛ የኃይል መቁረጥ ከመከሰቱ በፊት የያዙት ትርፍ ያንሳል።</string>
+    <string name="info_m5_interp">በጊዜ ሂደት መቀነስ = የደህንነት ትርፍ መኮማተር። ወደ ፊርምዌርዎ መቁረጫ ገደብ በታች መውረድ በከባድ ማፈንገጥ ሥር ድንገተኛ የኃይል መቁረጥ ሊከሰት እንደሚችል ያሳያል።</string>
+    <string name="info_m6_name">temp_board_max (°C)</string>
+    <string name="info_m6_desc">በጉዞ ወቅት የኮንትሮል ቦርዱ ያገኘው ከፍተኛው የሙቀት መጠን። በኃይል ትራንዚስተሮች ውስጥ ባለው የሙቀት መጠን መተኪያ ሆኖ ያገለግላል፣ ከቦርዱ ገጽታ ይልቅ ሙቀት ይሰጣሉ ነገር ግን ከመዝገቦች በቀጥታ ሊለኩ አይችሉም።</string>
+    <string name="info_m6_interp">ተመሳሳይ የማሽከርከር ጥንካሬ ላይ ወደ ላይ የሚያዝምድበት አዝማሚያ ሙቀት ከዚህ በፊት ከነበረው በበለጠ ፍጥነት እንደሚጠራቀም ያሳያል — የተሽረተ የሙቀት ማስተላለፊያ ምልክት (የደረቀ የሙቀት ማጣበቂያ፣ እያረጉ ያሉ ትራንዚስተሮች)። ከፍተኛ የተቀጠለ ሙቀቶች መጥፎትን ያፋጥናሉ።</string>
+    <string name="info_m7_name">i_95p / i_max (A)</string>
+    <string name="info_m7_desc">ጥቅሉ በኤሌክትሪክ ምን ያህል እንደሚጫን። ከፍተኛ ከረንት = በሴሎችም በኃይል ትራንዚስተሮችም ላይ ከፍተኛ ጫና።</string>
+    <string name="info_m7_interp">በእነዚህ መለኪያዎች ላይ ያሉ ማንቂያዎች ያልተለመዱ በጣም ጥቃት የሚደርሱ የማሽከርከር ሰዓታትን ያመለክታሉ (ከፍተኛ ማፈንገጥ፣ ገደል ያለው ምድር)። ከፍተኛ ከረንቶች የባትሪንም የMOSFETsንም መሽረት ያፋጥናሉ።</string>
+    <string name="info_footer">EUC SoH ክፍት ምንጭ የምርምር ሶፍትዌር ነው። ውጤቶች ማመልከቻ ብቻ ናቸው። ደህንነትን ሁልጊድ ቅድሚያ ይስጡ፣ ለጥገና ውሳኔዎችም ብቁ ቴክኒሻን ያማክሩ።</string>
+    <string name="info_m8_name">I_phase2_Int (A²·s/km)</string>
+    <string name="info_m8_desc">በእያንዳንዱ ጉዞ በኃይል ደረጃው በኩል የተላለፈ አጠቃላይ የሙቀት ጭነት ልኬት። ከረንቱን እጥፍ ማድረግ ሙቀቱን አራት እጥፍ ያደርገዋል (የከረንት² ተጽዕኖ) — ስለዚህ አጭር እና ጥቃት የሚደርስ ሰዓት ረጅም እና ጸጥ ያለ ከሚለው ይልቅ የበለጠ የሙቀት ክብደት ሊሸከም ይችላል። በጉዞዎች መካከል ፍትሃዊ ንጽጽር ለማድረግ በኪሎ ሜትር ተነጽሏል።</string>
+    <string name="info_m8_interp">እያንዳንዱ ነጥብ አንድ ጉዞ ነው። ሸክላ ማለት ያ ሰዓት በኤሌክትሪክ ኃይለኛ ነበር ማለት ነው። የተቋረጠው መስመር (ቀኝ ዘንግ) ከ1ኛ ጉዞ እስከ ዛሬ ድረስ ያለውን አጠቃላይ የሙቀት መጠን ይሰብስባል — የጎማዎን አጠቃላይ የጫና ታሪክ ለመገምገም ይጠቀሙበት።\n\nየመዝገብ መተግበሪያዎ የደረጃ ከረንት ሲያመዘግብ ብቻ ይገኛል (EUC World ወይም WheelLog ያ ዓምድ ሲነቃ)።</string>
+    <string name="info_s5_title">ገበታዎችን ማንበብ፦ ምሳሌዎች</string>
+    <string name="info_graph_ok_title">መደበኛ ቅርጸት — ቋሚ ጎማ</string>
+    <string name="info_graph_ok_desc">R_eq_median በአራተኞች ኪሎ ሜትሮች ላይ በጠፍጣፋ መሠረት ዙሪያ ይንቀጠቀጣል። ነጥቦች ወደ ላይ ያለ አዝማሚያ በአረንጓዴ-ብርቱካን ሰፋፊ ውስጥ ይቆያሉ። ይህ ጤናማ እና ቋሚ ጥቅል የሚመስልበት ነው።</string>
+    <string name="info_graph_ko_title">ያልተለመደ ቅርጸት — ግልጽ መዛባት</string>
+    <string name="info_graph_ko_desc">R_eq_median በ27 000 ኪሎ ሜትሮች ላይ ከ~0.12 Ω ወደ 0.40 Ω በላይ በየጊዜው ይጨምራል፣ የማስጠንቀቂያ ሰፋፊውን አቋርጦ በመጨረሻም የአደጋ ገደቡን። የመጨረሻዎቹ ሰዓታት በጣም ሸክላ ያላቸው ናቸው። ይህ እየፈጠነ ያለ መሽረት ነው — የእርግገጥ ፍጥነት እንደ ፍጹም ዋጋ ጉልህ ነው።</string>
+    <string name="info_graph_legend_green">አረንጓዴ መስመር፦ −1σ ሰፋፊ (ከአማካይ በታች)</string>
+    <string name="info_graph_legend_orange">ብርቱካን መስመር፦ +1σ ገደብ (ቀደምት ማስጠንቀቂያ)</string>
+    <string name="info_graph_legend_red">ቀይ የተቋረጠ መስመር፦ የአደጋ ገደብ (µ + 2σ ወይም ፍጹም)</string>
+    <string name="files_open_with">በመክፈት…</string>
+    <string name="darknessbot_toggle_label">የDarknessBot ፋይሎችን አካትት (.dbb)</string>
+    <string name="darknessbot_warning_title">የDarknessBot ውሂብ — የተወሰነ ትክክለኛነት</string>
+    <string name="darknessbot_warning_body">DarknessBot የደረጃ ከረንትን ከባትሪ ከረንት አይለይም። ጎማዎ የደረጃ ከረንት ካቀረበ (በተለይ Gotway/Begode)፣ የR_eq እና የR_batt ስሌቶች በአካል ስህተተኛ ይሆናሉ።\n\nለመርመር ብቻ ያንቁ — የባትሪውን እውነተኛ የጤና ሁኔታ ለመለየት አይጠቀሙበት።</string>
+    <string name="darknessbot_warning_confirm">ቢሆንም ያንቁ</string>
+    <string name="darknessbot_warning_cancel">ሰርዝ</string>
+    <string name="import_archive_button">ማህደር አስመጣ</string>
+    <string name="import_confirm_title">ማህደር አስመጣ</string>
+    <string name="import_confirm_file">ፋይል፦ %1$s</string>
+    <string name="import_confirm_wheel_mac">የጎማ MAC፦ %1$s</string>
+    <string name="import_confirm_file_count">በማህደሩ ውስጥ ያሉ ፋይሎች፦ %1$d</string>
+    <string name="import_confirm_no_manifest">ይህ ማህደር ትክክለኛ ማሕተም አይዞህም። በEUC SoH አልተፈጠረም።</string>
+    <string name="import_confirm_warning">በEUC SoH የተፈጠሩ ማህደሮችን ብቻ አስመጣ (የፋይል ስም ቅርጸት፦ WheelName_SoH_YYYYMMDD_HHMMSS.zip)። ከማውጣታችን በፊት የማህደሩ ሙሉነት ያረጋገጣል።</string>
+    <string name="import_confirm_extract">አውጣ</string>
+    <string name="info_s6_req_title">R_eq — የተመጣጣኝ ጭነት መተኪያ</string>
+    <string name="info_req_proxy_note">R_eq በሚልቲሜትር ሊለኩ የሚችሉ ተቃውሞ አይደለም። ጎማው ከረንት በሚስብበት ጊዜ የጥቅሉ ቮልቴጅ ምን ያህል እንደሚወርድ ነው የተወሰነው፣ ስለዚህ ሴሎችን፣ የኃይል ትራንዚስተሮችን፣ ገመዶችን እና አገናኞችን በአንድ ቁጥር ውስጥ ያጠቃልላል — እንዲሁም ከሙቀት መጠን፣ ከጭነት ሁኔታ እና ምን ያህል በጥንካሬ እንደሯጡ ጋር ይንቀሳቀሳል። ይህ መተግበሪያ የተመሠረተበት ሰነድ ለዚህው ምክንያት Equivalent Load Proxy (ELP) ይለዋል። እንደ ፍጹም ተቃውሞ በኦሞች ሳይሆን ከራስዎ ታሪክ ጋር የሚከታተሉት መለኪያ አድርገው ይውሰዱት።</string>
+    <string name="info_s6_req_body">የኦም ሕግ፦ የቮልቴጅ መውረድ = ከረንት × ተቃውሞ። ጎማው ከረንት ሲስብ፣ የጥቅሉ ቮልቴጅ በእረፍት ላይ ከሚሆነው በታች ይወርዳል። ለተመሳሳይ ከረንት መውረዱ በየትኛውም ይሁን፣ ተቃውሞው በየተሻለ ከፍተኛ ነው።\n\nለእያንዳንዱ ጉዞ፣ መተግበሪያው ከ20 ኪ.ሜ/ሰ በላይ በሆነ ፍጥነት ትርጉም ባለው የከረንት መሳብ ናሙናዎችን ይመርጣል፦\n\nR_eq = (V_idle − V_የተለካ) / |I_ባትሪ|\n\nV_idle አካባቢያዊ የእረፍት ቮልቴጅ ነው (በጉዞው ወቅት ካሉ አጫጭር የዝቅተኛ ከረንት ሰዓታት የተገነባ)። R_eq_median በጉዞው ሁሉ የናሙና በዋናነት ያሉ ዋጋዎች ማካካሻ ነው።</string>
+    <string name="info_s6_vidle_title">V_idle — አካባቢያዊ ያለ ጭነት ቮልቴጅ</string>
+    <string name="info_s6_vidle_body">የባትሪ የእረፍት ቮልቴጅ ሲፈስስ ይቀየራል (የጭነት ሁኔታ ተጽዕኖ)። አንድ ቮልቴጅ ከጉዞ መጀመሪያ መጠቀም በረጅም ሰዓታት ላይ ስህተቶችን ያስከትላል።\n\nመተግበሪያው ከረንቱ ወደ ዜሮ ባሉበት አጫጭር ሰዓታት ያገኛል (|I| &lt; 3 A ቢያንስ ለ5 ሰከንድ፣ ያለ ድንገተኛ የቮልቴጅ መወዛወዝ)፣ በእነሱ መካከል ለስላሳ ግመጠኛ ይሳላል። ይህ ለጉዞው ሁሉ ሰዓት አካባቢያዊ የእረፍት ቮልቴጅ ይሰጣል፣ ያለ ግልጽ የSoC ልኬት SoCን በተፈጥሮ ይከታተላል።</string>
+    <string name="info_s6_mosfet_title">R_mosfet እና R_batt — ተቃውሞን መክፈል</string>
+    <string name="info_s6_arrhenius_title">ወደ 25°C የሙቀት ማስተካከያ</string>
+    <string name="info_s6_arrhenius_body">ቀዝቃዛ ባትሪ ሙቅ ካለው ይልቅ ከፍተኛ የውስጥ ተቃውሞ ይለካል — ሙሉ በሙሉ ጤናማ ሳለ እንኳን። ጉዞዎች በወቅቶች መካከል እንዲነጻጸሩ፣ R_batt ወደ 25°C የማጣቀሻ የሙቀት መጠን ይስተካከላል።\n\nማስተካከያው የArrhenius እኩልዮሽን ይጠቀማል (ፍጥነቶች — እና ተቃውሞ — ከሙቀት መጠን ጋር እንዴት እንደሚቀየሩ የሚገልጥ መደበኛ የኬሚስትሪ ሞዴል)፦\n\nR_25°C = R_የተለካ / exp((Ea/R_gas) × (1/T_የተለካ − 1/298.15))\n\nEa (የእንቅስቃሴ ኃይል) ነብረ-ሂሳብ 20 kJ/mol ነው፣ ለLi-ion መደበኛ። መዝገቦችዎ ቢያንስ 5°C የሙቀት መጠን ልዩነት ከሸፈኑ፣ መተግበሪያው Eaን ከራስዎ የማሽከርከር ታሪክ በራስ-ሰር ማስተካከል ይችላል።</string>
+    <string name="info_s6_i2int_title">I_phase2_Int — የሙቀት መጠን</string>
+    <string name="info_s6_i2int_body">ይህ መለኪያ የደረጃ ከረንትን ካሬ በጉዞው ቆይታ ላይ ያቀናጃል፦\n\nI²_int = (∫ I_ደረጃ² dt) / T_ጉዞ\n\nውህደቱ በተገኘ ጊዜ በእውነተኛ የጊዜ ማህተሞች በመጠቀም በሶስት ማዕዘን ደንብ ይሰላል፣ ወይም የ0.1 ሰከንድ ማፈላለጊያ። ከረንቱን ካሬ ማድረግ ከጁል ማሞቂያ ጋር ተመጣጣኝ ያደርገዋል — ከረንቱን እጥፍ ማድረግ ሙቀቱን አራት እጥፍ ያደርገዋል። በጉዞ ቆይታ ማነጻጸር ረጅም እና ጸጥ ያለ ጉዞ እና አጭር እና ጥቃት የሚደርስ ጉዞ በጉዞ መሠረት እንዲነጻጸሩ ያደርጋል።\n\nገበታው ለእያንዳንዱ ጉዞ ያለውን መጠን (ግራ ዘንግ) እና ከ1ኛ ጉዞ እስከ N ድረስ ያለ ተዋጽኦ ድምር (ቀኝ ዘንግ፣ ጥቁር የተቋረጠ መስመር) ያሳያል።\n\nI_phase2_Int የሚገኘው መዝገብዎ የደረጃ ከረንት ሲያመዘግብ ብቻ ነው (EUC World ወይም WheelLog ያ ዓምድ ሲነቃ)።</string>
+    <string name="info_expand_label">ቴክኒካዊ ዝርዝሮች</string>
+    <string name="info_collapse_label">ዝርዝሮችን ደብቅ</string>
+    <string name="info_s3_tech">R_pack_nominal = S × r_cell / P\n\nS = በተከታታይ ያሉ ሴሎች ብዛት (ከጥቅሉ ከፍተኛ ቮልቴጅ የተወሰነ)\nP = በትይዩ ያሉ የሴል ሰንሰለቶች ብዛት (የሚስተካከል፣ ነብረ-ሂሳብ 1)\nr_cell = የተገኘው ኬሚስትሪ ለአዲስ ሴል መደበኛ DC የውስጥ ተቃውሞ\n\nP ዋጋ በMOSFET የቅንብር ውይይት ውስጥ ሊቀመጥ ይችላል። የተቃውሞ ስሌት ላይ ተጽዕኖ አያሳድርም — የR_nominal ማንቂያ ገደብ ብዜት ላይ ብቻ።</string>
+    <string name="info_m3_tech">R_mosfet_hot = R_ds(on)_25°C × (1 + α × (T_ቦርድ − 25)) + R_ገመዶች\n\nR_ds(on)_25°C = ከMOSFET የውሂብ ሉህ የማስጀመሪያ ሁኔታ ተቃውሞ (በቅንብሮች ውስጥ የተገባ)\nα = መስመራዊ የሙቀት መጠን (ለSi MOSFETs ነብረ-ሂሳብ 0.007 /°C)\nR_ገመዶች = የገመዶች ተቃውሞ ግምት (የሚስተካከል)\n\nR_ds(on)_25°C ቋሚ ቋሚ ስለሆነ፣ R_mosfet_hot የትራንዚስተሮችን መሽረት አይከታተልም። እውነተኛ መሽረት R_mosfet_hot ጠፍጣፋ ሆኖ ሳለ R_eq_median እየጨመረ ሆኖ ይታያል።</string>
+    <string name="info_s6_mosfet_body">R_eq_median ሁልጊዜ ይሰላል። ከዚያ reqMedian25C ለመስጠት በArrhenius ወደ 25°C ይነጸሃል — ይህ የአጠቃላይ ዑደት (ሴሎች + MOSFETs + ገመዶች) ከሙቀት መጠን የተስተካከለ የተመጣጣኝ ጭነት መተኪያ ነው።\n\nR_batt (ከሌሎቹ የተለየየባትሪ ተቃውሞ) የሚሰላው MOSFET መለኪያዎች ሲቀንብሩ ብቻ ነው፦\nR_mosfet(T) = R_ds(on)_25°C × (1 + α × (T − 25)) + R_ገመዶች\nR_batt = max(0, R_eq_median − R_mosfet(T_ቦርድ))\nR_batt_median_25C = የR_batt የArrhenius ማስተካከያ\n\nያለ MOSFET ቅንብር፣ R_batt እና R_batt_median_25C አይታዩም። ኮዱ R_eq ≈ R_batt ብሎ አይወስድም — መከፈሉን አይሞክርም።</string>
+    <string name="import_reading_manifest">ማህደሩን በማንበብ ላይ…</string>
+    <string name="import_success_title">ማስመጣት በተሳካ ሁኔታ</string>
+    <string name="import_success_body">የተመጣ ጎማ፦ %1$s</string>
+    <string name="import_error_title">ማስመጣት አልተሳካም</string>
+    <string name="import_error_manifest_missing">ይህ ማህደር ማሕተም የለውም። በEUC SoH አልተፈጠረም ወይም ማህደሩ ተበላሽቷል።</string>
+    <string name="import_error_hmac_invalid">የማህደሩ ፊርማ ትክክል አይደለም። ማህደሩ በEUC SoH ውጭ ሊቀየር ይችላል።</string>
+    <string name="import_error_file_corrupted">በማህደሩ ውስጥ ያሉ አንድ ወይም ከዚያ በላይ ፋይሎች ተበላሽተዋል። የSHA-256 ማረጋገጫ ድምር አይዛመድም።</string>
+    <string name="import_error_unsupported_version">ይህ ማህደር በመተግበሪያው አዲስ እትም ተጽፏል። ለመክፈት EUC SoH ያዘምኑ።</string>
+    <string name="import_error_unexpected_entry">ማህደሩ ማሕተሙ ያልገለጸው ፋይል አለው። ሊነካካ ይችላል።</string>
+    <string name="info_s6_mosfet_tech">R_eq_median ሁልጊዜ ይሰላል። R_eq_median_25C ለመስጠት በArrhenius ወደ 25°C ይነጸሃል።\n\nMOSFET መለኪያዎች ሲቀንብሩ፦\n  R_mosfet(T) = R_ds(on)_25°C × (1 + α × (T − 25)) + R_ገመዶች\n  R_batt = max(0, R_eq_median − R_mosfet(T_ቦርድ))\n  R_batt_median_25C = የR_batt የArrhenius ማስተካከያ\n\nያለ MOSFET ቅንብር፣ R_batt እና R_batt_median_25C አይሰሉም — ኮዱ R_eq ≈ R_batt ብሎ አይወስድም።</string>
+    <string name="info_s6_i2int_tech">I²_int = (∫ I_ደረጃ² dt) / T_ጉዞ\n\nውህደቱ በተገኘ ጊዜ በእውነተኛ የጊዜ ማህተሞች በመጠቀም በሶስት ማዕዘን ደንብ ይሰላል፣ ወይም የ0.1 ሰከንድ ማፈላለጊያ። ከረንቱን ካሬ ማድረግ መለኪያው ከጁል ማሞቂያ ጋር ተመጣጣኝ ያደርገዋል (P = R·I²)። በጉዞ ቆይታ ማነጻጸር ረጅም እና ጸጥ ያሉ ጉዞዎች እና አጫጭር እና ጥቃት የሚደርሱ በጉዞ መሠረት እንዲነጻጸሩ ያደርጋል።\n\nገበታው ለእያንዳንዱ ጉዞ ያለውን መጠን (ግራ ዘንግ) እና ከ1ኛ ጉዞ እስከ N ድረስ ያለ ተዋጽኦ ድምር (ቀኝ ዘንግ፣ ጥቁር የተቋረጠ መስመር) ያሳያል።</string>
+    <string name="import_warn_title">የEUC SoH ማህደር አስመጣ</string>
+    <string name="import_warn_body">በEUC SoH የተላኩ ማህደሮች ብቻ ማምጣት ይችላሉ። ከማውጣታችን በፊት ማህደሩ ያረጋገጣል — ማረጋገጫ የሚገፋው ማንኛውም ማህደር ይተዓለለ።</string>
+    <string name="import_warn_filename_example">WheelName_SoH_YYYYMMDD_HHMMSS.zip</string>
+    <string name="import_warn_continue">ማህደር ምረጥ</string>
+    <string name="import_extracting_title">ማህደሩን በማውጣት ላይ…</string>
+    <string name="onboarding_next">ቀጥል</string>
+    <string name="onboarding_prev">ቀዳሚ</string>
+    <string name="onboarding_finish">ጨርስ</string>
+    <string name="onboarding_skip">ዝለል</string>
+    <string name="onboarding_welcome_title">ለEUC SoH Analyzer እንኳን ደህና መጡ</string>
+    <string name="onboarding_welcome_body">ይህ መተግበሪያ የባትሪ እና የኃይል ኤሌክትሮኒክስ ጤና በጊዜ ሂደት ለመከታተል የEUC ጉዞ መዝገቦችዎን ይተነትናል።\nየዋናዎትን ባህሪያት አጭር ጉብኝት እናድርግ።</string>
+    <string name="onboarding_scan_title">መዝገቦችዎን ይቃኙ</string>
+    <string name="onboarding_scan_body">በመሣሪያዎ ላይ የWheelLog፣ የEUC World እና የDarknessBot የመዝገብ ፋይሎችን ለመፈተሻ ያድስ ይንኩ።\nየተገኙ ጎማዎች ከታች ባለው ዝርዝር ውስጥ ይታያሉ።</string>
+    <string name="onboarding_info_title">የመረጃ ክፍሉን ያንብቡ</string>
+    <string name="onboarding_info_body">መተግበሪያው እንዴት እንደሚሰራ እና በዝርዝር ምን እንደሚያሰላ ለመረዳት የመረጃ ክፍሉን ያንብቡ።</string>
+    <string name="onboarding_darknessbot_title">የDarknessBot ቀያይሪያ</string>
+    <string name="onboarding_darknessbot_body">የDarknessBot (.dbb) ፋይሎችን በትንተናው ውስጥ ለማካተት ይህንን ቀያይሪያ ያንቁ።\nማሳሰቢያ፦ የDarknessBot ውሂብ ለአንዳንድ የጎማ አማራጮች የተወሰነ ትክክለኛነት አለው።</string>
+    <string name="onboarding_import_title">የEUC SoH ማህደር አስመጣ</string>
+    <string name="onboarding_results_files_title">የፋይሎች ዝርዝር</string>
+    <string name="onboarding_results_files_body">ለትንተናው የሚያገለግሉትን / የተገፉትን የመዝገብ ፋይሎች ለማየት የፋይሎች ቁልፍን ይንኩ።</string>
+    <string name="onboarding_results_charts_title">ገበታዎች</string>
+    <string name="onboarding_results_charts_body">የጎማዎ መለኪያዎች Gaussian፣ አዝማሚያ፣ CUSUM እና Inflexion ገበታዎችን ለማየት ገበታዎች ቁልፍን ይንኩ።</string>
+    <string name="onboarding_results_export_pdf_title">PDF ላክ</string>
+    <string name="onboarding_results_export_pdf_body">የትንተና ውጤቶችን በዝርዝር የያዘ PDF ለማስወጣት PDF አዶውን ይንኩ፣ ውሂቡንም ሁሉንም የገበታ ምስሎችም ጨምሮ።</string>
+    <string name="onboarding_results_export_csv_title">CSV ላክ</string>
+    <string name="onboarding_results_export_csv_body">የትንተና ማጠቃለያ ያለው CSV ለማስወጣት CSV አዶውን ይንኩ።</string>
+    <string name="onboarding_results_export_archive_title">ማህደር ላክ</string>
+    <string name="onboarding_results_export_archive_body">የPDF ሪፖርት፣ የCSV ውሂብ እና ሁሉንም የገበታ ምስሎች የያዘ ZIP ለማስወጣት የማህደር አዶውን ይንኩ።</string>
+    <string name="onboarding_results_export_share_title">ውጤቶችን ያጋሩ</string>
+    <string name="onboarding_results_export_share_body">ፋይል (csv፣ pdf ወይም zip) ከፈጠሩ በኋላ፣ የማጋሪያ ቁልፉን በመጠቀም ማጋራት ይችላሉ። የማጋሪያ ቁልፉ የተፈጠረውን የመጨረሻውን ፋይል ብቻ ያጋራል</string>
+    <string name="onboarding_help_cd">የመጀመሪያ መመሪያ አሳይ</string>
+    <string name="onboarding_import_body">ወደ ስልክዎ ውሂብ ለማምጣት እና የጎማ ታሪክን በትንተናው ውስጥ ለማካተት የEUC SoH ማህደር ይምረጡ</string>
+    <string name="onboarding_analyze_title">ጎማ ተንትን</string>
+    <string name="onboarding_analyze_body">ከዝርዝሩ ጎማ ይምረጡ፣ ከዚያ የSoH ትንተናውን ለመጀመር ተንትን ተብሎ ያለውን ቁልፍ ይንኩ። ሂደቱ ሲጠናቀቅ ውጤቶቹ ይታያሉ።</string>
+    <string name="onboarding_export_title">ውጤቶችዎን ላክ</string>
+    <string name="onboarding_export_body">ከትንተናው በኋላ፣ ውጤቶችን እንደ PDF፣ CSV ወይም ሙሉ ZIP ማህደር ከውጤቶች ማሳያ ማስወጣት ይችላሉ።</string>
+    <string name="onboarding_results_welcome_title">የውጤቶች አጠቃላይ እይታ</string>
+    <string name="onboarding_results_welcome_body">ይህ ማሳያ የተመረጠው ጎማ SoH መለኪያዎችን ያሳያል።\nዝርዝር ውሂብ፣ ገበታዎችን ማየት እና ሪፖርቶችን ማስወጣት ይችላሉ።</string>
+    <string name="unknown_wheel">ያልታወቀ ጎማ</string>
+    <string name="info_s6_title">መለኪያዎች እንዴት እንደሚሰሉ</string>
 </resources>

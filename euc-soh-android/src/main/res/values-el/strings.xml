@@ -258,4 +258,7 @@
     <string name="onboarding_results_export_share_title">Κοινοποίηση αποτελεσμάτων</string>
     <string name="onboarding_results_export_share_body">Μόλις δημιουργήσετε ένα αρχείο (csv, pdf ή zip), μπορείτε να το μοιραστείτε με το κουμπί Κοινοποίηση. Το κουμπί Κοινοποίηση μοιράζεται μόνο το τελευταίο δημιουργημένο αρχείο</string>
     <string name="onboarding_help_cd">Εμφάνιση οδηγού καλωσορίσματος</string>
+    <string name="import_error_unsupported_version">Αυτό το αρχείο δημιουργήθηκε από νεότερη έκδοση της εφαρμογής. Ενημερώστε το EUC SoH για να το ανοίξετε.</string>
+    <string name="import_error_unexpected_entry">Το αρχείο περιέχει ένα αρχείο που δεν αναφέρεται στη διακήρυξή του. Ενδέχεται να έχει παραποιηθεί.</string>
+    <string name="unknown_wheel">άγνωστος τροχός</string>
 </resources>

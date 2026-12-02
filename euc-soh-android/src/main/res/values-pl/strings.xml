@@ -258,4 +258,7 @@
     <string name="onboarding_results_export_share_title">Udostępnij wyniki</string>
     <string name="onboarding_results_export_share_body">Gdy wygenerujesz plik (csv, pdf albo zip), możesz udostępnić go przyciskiem Udostępnij. Przycisk Udostępnij udostępnia tylko ostatnio wygenerowany plik</string>
     <string name="onboarding_help_cd">Pokaż przewodnik powitalny</string>
+    <string name="import_error_unsupported_version">To archiwum zostało zapisane przez nowszą wersję aplikacji. Zaktualizuj EUC SoH, aby je otworzyć.</string>
+    <string name="import_error_unexpected_entry">Archiwum zawiera plik, którego nie deklaruje jego manifest. Mógł zostać zmodyfikowany.</string>
+    <string name="unknown_wheel">nieznane koło</string>
 </resources>

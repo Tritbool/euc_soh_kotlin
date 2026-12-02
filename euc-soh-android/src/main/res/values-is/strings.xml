@@ -258,4 +258,7 @@
     <string name="onboarding_results_export_share_title">Deila niðurstöðum</string>
     <string name="onboarding_results_export_share_body">Þegar þú býrð til skrá (csv, pdf eða zip) getur þú deilt henni með Deila hnappnum. Deila hnappinn deilir aðeins síðast búnar skrá</string>
     <string name="onboarding_help_cd">Sýna velkominn leiðarvísir</string>
+    <string name="import_error_unsupported_version">Þetta safn var skrifað af nýlegri útgáfu forritsins. Uppfærðu EUC SoH til að opna það.</string>
+    <string name="import_error_unexpected_entry">Safnið inniheldur skrá sem manifest þess gefur ekki upp. Mögulega hefur verið brugðið því.</string>
+    <string name="unknown_wheel">óþekkt hjól</string>
 </resources>

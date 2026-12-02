@@ -258,4 +258,7 @@
     <string name="onboarding_results_export_share_title">Jaga tulemusi</string>
     <string name="onboarding_results_export_share_body">Kui load faili (csv, pdf või zip), saad seda jagada jagamisnupuga. Jagamisnupp jagab ainult viimati loodud faili</string>
     <string name="onboarding_help_cd">Näita tervitusjuhendit</string>
+    <string name="import_error_unsupported_version">Selle arhiivi kirjutas rakenduse uuem versioon. Avamiseks uuenda EUC SoH.</string>
+    <string name="import_error_unexpected_entry">Arhiiv sisaldab faili, mida selle manifest ei deklareeri. See võib olla võltsitud.</string>
+    <string name="unknown_wheel">tundmatu ratas</string>
 </resources>

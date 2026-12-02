@@ -258,4 +258,7 @@
     <string name="onboarding_results_export_share_title">Del resultater</string>
     <string name="onboarding_results_export_share_body">Når du har genereret en fil (csv, pdf eller zip), kan du dele den med Del-knappen. Del-knappen deler kun den sidst genererede fil</string>
     <string name="onboarding_help_cd">Vis velkomstguide</string>
+    <string name="import_error_unsupported_version">Dette arkiv blev skrevet af en nyere version af appen. Opdater EUC SoH for at åbne det.</string>
+    <string name="import_error_unexpected_entry">Arkivet indeholder en fil, som dets manifest ikke erklærer. Det kan være blevet manipuleret.</string>
+    <string name="unknown_wheel">ukendt hjul</string>
 </resources>

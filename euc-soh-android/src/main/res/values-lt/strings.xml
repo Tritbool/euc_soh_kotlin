@@ -258,4 +258,7 @@
     <string name="onboarding_results_export_share_title">Bendrinti rezultatus</string>
     <string name="onboarding_results_export_share_body">Sukūrę failą (csv, pdf arba zip), galite juo pasidalinti mygtuku Bendrinti. Mygtukas Bendrinti dalijasi tik paskutiniu sukurtu failu</string>
     <string name="onboarding_help_cd">Rodyti pasitikimo gidą</string>
+    <string name="import_error_unsupported_version">Šį archyvą sukūrė naujesnė programėlės versija. Atnaujinkite EUC SoH, kad jį atidarytumėte.</string>
+    <string name="import_error_unexpected_entry">Archyve yra failas, kurio jo manifestas nenurodo. Gali būti, kad jis buvo suklastotas.</string>
+    <string name="unknown_wheel">nežinomas ratas</string>
 </resources>

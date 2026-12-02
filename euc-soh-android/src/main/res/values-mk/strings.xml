@@ -258,4 +258,7 @@
     <string name="onboarding_results_export_share_title">Сподели ги резултатите</string>
     <string name="onboarding_results_export_share_body">Кога ќе создадете датотека (csv, pdf или zip), можете да ја споделите со копчето Сподели. Копчето Сподели ја споделува само последно создадената датотека</string>
     <string name="onboarding_help_cd">Прикажи го водичот за добредојде</string>
+    <string name="import_error_unsupported_version">Овој архив е запиан од нова верзија на апликацијата. Ажурирајте го EUC SoH за да го отворите.</string>
+    <string name="import_error_unexpected_entry">Архивата содржи датотека што не е наведена во нејзиниот манифест. Можно е да била фалсификувана.</string>
+    <string name="unknown_wheel">непознато тркало</string>
 </resources>
