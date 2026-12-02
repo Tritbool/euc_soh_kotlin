@@ -313,10 +313,21 @@ class SohAnalyzer(
             throw RuntimeException("No exploitable logs in folder (0/${finalPaths.size} files readable)")
         }
 
-        // Filter stats with minimum required data
-        // Keep it as a safeguard even if prefiltering is applied at calibration
+        // Filter stats with minimum required data.
+        // A log that parses but carries no usable load sample comes back with a null
+        // reqMedian and a null nPoints. With an explicit Ea, pass 1 never ran to
+        // pre-filter it, so it arrives raw here: drop it the way pass 1 drops it.
+        // Asserting here lost the whole folder over one unreadable log.
         val validStats = finalStats.filter { stat ->
-            stat.reqMedian!! > LOWER_REQ && stat.nPoints!! >= MIN_POINTS
+            (stat.reqMedian ?: LOWER_REQ) > LOWER_REQ && (stat.nPoints ?: 0) >= MIN_POINTS
+        }
+
+        if (validStats.size < finalStats.size) {
+            logger.d(
+                TAG,
+                "Pass 2: ${finalStats.size - validStats.size}/${finalStats.size} files " +
+                        "dropped (no usable load samples)"
+            )
         }
 
         logger.d(TAG, "Final: ${validStats.size}/${finalStats.size} stats valid")
