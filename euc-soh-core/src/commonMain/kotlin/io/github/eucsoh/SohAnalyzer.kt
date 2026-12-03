@@ -289,16 +289,58 @@ class SohAnalyzer(
             else -> csvPaths
         }
 
+        val finalStats = computeFileStats(
+            paths = finalPaths,
+            eaJPerMol = ea,
+            onProgress = onProgress
+        )
 
+        val result = analyzeStats(
+            rows = finalStats,
+            eaJPerMol = ea,
+            optimalFrac = optimalFrac,
+            autoCalibrated = eaJPerMol == null,
+            fileReports = fileReports.toList(),
+            macAddress = macAddress
+        )
+
+        onProgress?.invoke(finalPaths.size, finalPaths.size, DONE)
+
+        result
+    }
+
+    /**
+     * Parses [paths] into one [ReqStatsComputer.FileStats] per readable file, with no
+     * thresholds, no baseline and no alarms: the parse half of [analyzeFolderForReq]
+     * pass 2, lifted unchanged.
+     *
+     * This is the half a background worker runs on new files only, so a ride costs the
+     * CPU of its own file instead of the whole corpus. The scalars returned are pure
+     * functions of the file and of [eaJPerMol], so they can be cached and re-scored any
+     * number of times by [analyzeStats] without reading anything again.
+     *
+     * @param paths CSV file paths to parse.
+     * @param eaJPerMol Arrhenius Ea used to normalise Req to 25 °C. Pass the wheel's
+     *   frozen Ea; `null` leaves the values un-normalised, which is what pass 1 does
+     *   while it is still looking for an Ea.
+     * @param onProgress optional progress callback, reported with the ANALYZING phase.
+     * @return the parsed stats, in the order of [paths]; a file that throws is skipped.
+     * @throws RuntimeException if no file produced any stats.
+     */
+    suspend fun computeFileStats(
+        paths: List<String>,
+        eaJPerMol: Double? = null,
+        onProgress: ((current: Int, total: Int, phase: String) -> Unit)? = null
+    ): List<ReqStatsComputer.FileStats> {
         val finalStats =
-            finalPaths.mapIndexedNotNull { idx, path ->
-                onProgress?.invoke(idx, finalPaths.size, ANALYZING)
+            paths.mapIndexedNotNull { idx, path ->
+                onProgress?.invoke(idx, paths.size, ANALYZING)
                 try {
                     ReqStatsComputer.computeReqStatsForFile(
                         csvPath = path,
                         csvSource = csvSource,
                         mosfetParams = mosfetParams,
-                        eaJPerMol = ea,
+                        eaJPerMol = eaJPerMol,
                         logger = logger
                     )
                 } catch (e: Exception) {
@@ -307,30 +349,66 @@ class SohAnalyzer(
                 }
             }
 
-        logger.d(TAG, "Pass 2: ${finalStats.size}/${finalPaths.size} files processed")
+        logger.d(TAG, "Pass 2: ${finalStats.size}/${paths.size} files processed")
 
         if (finalStats.isEmpty()) {
-            throw RuntimeException("No exploitable logs in folder (0/${finalPaths.size} files readable)")
+            throw RuntimeException("No exploitable logs in folder (0/${paths.size} files readable)")
         }
 
+        return finalStats
+    }
+
+    /**
+     * Scores already-parsed [rows] and builds the same [AnalysisResult]
+     * [analyzeFolderForReq] does: the scoring half of pass 2, lifted unchanged.
+     *
+     * Pure arithmetic — no file is read, nothing is suspended, and the same [rows]
+     * always produce the same result. This is the half a background worker re-runs on
+     * every new ride against the scalars it already has cached.
+     *
+     * The plan sketches this as `analyzeStats(rows, band: FrozenBand)`. `FrozenBand` is
+     * story D1's type and does not exist yet; what this body actually consumes today is
+     * the calibrated Ea, the baseline fraction, the auto-calibrated flag, the pass-1
+     * file reports and the wheel MAC, so those are the parameters. When D1 lands, a
+     * frozen band folds in alongside [rows] without disturbing them.
+     *
+     * @param rows parsed stats to score, in any order — they are sorted by datetime here.
+     * @param eaJPerMol the Ea in force for [rows]; recorded on the result.
+     * @param optimalFrac fraction of best logs defining the Req band and the Gaussian
+     *   thresholds.
+     * @param autoCalibrated whether [eaJPerMol] was calibrated during this analysis
+     *   (true) or supplied by the caller (false — the only acceptable value on a
+     *   background path). Recorded on the stats as `arrhenius_auto_calibrated`.
+     * @param fileReports pass-1 accept/reject reports to carry onto the result.
+     * @param macAddress wheel MAC this analysis belongs to, carried onto the result.
+     * @throws RuntimeException if [rows] is empty, or nothing survives the validity filter.
+     */
+    fun analyzeStats(
+        rows: List<ReqStatsComputer.FileStats>,
+        eaJPerMol: Double,
+        optimalFrac: Double = 0.3,
+        autoCalibrated: Boolean = false,
+        fileReports: List<FileReport> = emptyList(),
+        macAddress: String? = null
+    ): AnalysisResult {
         // Filter stats with minimum required data.
         // A log that parses but carries no usable load sample comes back with a null
         // reqMedian and a null nPoints. With an explicit Ea, pass 1 never ran to
         // pre-filter it, so it arrives raw here: drop it the way pass 1 drops it.
         // Asserting here lost the whole folder over one unreadable log.
-        val validStats = finalStats.filter { stat ->
+        val validStats = rows.filter { stat ->
             (stat.reqMedian ?: LOWER_REQ) > LOWER_REQ && (stat.nPoints ?: 0) >= MIN_POINTS
         }
 
-        if (validStats.size < finalStats.size) {
+        if (validStats.size < rows.size) {
             logger.d(
                 TAG,
-                "Pass 2: ${finalStats.size - validStats.size}/${finalStats.size} files " +
+                "Pass 2: ${rows.size - validStats.size}/${rows.size} files " +
                         "dropped (no usable load samples)"
             )
         }
 
-        logger.d(TAG, "Final: ${validStats.size}/${finalStats.size} stats valid")
+        logger.d(TAG, "Final: ${validStats.size}/${rows.size} stats valid")
 
         if (validStats.isEmpty()) {
             throw RuntimeException("No valid logs after filtering (all logs have insufficient data points or invalid Req)")
@@ -376,9 +454,9 @@ class SohAnalyzer(
         dfStats = dfStats.addConstant(Constants.MetaColumns.NS_GLOBAL.csv_code, nsGlobal)
         dfStats = dfStats.addConstant(Constants.MetaColumns.V_NOMINAL.csv_code, vNominal)
         dfStats = dfStats.addConstant(Constants.MetaColumns.R_PACK_NOMINAL.csv_code, rPackNominal)
-        dfStats = dfStats.addConstant("arrhenius_ea_j_per_mol", ea)
-        dfStats = dfStats.addConstant("arrhenius_ea_kj_per_mol", ea / 1000.0)
-        dfStats = dfStats.addConstant("arrhenius_auto_calibrated", eaJPerMol == null)
+        dfStats = dfStats.addConstant("arrhenius_ea_j_per_mol", eaJPerMol)
+        dfStats = dfStats.addConstant("arrhenius_ea_kj_per_mol", eaJPerMol / 1000.0)
+        dfStats = dfStats.addConstant("arrhenius_auto_calibrated", autoCalibrated)
 
         // Compute thresholds
         val thresholds = GaussianAlarmDetector.computeThresholds(
@@ -472,21 +550,18 @@ class SohAnalyzer(
 
         val plotData = buildPlotData(dfStats, thresholds, cusumData, trendData, rPackNominal)
 
-        onProgress?.invoke(finalPaths.size, finalPaths.size, DONE)
-
-        AnalysisResult(
+        return AnalysisResult(
             stats = dfStats,
             alarms = allAlarms,
             thresholds = thresholds,
-            eaJPerMol = ea,
+            eaJPerMol = eaJPerMol,
             nsGlobal = nsGlobal,
             vNominal = vNominal,
             rPackNominal = rPackNominal,
             plotData = plotData,
-            fileReports = fileReports.toList(),
+            fileReports = fileReports,
             macAddress = macAddress
         )
-
     }
 
     private fun buildPlotData(
