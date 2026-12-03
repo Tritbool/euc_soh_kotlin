@@ -113,4 +113,152 @@
     <string name="mosfet_current_nparallel">Lygiagrečiai: %1$dP</string>
     <string name="analyzing_phase">Analizė</string>
     <string name="calibrating_phase">Kalibravimas</string>
+
+    <!-- Translations of the info screen, onboarding and import texts -->
+    <string name="analyze_button_mock">Analizuoti</string>
+    <string name="info_title">Apie EUC SoH</string>
+    <string name="offline_claim">Pirmiausia privatumas</string>
+    <string name="offline_claim_exlain">EUC SoH koncentruojasi ties statistikos skaičiavimu iš vietinės EUC žurnalų analizės. Viskas vyksta ir lieka jūsų įrenginyje.</string>
+    <string name="offline_claim_text" formatted="false">EUC SoH veikia 100% neprisijungęs</string>
+    <string name="offline_claim_b1">Jokio duomenų rinkimo</string>
+    <string name="offline_claim_b2">Jokių tinklo mainų</string>
+    <string name="offline_claim_b3">Jokios uždaro kodo programinės įrangos </string>
+    <string name="offline_claim_b4">Jokių trečiųjų šalių</string>
+    <string name="info_s1_title">Ką šis įrankis daro — ir ko nedaro</string>
+    <string name="info_s1_does">EUC SoH skaito „WheelLog“ arba „EUC World“ sukurtus CSV žurnalus ir seka, kaip jūsų akumuliatoriaus pakas elgiasi per tūkstančius kilometrų. Pagrindinis klausimas: ar pakui vis sunkiau praleisti srovę? Kaip sena AA baterija, kuri vis dar rodo 1,5 V, bet nebeuždega ryškios LED, senstantis EUC pakas praranda gebėjimą švariai atiduoti srovę — įtampa labiau krenta po apkrova, kyla karštis. EUC SoH matuoja šį poslinkį po kiekvieno važiavimo ir įspėja, kai jis viršija reikšmingas ribas.</string>
+    <string name="info_s1_does_not_title">Ko jis NEdaro:</string>
+    <string name="info_s1_limit1">Jis nenuspėja tikslios likusios tarnavimo trukmės.</string>
+    <string name="info_s1_limit2">Jis nepakeičia praktinių matavimų (osciloskopo, valdomo įkrovimo/iškrovimo ciklo ar BMS — akumuliatoriaus valdymo sistemos — diagnostikos įrankio).</string>
+    <string name="info_s1_limit3">Jis nealygina jūsų rato su kitų vairuotojų ratais — kiekvienas ratas yra savo paties atskaitos taškas.</string>
+    <string name="info_s1_limit4">Rodikliai yra santykiniai, o ne absoliutūs: aukštas R_eq nereiškia, kad akumuliatorius pats savaime yra blogas — tik tai, kad jis nutolo nuo savo ankstesnio bazinio lygio. Ir R_eq yra pakaitalas, o ne išmatuota varža: jis išvedamas iš to, kiek paketo įtampa įkrenta po apkrova, todėl skaitykite jį kaip indeksą, rodantį, kaip sunku priversti srovę tekėti per visą galios grandinę, o ne kaip omus, kuriuos galėtumėte patikrinti multimetru.</string>
+    <string name="info_s2_title">Kaip veikti pagal rezultatus</string>
+    <string name="info_s2_intro">Aliarmai lygina kiekvieną naują važiavimą to paties rato istorija. Programa apskaičiuoja vidurkį ir tipinį išsklaidymą iš visų ankstesnių važiavimų ir pažymi, kaip toli naujausios reikšmės yra nuo to bazinio lygio:</string>
+    <string name="info_s2_alarm_danger_label">Pavojus — aiškiai nenormalu</string>
+    <string name="info_s2_alarm_danger_desc">Reikšmė yra toli už šio rato įprastos ribos. Mažinkite agresyvų važiavimą (staigų pagreitį, važiavimą su tuščiu akumuliatoriumi), patikrinkite jungtis ir apsvarstykite profesionalią apžiūrą prieš tolimą kelionę.</string>
+    <string name="info_s2_alarm_orange_label">Įspėjimas — ankstyvas poslinkis</string>
+    <string name="info_s2_alarm_orange_desc">Reikšmė tolsta nuo savo bazinio lygio. Nieko skuba, tačiau verta stebėti. Tikrinkite dažniau.</string>
+    <string name="info_s2_alarm_green_label">Normalu — tikėtinoje riboje</string>
+    <string name="info_s2_alarm_green_desc">Rodikliai tikėtinoje šio rato istorijos riboje.</string>
+    <string name="info_s2_action">Kai suveikia pavojaus aliarmas ties R_eq arba R_batt: venkite važiavimo beveik tuščiu akumuliatoriumi, venkite ilgo sunkaus važiavimo (status kalnai, sunki našta). Naudokite tendencijos ir CUSUM grafikus (statistinis algoritmas, kuris pastebi, kai lėtas poslinkis tampa reikšmingas), kad rastumėte, kada pradėjo blogėti.</string>
+    <string name="info_s3_title">Iš kur programa žino, kaip atrodo „įprasta“ varža</string>
+    <string name="info_s3_intro">Kad žinotų, ar išmatuota varža kelia pavojų, programai reikia atskaitos: ką parodytų sveikas naujas to paties tipo pakas? Ji tai įvertina automatiškai iš maksimalios įtampos, matytos jūsų žurnaluose — nereikia rankiniu būdu įvesti elemento modelio. Aukštesnė paketo įtampa reiškia daugiau nuosekliai sujungtų elementų, o tai reiškia didesnę bendrą varžą.\n\nIš tos maksimalios įtampos programa išveda elementų, sujungtų nuosekliai, skaičių ir randa tipinę naujų elementų vidinę varžą tai chemijai (18650 arba 21700 formatas) iš viešų duomenų lapų.</string>
+    <string name="info_s3_formula">R_pack_nominal = S × r_cell / P\n\nkur S = elementų, sujungtų nuosekliai, skaičius, P = lygiagrečių šakų skaičius (nustatoma, numatyta 1)</string>
+    <string name="info_s3_detail">Ši atskaitos reikšmė veikia kaip absoliuti apsauginis tinklas: net jei jūsų ratas visada matavo aukštai (taigi statistinis bazinis lygis jau pastumtas), aliarmas suveikia, jei R_eq viršija nustatomo naujo paketo laukiamos reikšmės kartotinį (numatyta 1,8×). Tai pagauna ratus, kurie jau buvo pablogėję, kai pradėjote žurnalus.</string>
+    <string name="info_s3_example_title">Pavyzdys</string>
+    <string name="info_s3_example">100 V ratas paprastai turi 24S elementus. Kai r_cell = 80 mΩ (nauji 21700) ir P = 1: R_nominal = 24 × 0,080 / 1 = 1,92 Ω. Išmatuotas R_eq_median 3,5 Ω būtų ~1,8× nominalios reikšmės, todėl suveiktų absoliutus aliarmas.</string>
+    <string name="info_s3_note">P reikšmė nustatoma MOSFET konfigūracijos lange (laukas „N lygiagrečių elementų“). Ji neturi įtakos varžos skaičiavimui — tik R_nominal aliarmo ribai.</string>
+    <string name="info_s4_title">Pagrindiniai rodikliai ir kaip juos skaityti</string>
+    <string name="info_m1_name">R_eq_median (mΩ)</string>
+    <string name="info_m1_desc">Pagrindinis sveikatos skaičius — pakaitalo indeksas, o ne varža, kurią galėtumėte išmatuoti multimetru. Jis seka, kaip visa galios grandinė priešinasi srovės tekėjimui važiavimo metu — kaip trintis vamzdyje. Aukštesnė = daugiau varžos = daugiau įtampos prarandama po apkrova = mažesnė saugumo atsarga.\n\nSkaičiuojama kaip visų važiavimo didelio greičio ir didelės apkrovos imčių mediana.</string>
+    <string name="info_m1_interp">R_eq_median yra pagrindinis aliarmo paleidiklis. Jis pagauna blogėjimą nepriklausomai nuo kilmės — elementai, galios tranzistoriai (MOSFET) ar laidai — bet nepasako, kas gedą.\n\nNorint priskirti poslinkį: kylantis SAG ir R_batt rodo į elementus; kylantis temp_board_max esant stabiliam SAG rodo į MOSFET. Kiti rodikliai paaiškina tai, ką apibendrina R_eq_median.</string>
+    <string name="info_m2_name">R_batt_median_25C (mΩ)</string>
+    <string name="info_m2_desc">Tik elementų varža — atėmus galios tranzistorių (MOSFET) ir laidų įnašą. Termiškai koreguota iki 25°C, kad žiemos ir vasaros važiavimai būtų palyginami.\n\nPrieinama tik jei įvesti MOSFET parametrai nustatymuose. Be jų rodoma R_eq_median_25C — ji apima visą grandinę.</string>
+    <string name="info_m2_interp">Lėtas augimas per šimtus važiavimų = normalus elementų senėjimas. Staigus šuolis = galima elemento gedimas, bloga jungtis arba BMS (akumuliatoriaus valdymo sistemos) gedimas. Plokščia kol R_eq kyla = elementai tvarkingi, žiūrėkite į MOSFET ar laidus.</string>
+    <string name="info_m3_name">R_mosfet_hot (mΩ)</string>
+    <string name="info_m3_desc">Įvertinta galios tranzistorių (MOSFET) varža jų darbo temperatūroje. Skaičiuojama iš jūsų įvesto duomenų lapo įjungtos būsenos varžos, padaugintos iš to, kiek varža auga su karščiu. Tai fiksuotas modelis — jis neatsinaujina senstant tranzistoriams.</string>
+    <string name="info_m3_interp">Kadangi R_ds(on)_25°C modelyje yra fiksuota konstanta, R_mosfet_hot tiesiogiai neseka MOSFET senėjimo. Jis pagauna terminį svyravimą aplink tą fiksuotą bazinį lygį.\n\nTikras MOSFET blogėjimas (didesnė įjungtos būsenos varža dėl oksido dilbės, laidų nuovargio ir kt.) pasireikš kaip kylantis R_eq_median laikui bėgant — ne viename R_mosfet_hot.\n\nDiagnostinis MOSFET gedimo požymis: R_eq_median kyla + temp_board_max kyla esant palyginamoms galios sąlygoms + SAG lieka palyginti stabilus (elementai vis dar sveiki). Jei SAG ir R_batt taip pat kyla, blogėjimas platesnis.</string>
+    <string name="info_m4_name">sag_95p / sag_max (V)</string>
+    <string name="info_m4_desc">Kiek įtampos krenta esant didelei apkrovai. Lyg spustumėte standų vandens butelį: senstantis pakas turi dirbti sunkiau, kad priverstų tą pačią srovę, ir įtampa labiau subliūkšta. Matuojamas kaip skirtumas tarp ramybės įtampos ir tikrosios įtampos dideles paklausos akimirkomis.</string>
+    <string name="info_m4_interp">Didelis sag sumažina skirtumą tarp tikrosios įtampos ir programinės įrangos atjungimo ribos. Ypač pavojinga tuščiam akumuliatoriui arba šaltu oru — programinė įranga gali netikėtai nutraukti maitinimą staigiai spaudžiant.</string>
+    <string name="info_m5_name">v_min_strong (V)</string>
+    <string name="info_m5_desc">Žemiausia įtampa, iki kurios pakas nusileido dideles apkrovos akimirką. Kuo arčiau tai jūsų programinės įrangos atjungimo įtampos, tuo mažesnė jūsų atsarga prieš staigų maitinimo nutraukimą.</string>
+    <string name="info_m5_interp">Mažėjantis laikui bėgant = saugumo atsarga traukiasi. Reikšmė žemiau jūsų programinės įrangos atjungimo ribos reiškia, kad staigus maitinimo nutraukimas įmanomas staigiai spaudžiant.</string>
+    <string name="info_m6_name">temp_board_max (°C)</string>
+    <string name="info_m6_desc">Aukščiausia temperatūra, iki kurios įkaito valdiklio plokštė važiavimo metu. Naudojama kaip pakaitalas temperatūrai galios tranzistorių viduje — jie veikia karščiau nei plokštės paviršius, bet jų negalima tiesiogiai išmatuoti iš žurnalų.</string>
+    <string name="info_m6_interp">Augejanti tendencija esant panašiam važiavimo intensyvumui reiškia, kad karštis kaupiasi greičiau nei anksčiau — tai suprastėjusio šilumos laidumo požymis (išdžiuvusi termopasta, senstantys tranzistoriai). Aukštos nuolatinės temperatūros spartina gedimą.</string>
+    <string name="info_m7_name">i_95p / i_max (A)</string>
+    <string name="info_m7_desc">Kiek stipriai pakas elektros požiūriu vejamas. Aukšta srovė = didelis krūvis tiek elementams, tiek galios tranzistoriams.</string>
+    <string name="info_m7_interp">Aliarmai prie šių rodiklių rodo nepaprastai agresyvias važiavimo sesijas (didelis pagreitis, status reljefas). Aukštos srovės spartina tiek akumuliatoriaus, tiek MOSFET blogėjimą.</string>
+    <string name="info_footer">EUC SoH yra atviro kodo mokslinių tyrimų programinė įranga. Rezultatai yra tik orientaciniai. Visada pirmiausia rūpinkitės sauga ir dėl priežiūros sprendimų kreipkitės į kvalifikuotą technika.</string>
+    <string name="info_m8_name">I_phase2_Int (A²·s/km)</string>
+    <string name="info_m8_desc">Visos šiluminės apkrovos, per važiavimą praleistos per galios pakopą, matas. Padviginus srovę, šiluma padidėja keturgubai (srovės² efektas) — todėl trumpa agresyvi sesija gali nešti daugiau šilumos nei ilga rami. Normalizuota pagal kilometrus, kad važiavimai būtų sąžiningai palyginami.</string>
+    <string name="info_m8_interp">Kiekvienas taškas yra vienas važiavimas. Pikas reiškia, kad sesija buvo elektros požiūriu intensyvi. Brūkšninė linija (dešinė ašis) sukaupia bendrą šiluminę dozę nuo 1 važiavimo iki šiandien — naudokite ją bendrai rato apkrovų istorijai įvertinti.\n\nPrieinama tik tada, kai jūsų žurnalų programa įrašo fazinę srovę (EUC World arba WheelLog su įjungtu tuo stulpeliu).</string>
+    <string name="info_s5_title">Grafinių vaizdų skaitymas: pavyzdžiai</string>
+    <string name="info_graph_ok_title">Įprastas profilis — stabilus ratas</string>
+    <string name="info_graph_ok_desc">R_eq_median svyruoja apie plokščią bazinį lygį per tūkstančius kilometrų. Taškai lieka žalsvai oranžos juostos ribose be augejančios tendencijos. Štai taip atrodo sveikas, stabilus pakas.</string>
+    <string name="info_graph_ko_title">Nenormalus profilis — aiškus poslinkis</string>
+    <string name="info_graph_ko_desc">R_eq_median tolydžiai kyla nuo ~0,12 Ω iki daugiau nei 0,40 Ω per 27 000 km, kerta įspėjimo juostą ir galiausiai Pavojaus ribą. Paskutinės sesijos šauna staigiai. Tai greitėjantis blogėjimas — kilimo greitis yra tokia pat svarbi kaip ir absoliuti reikšmė.</string>
+    <string name="info_graph_legend_green">Žalia linija: −1σ juosta (žemiau vidurkio)</string>
+    <string name="info_graph_legend_orange">Oranžinė linija: +1σ riba (ankstyvas įspėjimas)</string>
+    <string name="info_graph_legend_red">Raudona brūkšninė linija: Pavojaus riba (µ + 2σ arba absoliuti)</string>
+    <string name="files_open_with">Atidaryti naudojant…</string>
+    <string name="darknessbot_toggle_label">Įtraukti DarknessBot failus (.dbb)</string>
+    <string name="darknessbot_warning_title">DarknessBot duomenys — ribotas tikslumas</string>
+    <string name="darknessbot_warning_body">DarknessBot neatskiria fazinės srovės nuo akumuliatoriaus srovės. Jei jūsų ratas teikia fazinę srovę (ypač Gotway/Begode), R_eq ir R_batt skaičiavimai bus fiziškai neteisingi.\n\nĮgalinkite tik tyrinėjimui — nenaudokite tikros akumuliatoriaus būklės diagnostikai.</string>
+    <string name="darknessbot_warning_confirm">Vis tiek įgalinti</string>
+    <string name="darknessbot_warning_cancel">Atšaukti</string>
+    <string name="import_archive_button">Importuoti archyvą</string>
+    <string name="import_confirm_title">Importuoti archyvą</string>
+    <string name="import_confirm_file">Failas: %1$s</string>
+    <string name="import_confirm_wheel_mac">Rato MAC: %1$s</string>
+    <string name="import_confirm_file_count">Failų archyve: %1$d</string>
+    <string name="import_confirm_no_manifest">Šiame archyve nėra galiojančio manifesto. Jis nebuvo sukurtas EUC SoH.</string>
+    <string name="import_confirm_warning">Importuokite tik EUC SoH sukurtus archyvus (failo vardo formatas: WheelName_SoH_YYYYMMDD_HHMMSS.zip). Prieš išskleidimą patikrinamas archyvo vientisumas.</string>
+    <string name="import_confirm_extract">Išskleisti</string>
+    <string name="import_reading_manifest">Skaitomas archyvas…</string>
+    <string name="import_success_title">Importavimas pavyko</string>
+    <string name="import_success_body">Importuotas ratas: %1$s</string>
+    <string name="import_error_title">Importavimas nepavyko</string>
+    <string name="import_error_manifest_missing">Šiame archyve nėra manifesto. Jis nebuvo sukurtas EUC SoH arba archyvas pažeistas.</string>
+    <string name="import_error_hmac_invalid">Archyvo parašas negalioja. Archyvas galėjo būti keistas ne EUC SoH aplinkoje.</string>
+    <string name="import_error_file_corrupted">Vienas ar daugiau failų archyve yra pažeisti. SHA-256 kontrolinė suma nesutampa.</string>
+    <string name="info_s6_title">Kaip skaičiuojami rodikliai</string>
+    <string name="info_s6_req_title">R_eq — ekvivalenčios apkrovos pakaitalas</string>
+    <string name="info_req_proxy_note">R_eq nėra varža, kurią galėtumėte išmatuoti multimetru. Jis išvedamas iš to, kiek paketo įtampa įkrenta, kai ratas traukia srovę, todėl jis sujungia elementus, galios tranzistorius, laidus ir jungtis į vieną skaičių — ir jis taip pat kinta su temperatūra, įkrovos būkle bei tuo, kaip stipriai važiavote. Straipsnis, kuriuo remiasi ši programa, vadina tai Equivalent Load Proxy (ELP) būtent dėl šios priežasties. Žiūrėkite į tai kaip į indeksą, kurį stebite prieš savo paties istoriją, o ne kaip į absoliučią varžą omais.</string>
+    <string name="info_s6_req_body">Omo dėsnis: įtampos kritimas = srovė × varža. Kai ratas traukia srovę, paketo įtampa įkrenta žemiau nei būtų ramybės būsenoje. Kuo didesnis įkritimas esant tai pačiai srovei, tuo didesnė varža.\n\nKiekvienam važiavimui programa pasirenka mėginius, kurių greitis &gt; 20 km/h ir reikšmingas srovės vartojimas:\n\nR_eq = (V_idle − V_measured) / |I_battery|\n\nV_idle yra vietinė ramybės įtampa (atkurta iš trumpų mažos srovės akimirkų važiavimo metu). R_eq_median yra visų mėginių reikšmių per važiavimą mediana.</string>
+    <string name="info_s6_vidle_title">V_idle — vietinė įtampa be apkrovos</string>
+    <string name="info_s6_vidle_body">Akumuliatoriaus ramybės įtampa keičiasi jam išsikraunant (įkrovos būklės efektas). Naudojant vieną įtampą iš važiavimo pradžios, ilgose sesijose atsirastų klaidų.\n\nPrograma randa trumpas akimirkas, kai srovė yra arti nulio (|I| &lt; 3 A bent 5 s, be staigių įtampos svyravimų), ir interpoliuoja per jas lygią kreivę. Tai suteikia vietinę ramybės įtampą kiekvienai važiavimo akimirkai ir natūraliai seka SoC be atskiro SoC matavimo.</string>
+    <string name="info_s6_mosfet_title">R_mosfet ir R_batt — varžos padalijimas</string>
+    <string name="info_s6_mosfet_body">R_eq_median skaičiuojamas visada. Paskui jis normalizuojamas iki 25°C pagal Arrhenius ir gaunamas reqMedian25C — tai termiškai koreguotas visos grandinės ekvivalenčios apkrovos pakaitalas (elementai + MOSFET + laidai).\n\nR_batt (akumuliatoriaus varža, atskirta nuo likusios) skaičiuojamas tik tada, kai sukonfigūruoti MOSFET parametrai:\nR_mosfet(T) = R_ds(on)_25°C × (1 + α × (T − 25)) + R_wiring\nR_batt = max(0, R_eq_median − R_mosfet(T_board))\nR_batt_median_25C = R_batt Arrhenius korekcija\n\nBe MOSFET konfigūracijos R_batt ir R_batt_median_25C nerodomi. Kodas nedaro prielaidos, kad R_eq ≈ R_batt — jis tiesiog neband jų atskirti.</string>
+    <string name="info_s6_arrhenius_title">Temperatūros korekcija iki 25°C</string>
+    <string name="info_s6_arrhenius_body">Šaltas akumuliatorius matuoja didesnę vidinę varžą nei šiltas — net idealias būklės. Kad važiavimai būtų palyginami per sezonus, R_batt koreguojamas iki 25°C atskaitos temperatūros.\n\nKorekcija naudoja Arrhenius lygtį (standartinį cheminį modelį, aprašantį, kaip greičiai — ir varža — kinta su temperatūra):\n\nR_25°C = R_measured / exp((Ea/R_gas) × (1/T_meas − 1/298.15))\n\nEa (aktyvacijos energija) pagal nutylėjimą yra 20 kJ/mol, tipiška Li-jon. Jei jūsų žurnalai apima bent 5 °C temperatūros pokytį, programa gali kalibruoti Ea automatiškai iš jūsų paties važiavimo istorijos.</string>
+    <string name="info_s6_i2int_title">I_phase2_Int — šiluminė dozė</string>
+    <string name="info_s6_i2int_body">Šis rodiklis integruoja fazinės srovės kvadratą pagal važiavimo laiką:\n\nI²_int = (∫ I_phase² dt) / T_ride\n\nIntegralas skaičiuojamas trapecijos taisykle, kai yra prieinami, naudojami tikrieji laiko žymenys, arba 0,1 s atsarginis žingsnis. Srovės pakėlimas kvadratu padaro jį proporcingą Džaulio šilumai — padviginus srovę, šiluma padidėja keturgubai. Normalizavimas pagal važiavimo laiką leidžia ilgas ramesnes ir trumpas agresyvesnes sesijas palyginti važiavimo lygmeniu.\n\nGrafikas rodo tiek dozę vienam važiavimui (kairė ašis), tiek kaupiamąją sumą nuo 1 važiavimo iki N (dešinė ašis, pilka brūkšninė linija).\n\nI_phase2_Int prieinamas tik tada, kai jūsų registratorius išsaugo fazinę srovę (EUC World arba WheelLog su įjungtu tuo stulpeliu).</string>
+    <string name="info_expand_label">Techninė informacija</string>
+    <string name="info_collapse_label">Slėpti informaciją</string>
+    <string name="info_s3_tech">R_pack_nominal = S × r_cell / P\n\nS = elementų, sujungtų nuosekliai, skaičius (išvestas iš maksimalios paketo įtampos)\nP = lygiagrečių elementų šakų skaičius (nustatoma, numatyta 1)\nr_cell = tipinė naujo elemento vidinė nuolatinės srovės varža nustatytai chemijai\n\nP reikšmė nustatoma MOSFET konfigūracijos lange. Ji neturi įtakos varžos skaičiavimui — tik R_nominal aliarmo ribos daugikliui.</string>
+    <string name="info_m3_tech">R_mosfet_hot = R_ds(on)_25°C × (1 + α × (T_board − 25)) + R_wiring\n\nR_ds(on)_25°C = įjungtos būsenos varža iš MOSFET duomenų lapo (įvedama nustatymuose)\nα = tiesinis terminis koeficientas (numatyta 0,007 /°C silicio MOSFET)\nR_wiring = laidų varžos įvertis (nustatoma)\n\nKadangi R_ds(on)_25°C yra konstanta, R_mosfet_hot neseka tranzistorių senėjimo. Tikras blogėjimas pasireiškia kaip kylantis R_eq_median, kol R_mosfet_hot lieka plokščias.</string>
+    <string name="info_s6_mosfet_tech">R_eq_median skaičiuojamas visada. Jis normalizuojamas iki 25°C pagal Arrhenius ir gaunamas R_eq_median_25C.\n\nKai MOSFET parametrai sukonfigūruoti:\n  R_mosfet(T) = R_ds(on)_25°C × (1 + α × (T − 25)) + R_wiring\n  R_batt = max(0, R_eq_median − R_mosfet(T_board))\n  R_batt_median_25C = R_batt Arrhenius korekcija\n\nBe MOSFET konfigūracijos R_batt ir R_batt_median_25C neskaičiuojami — kodas nedaro prielaidos, kad R_eq ≈ R_batt.</string>
+    <string name="info_s6_i2int_tech">I²_int = (∫ I_phase² dt) / T_ride\n\nIntegralas skaičiuojamas trapecijos taisykle, kai yra prieinami, naudojami tikrieji laiko žymenys, arba 0,1 s atsarginis žingsnis. Srovės pakėlimas kvadratu padaro rodiklį proporcingą Džaulio šilumai (P = R·I²). Normalizavimas pagal važiavimo laiką leidžia ilgas ramesnes keliones palyginti su trumpomis agresyvesnėmis važiavimo lygmeniu.\n\nGrafikas rodo tiek dozę vienam važiavimui (kairė ašis), tiek kaupiamąją sumą nuo 1 važiavimo iki N (dešinė ašis, pilka brūkšninė linija).</string>
+    <string name="import_warn_title">Importuoti EUC SoH archyvą</string>
+    <string name="import_warn_body">Galima importuoti tik EUC SoH eksportuotus archyvus. Prieš išskleidimą archyvas bus patikrintas — bet kuris archyvas, nepraėjęs patikrinimo, bus atmestas.</string>
+    <string name="import_warn_filename_example">WheelName_SoH_YYYYMMDD_HHMMSS.zip</string>
+    <string name="import_warn_continue">Pasirinkti archyvą</string>
+    <string name="import_extracting_title">Išskleidžiamas archyvas…</string>
+    <string name="onboarding_next">Toliau</string>
+    <string name="onboarding_prev">Atgal</string>
+    <string name="onboarding_finish">Užbaigti</string>
+    <string name="onboarding_skip">Praleisti</string>
+    <string name="onboarding_welcome_title">Sveiki atvykę į EUC SoH Analyzer</string>
+    <string name="onboarding_welcome_body">Ši programa analizuoja jūsų EUC važiavimo žurnalus ir stebi akumuliatoriaus bei galios elektronikos būklę laikui bėgant.\nApsimeskime greitą pagrindinių funkcijų apžvalgą.</string>
+    <string name="onboarding_scan_title">Nuskaitykite savo žurnalus</string>
+    <string name="onboarding_scan_body">Palieskite Atnaujinti, kad programa surastų WheelLog, EUC World ir DarknessBot žurnalų failus įrenginyje.\nAptikti ratai atsiras žemiau esančiame sąraše.</string>
+    <string name="onboarding_info_title">Perskaitykite informacinę skiltį</string>
+    <string name="onboarding_info_body">Perskaitykite informacinę skiltį, kad suprastumėte, kaip programa veikia ir ką ji iš tikrųjų skaičiuoja.</string>
+    <string name="onboarding_darknessbot_title">DarknessBot jungiklis</string>
+    <string name="onboarding_darknessbot_body">Įgalinkite šį jungiklį, kad DarknessBot failai (.dbb) būtų įtraukti į analizę.\nPastaba: DarknessBot duomenų tikslumas kai kuriems ratų prekės ženklams yra ribotas.</string>
+    <string name="onboarding_import_title">Importuoti EUC SoH archyvą</string>
+    <string name="onboarding_import_body">Pasirinkite EUC SoH archyvą, kad importuotumėte duomenis į telefoną ir prijungtumėte rato istoriją prie analizės</string>
+    <string name="onboarding_analyze_title">Analizuoti ratą</string>
+    <string name="onboarding_analyze_body">Pasirinkite ratą iš sąrašo, tada palieskite mygtuką Analizuoti, kad prasidėtų SoH analizė. Rezultatai atsiras, kai apdorojimas bus baigtas.</string>
+    <string name="onboarding_export_title">Eksportuokite rezultatus</string>
+    <string name="onboarding_export_body">Po analizės galite eksportuoti rezultatus kaip PDF, CSV arba pilną ZIP archyvą iš rezultatų ekrano.</string>
+    <string name="onboarding_results_welcome_title">Rezultatų apžvalga</string>
+    <string name="onboarding_results_welcome_body">Šiame ekrane rodomi pasirinkto rato SoH rodikliai.\nGalite peržiūrėti išsamius duomenis, grafikus ir eksportuoti ataskaitas.</string>
+    <string name="onboarding_results_files_title">Failų informacija</string>
+    <string name="onboarding_results_files_body">Palieskite failų mygtuką, kad pamatytumėte analizei naudotus arba atmestus žurnalų failus.</string>
+    <string name="onboarding_results_charts_title">Grafikai</string>
+    <string name="onboarding_results_charts_body">Palieskite mygtuką Grafikai, kad pamatytumėte Gauso, Tendencijos, CUSUM ir Lūžio taško grafikus jūsų rato rodikliams.</string>
+    <string name="onboarding_results_export_pdf_title">Eksportuoti PDF</string>
+    <string name="onboarding_results_export_pdf_body">Palieskite PDF piktogramą, kad eksportuotumėte PDF su išsamiomis analizės rezultatomis, įskaitant duomenis ir visus grafiku paveikslėlius.</string>
+    <string name="onboarding_results_export_csv_title">Eksportuoti CSV</string>
+    <string name="onboarding_results_export_csv_body">Palieskite CSV piktogramą, kad eksportuotumėte CSV su analizos santrauka.</string>
+    <string name="onboarding_results_export_archive_title">Eksportuoti archyvą</string>
+    <string name="onboarding_results_export_archive_body">Palieskite archyvo piktogramą, kad eksportuotumėte ZIP su PDF ataskaita, CSV duomenimis ir visais grafiku paveikslėliais.</string>
+    <string name="onboarding_results_export_share_title">Bendrinti rezultatus</string>
+    <string name="onboarding_results_export_share_body">Sukūrę failą (csv, pdf arba zip), galite juo pasidalinti mygtuku Bendrinti. Mygtukas Bendrinti dalijasi tik paskutiniu sukurtu failu</string>
+    <string name="onboarding_help_cd">Rodyti pasitikimo gidą</string>
+    <string name="import_error_unsupported_version">Šį archyvą sukūrė naujesnė programėlės versija. Atnaujinkite EUC SoH, kad jį atidarytumėte.</string>
+    <string name="import_error_unexpected_entry">Archyve yra failas, kurio jo manifestas nenurodo. Gali būti, kad jis buvo suklastotas.</string>
+    <string name="unknown_wheel">nežinomas ratas</string>
 </resources>

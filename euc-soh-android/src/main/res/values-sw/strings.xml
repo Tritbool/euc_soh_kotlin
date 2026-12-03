@@ -113,4 +113,152 @@
     <string name="mosfet_current_nparallel">Sambamba: %1$dP</string>
     <string name="analyzing_phase">Inachambua</string>
     <string name="calibrating_phase">Inakalibisha</string>
+
+    <!-- Translations of the info screen, onboarding and import texts -->
+    <string name="analyze_button_mock">Chambua</string>
+    <string name="info_title">Kuhusu EUC SoH</string>
+    <string name="offline_claim">Faragha kwanza</string>
+    <string name="offline_claim_exlain">EUC SoH inalenga kukokotoa takwimu kutoka kusoma kumbukumbu za EUC kwenye kifaa chako. Kila kitu hufanyika na kubaki kwenye kifaa chako.</string>
+    <string name="offline_claim_text" formatted="false">EUC SoH hufanya kazi 100% bila mtandao</string>
+    <string name="offline_claim_b1">Hakuna ukusanyaji wa data</string>
+    <string name="offline_claim_b2">Hakuna mabadilishano ya mtandao</string>
+    <string name="offline_claim_b3">Hakuna programu za chanzo zilizofungwa </string>
+    <string name="offline_claim_b4">Hakuna wahusika wengine</string>
+    <string name="info_s1_title">Kile kifaa hiki hufanya — na kile hakisifanyi</string>
+    <string name="info_s1_does">EUC SoH husoma faili za CSV za kumbukumbu zilizotengenezwa na WheelLog au EUC World na hufuatilia jinsi pakiti ya betri yako inavyojitenda katika maelfu ya kilomita. Swali kuu: je, pakiti inakuwa na ugumu zaidi wa kupitisha mkondo? Sawasawa na betri ya zamani ya AA ambayo bado inaonyesha 1,5 V lakini haiwezi tena kuwasha taa kali ya LED, pakiti ya zamani ya EUC inapoteza uwezo wa kutoa mkondo kwa usafi — voltage inashuka zaidi chini ya mzigo, joto linaongezeka. EUC SoH hupima mkengeuko huu baada ya kila safari na kukutahadharisha unapovuka mipaka yenye maana.</string>
+    <string name="info_s1_does_not_title">Kile hakisifanyi:</string>
+    <string name="info_s1_limit1">Hakitabiri maisha yaliyobaki kwa usahihi.</string>
+    <string name="info_s1_limit2">Hakibadilishi majaribio halisi (osiloskopi, mizunguko iliyodhibitiwa ya kuchaji/kutachia, au kifaa cha uchunguzi cha BMS — mfumo wa kusimamia betri).</string>
+    <string name="info_s1_limit3">Hakilinganishi gurudumu lako na magurudumu ya waendeshaji wengine — kila gurudumu ni kipimo chake chenyewe.</string>
+    <string name="info_s1_limit4">Vipimo ni vya uwiano, si vya kamili: R_eq kubwa haimaanishi betri ni mbaya yenyewe — ni kwamba imeondoka kwenye mstari wake wa awali wa msingi. Na R_eq ni thamani ya mbadala, si upinzani uliopimwa: inatokana na kiasi ambacho voltage ya pakiti inashuka chini ya mzigo, kwa hivyo isome kama kielelezo cha jinsi ya kupambana kusukuma mkondo kupitia saketi yote ya nguvu, si kama ohm ambazo ungeoweza kuzipima na multimita.</string>
+    <string name="info_s2_title">Jinsi ya kuchukua hatua kwa matokeo</string>
+    <string name="info_s2_intro">Sauti hulinganisha kila safari mpya na historia ya gurudumu lile lile. Programu hukokotoa wastani na mtawanyiko wa kawaida kutoka safari zote za awali na huashiria jinsi thamani za hivi karibuni zilivyo mbali na mstari huo wa msingi:</string>
+    <string name="info_s2_alarm_danger_label">Hatari — si ya kawaida wazi</string>
+    <string name="info_s2_alarm_danger_desc">Thamani iko mbali sana nje ya kiwango cha kawaida cha gurudumu hili. Punguza uendeshaji wa kibinyamazisho (kuongeza kasi ghafla, kuendesha kwa betri tupu), angalia viunganishi vyako na fikiria ukaguzi wa mtaalam kabla ya safari ndefu.</string>
+    <string name="info_s2_alarm_orange_label">Onyo — mkengeuko wa mapema</string>
+    <string name="info_s2_alarm_orange_desc">Thamani inaondoka kwenye mstari wake wa msingi. Hakuna haraka, lakini inafaa kuifuatilia. Angalia mara kwa mara.</string>
+    <string name="info_s2_alarm_green_label">Kawaida — ndani ya kiwango kinachotarajiwa</string>
+    <string name="info_s2_alarm_green_desc">Vipimo viko ndani ya kiwango kinachotarajiwa cha historia ya gurudumu hili.</string>
+    <string name="info_s2_action">Sauti ya hatari inapotokea kwenye R_eq au R_batt: epuka kuendesha kwa betri karibu tupu, epuka uendeshaji mkali wa kudumu (mapanda makali, mzigo mzito). Tumia chati za mwelekeo na CUSUM (albiremu ya takwimu inayogundua mkengeuko wa polepole unapokuwa muhimu) kupata wakati mbaya ulipoanza.</string>
+    <string name="info_s3_title">Jinsi programu inavyojua upinzani wa „kawaida“ unaonekanavyo</string>
+    <string name="info_s3_intro">Ili kujua kama upinzani uliopimwa ni wa wasiwasi, programu inahitaji rejea: pakiti mpya nzima ya aina ile ingepima nini? Inakadiria hili kiotomatiki kutoka voltage ya juu zaidi iliyoonekana kwenye kumbukumbu zako — huhitaji kuweka mfano wa seli kwa mkono. Voltage ya juu ya pakiti ina maanda seli nyingi zilizounganishwa mfululizo, na hivyo maanda upinzani mkubwa wa jumla.\n\nKutoka voltage hiyo ya juu, programu inatoa idadi ya seli zilizounganishwa mfululizo na hutafuta upinzani wa ndani wa kawaida wa seli mpya kwa kemia hiyo (muundo wa 18650 au 21700) kutoka kwa majarida ya data ya umma.</string>
+    <string name="info_s3_formula">R_pack_nominal = S × r_cell / P\n\napo S = idadi ya seli zilizounganishwa mfululizo, P = idadi ya matawi sambamba (inaweza kubadilishwa, chaguo-msingi 1)</string>
+    <string name="info_s3_detail">Thamani hii ya rejea hufanya kazi kama wavu wa usalama wa kamili: hata kama gurudumu lako limepima juu daima (yaani mstari wa msingi wa takwimu tayari umesogea), sauti itatokea ikiwa R_eq itavuka mara nyingi ya thamani inayotarajiwa ya pakiti mpya inayoweza kubadilishwa (chaguo-msingi 1,8×). Hii hushika magurudumu ambayo tayari yalikuwa yameharibika ulipoanza kurekodi.</string>
+    <string name="info_s3_example_title">Mfano</string>
+    <string name="info_s3_example">Gurudumu la 100 V kwa kawaida lina seli 24S. Wakati r_cell = 80 mΩ (21700 mpya) na P = 1: R_nominal = 24 × 0,080 / 1 = 1,92 Ω. R_eq_median iliyopimwa ya 3,5 Ω ingekuwa ~1,8× ya thamani ya jina, ambayo ingesababisha tahadhari ya kamili.</string>
+    <string name="info_s3_note">Thamani ya P huwekwa kwenye kisanduku cha usanidi wa MOSFET (sehemu ya „seli N sambamba“). Haiathiri ukokotoaji wa upinzani — ni mara nyingi ya kizingiti cha tahadhari ya R_nominal pekee.</string>
+    <string name="info_s4_title">Vipimo muhimu na jinsi ya kuvisoma</string>
+    <string name="info_m1_name">R_eq_median (mΩ)</string>
+    <string name="info_m1_desc">Nambari kuu ya afya — kielelezo cha mbadala, si upinzani ambao ungeoweza kupima na multimita. Hufuatilia jinsi saketi yote ya nguvu inavyopinga mtiririko wa mkondo wakati wa safari — kama msuguano kwenye bomba. Kubwa zaidi = upinzani zaidi = voltage nyingi zilizopotea chini ya mzigo = nafasi ndogo ya usalama.\n\nHukokotolewa kama wastani wa sampuli zote za haraka na zenye mzigo wakati wa safari.</string>
+    <string name="info_m1_interp">R_eq_median ndiye kizusho kikuu cha sauti. Hushika mbaya bila kujali chanzo — seli, transistori za nguvu (MOSFET) au waya — lakini hakukuambia kinachoshindikana.\n\nIli kubaini chanzo cha mkengeuko: SAG na R_batt zinazopanda zinaashiria seli; temp_board_max inayopanda wakati SAG imetulia inaashiria MOSFET. Vipimo vingine vinaeleza kinachojumuishwa na R_eq_median.</string>
+    <string name="info_m2_name">R_batt_median_25C (mΩ)</string>
+    <string name="info_m2_desc">Upinzani wa seli pekee — kwa kutoa mchango wa transistori za nguvu (MOSFET) na waya. Imerekebishwa kithemeli hadi 25°C ili safari za baridi na joto zilinganishwe.\n\nInapatikana tu ikiwa uliweka vigezo vya MOSFET kwenye mipangilio. Bila hivyo R_eq_median_25C huonyeshwa — inayojumuisha saketi nzima.</string>
+    <string name="info_m2_interp">Ukuaji wa polepole katika mamia ya safari = uchachushaji wa kawaida wa seli. Kuruka ghafla = seli inayoweza kuwa mbovu, kiunganishi kibovu au hitilafu ya BMS (mfumo wa kusimamia betri). Imetulia wakati R_eq inapanda = seli ziko sawa, angalia MOSFET au waya.</string>
+    <string name="info_m3_name">R_mosfet_hot (mΩ)</string>
+    <string name="info_m3_desc">Upinzani uliokadiriwa wa transistori za nguvu (MOSFET) kwenye joto lao la kazi. Hukokotolewa kutoka upinzani wa kuwasha kwenye jarida la data ulilouweka, ikilinganishwa na jinsi upinzani unavyoongezeka na joto. Hii ni mfano ulioshikiliwa — haisasishwi transistori zinapochachuka.</string>
+    <string name="info_m3_interp">Kwa sababu R_ds(on)_25°C ni konstanti iliyoshikiliwa kwenye mfano, R_mosfet_hot haifuatilii uchachushaji wa MOSFET moja kwa moja. Kinachoshikwa ni mabadiliko ya joto kuzunguka mstari huo wa msingi ulioshikiliwa.\n\nMbaya halisi ya MOSFET (upinzani mkubwa wa kuwasha kwa sababu ya msuguano wa oksidi, uchovu wa viungo n.k.) itaonekana kama R_eq_median inayopanda kwa muda — si kwenye R_mosfet_hot yenyewe.\n\nKifaa cha uchunguzi cha hitilafu ya MOSFET ni: R_eq_median inapanda + temp_board_max inapanda kwa hali zinazolinganishwa za nguvu + SAG inabaki imetulia kwa kiasi (seli bado ni nzima). Ikiwa SAG na R_batt pia zinapanda, mbaya ni pana zaidi.</string>
+    <string name="info_m4_name">sag_95p / sag_max (V)</string>
+    <string name="info_m4_desc">Kiasi ambacho voltage inashuka chini ya mzigo mkubwa. Kama kubonyeza chupa ngumu ya maji: pakiti ya zamani lazima ifanye kazi zaidi kusukuma mkondo ule ule, na voltage inaporomoka zaidi. Hupimwa kama tofauti kati ya voltage ya utulivu na voltage halisi wakati wa wakati wa mahitaji makubwa.</string>
+    <string name="info_m4_interp">Sag kubwa hupunguza nafasi kati ya voltage halisi na kizingiti cha kuzima cha firmware. Hatari hasa kwa betri ndogo au hali ya baridi — firmware inaweza ghafla kukata nguvu wakati wa kuongeza kasi ghafla.</string>
+    <string name="info_m5_name">v_min_strong (V)</string>
+    <string name="info_m5_desc">Voltage ya chini zaidi ambayo pakiti ilifikia wakati wa wakati wa mzigo mkubwa. Kadiri thamani hii inavyokaribia voltage ya kuzima ya firmware yako, ndivyo nafasi yako ya usalama inavyokuwa ndogo kabla ya kukatika kwa ghafla kwa nguvu.</string>
+    <string name="info_m5_interp">Kushuka kwa muda = nafasi ya usalama inapungua. Thamani chini ya kizingiti cha kuzima cha firmware yako inamaanisha kukatika kwa ghafla kwa nguvu kunawezekana wakati wa kuongeza kasi ghafla.</string>
+    <string name="info_m6_name">temp_board_max (°C)</string>
+    <string name="info_m6_desc">Joto la juu zaidi ambalo bodi ya kidhibiti ilifikia wakati wa safari. Hutumika kama thamani ya mbadala ya joto ndani ya transistori za nguvu, ambazo hufanya kazi moto kuliko uso wa bodi, lakini haziwezi kupimwa moja kwa moja kutoka kumbukumbu.</string>
+    <string name="info_m6_interp">Mwelekeo wa kupanda kwa ukali sawa wa uendeshaji unamaanisha joto linakusanyika haraka kuliko zamani — ishara ya uapitishaji wa joto ulioharibika (pasta ya joto iliyokaushwa, transistori za zamani). Joto la juu la kudumu huharakisha kushindikana.</string>
+    <string name="info_m7_name">i_95p / i_max (A)</string>
+    <string name="info_m7_desc">Jinsi pakiti inavyozeshwa kwa umeme. Mkondo mkubwa = msongo mkubwa kwenye seli na kwenye transistori za nguvu.</string>
+    <string name="info_m7_interp">Sauti kwenye vipimo hii huonyesha vikao vya uendeshaji vya kibinyamazisho visivyo vya kawaida (kuongeza kasi kubwa, ardhi mikali). Mikondo mikubwa huharakisha mbaya ya betri na ya MOSFET.</string>
+    <string name="info_footer">EUC SoH ni programu huria ya utafutaji. Matokeo ni ya mwongozo tu. Weka usalama kwanza daima na ushauriane na mtaalamu aliyefaa kwa maamuzi ya matengenezo.</string>
+    <string name="info_m8_name">I_phase2_Int (A²·s/km)</string>
+    <string name="info_m8_desc">Kipimo cha mzigo wote wa joto uliopita kupitia ngazi ya nguvu wakati wa safari. Kukuza mkondo mara mbili huongeza joto mara nne (athari ya mkondo²) — kwa hivyo kipato kifupi cha kibinyamazisho kinaweza kubeba uzito zaidi wa joto kuliko kirefu kitulivu. Kimekawaida kwa kilomita ili kulinganisha safari kwa haki.</string>
+    <string name="info_m8_interp">Kila nukta ni safari moja. Kilele kinaamaanisha kipato kilikuwa cha nguvu kwa umeme. Mstari uliovunjika (mhimili wa kulia) hujumlisha dozi ya jumla ya joto kutoka safari ya 1 hadi leo — uitumie kukadiria historia ya jumla ya msongo wa gurudumu lako.\n\nInapatikana tu wakati programu yako ya kurekodi inarekodi mkondo wa awamu (EUC World au WheelLog na safu hiyo imewashwa).</string>
+    <string name="info_s5_title">Kusoma chati: mifano</string>
+    <string name="info_graph_ok_title">Muundo wa kawaida — gurudumu lililotulia</string>
+    <string name="info_graph_ok_desc">R_eq_median inayunguruma kuzunguka mstari wa msingi uliotulia katika maelfu ya kilomita. Nukta hubaki ndani ya ukanda wa kijani-na-chungwa bila mwelekeo wa kupanda. Hivyo ndivyo pakiti nzima na iliyotulia inavyoonekana.</string>
+    <string name="info_graph_ko_title">Muundo usio wa kawaida — mkengeuko wazi</string>
+    <string name="info_graph_ko_desc">R_eq_median inakua kwa usawa kutoka ~0,12 Ω hadi zaidi ya 0,40 Ω katika 27 000 km, inapita ukanda wa onyo na hatimaye kizingiti cha Hatari. Vikao vya mwisho vinapanda juu kwa kasi. Hii ni mbaya inayoharakisha — kasi ya ukuaji ina uzito sawa na thamani ya kamili.</string>
+    <string name="info_graph_legend_green">Mstari wa kijani: ukanda wa −1σ (chini ya wastani)</string>
+    <string name="info_graph_legend_orange">Mstari wa chungwa: kizingiti cha +1σ (onyo la mapema)</string>
+    <string name="info_graph_legend_red">Mstari mwekundu uliovunjika: kizingiti cha Hatari (µ + 2σ au kamili)</string>
+    <string name="files_open_with">Fungua na…</string>
+    <string name="darknessbot_toggle_label">Jumuisha faili za DarknessBot (.dbb)</string>
+    <string name="darknessbot_warning_title">Data ya DarknessBot — usahihi uliopunguzwa</string>
+    <string name="darknessbot_warning_body">DarknessBot haitofautishi mkondo wa awamu na mkondo wa betri. Ikiwa gurudumu lako linatoa mkondo wa awamu (hasa Gotway/Begode), mikokotoo ya R_eq na R_batt itakuwa potofu kifizikia.\n\nIwashe kwa uchunguzi tu — usitumie kuchunguza afya halisi ya betri.</string>
+    <string name="darknessbot_warning_confirm">Washa hata hivyo</string>
+    <string name="darknessbot_warning_cancel">Ghairi</string>
+    <string name="import_archive_button">Ingiza kumbukumbu</string>
+    <string name="import_confirm_title">Ingiza kumbukumbu</string>
+    <string name="import_confirm_file">Faili: %1$s</string>
+    <string name="import_confirm_wheel_mac">MAC ya gurudumu: %1$s</string>
+    <string name="import_confirm_file_count">Faili kwenye kumbukumbu: %1$d</string>
+    <string name="import_confirm_no_manifest">Kumbukumbu hii haina orodha halali. Haijatengenezwa na EUC SoH.</string>
+    <string name="import_confirm_warning">Ingiza tu kumbukumbu zilizotengenezwa na EUC SoH (muundo wa jina la faili: WheelName_SoH_YYYYMMDD_HHMMSS.zip). Ukamili wa kumbukumbu utathibitishwa kabla ya kufunguliwa.</string>
+    <string name="import_confirm_extract">Fungua</string>
+    <string name="import_reading_manifest">Kusoma kumbukumbu…</string>
+    <string name="import_success_title">Uingizaji umefanikiwa</string>
+    <string name="import_success_body">Gurudumu lililoingizwa: %1$s</string>
+    <string name="import_error_title">Hitilafu ya uingizaji</string>
+    <string name="import_error_manifest_missing">Kumbukumbu hii haina orodha. Haijatengenezwa na EUC SoH au kumbukumbu imeharibika.</string>
+    <string name="import_error_hmac_invalid">Saini ya kumbukumbu si halali. Kumbukumbu inaweza kuwa ilibadilishwa nje ya EUC SoH.</string>
+    <string name="import_error_file_corrupted">Faili moja au zaidi kwenye kumbukumbu zimeharibika. Jumla ya angalia ya SHA-256 hailingani.</string>
+    <string name="info_s6_title">Jinsi vipimo hukokotolewa</string>
+    <string name="info_s6_req_title">R_eq — thamani ya mbadala ya mzigo sawa</string>
+    <string name="info_req_proxy_note">R_eq si upinzani ambao ungeoweza kupima na multimita. Inatokana na kiasi ambacho voltage ya pakiti inashuka wakati gurudumu linavuta mkondo, kwa hivyo huunganisha seli, transistori za nguvu, waya na viunganishi katika nambari moja — na pia husogea na joto, hali ya chaji na jinsi ulivyokuwa ukiongeza kasi kwa nguvu. Taaluma ambayo programu hii inategemea inaitwa Equivalent Load Proxy (ELP) kwa sababu hasa hii. Ichukulie kama kielelezo unachofuatilia dhidi ya historia yako mwenyewe, si kama upinzani wa kamili katika ohm.</string>
+    <string name="info_s6_req_body">Sheria ya Ohm: kuanguka kwa voltage = mkondo × upinzani. Gurudumu linapovuta mkondo, voltage ya pakiti inashuka chini ya ingekuwa katika utulivu. Kuanguka kubwa zaidi kwa mkondo ule ule, upinzani mkubwa zaidi.\n\nKwa kila safari, programu huchagua sampuli kasi &gt; 20 km/ saa na uvutaji mkondo wa maana:\n\nR_eq = (V_idle − V_measured) / |I_battery|\n\nV_idle ni voltage ya ndani ya utulivu (imejengwa upya kutoka sekunde fupi za mkondo mdogo wakati wa safari). R_eq_median ni wastani wa thamani zote kwa sampuli kupitia safari.</string>
+    <string name="info_s6_vidle_title">V_idle — voltage ya ndani isiyo na mzigo</string>
+    <string name="info_s6_vidle_body">Voltage ya utulivu ya betri hubadilika inapotachia (athari ya hali ya chaji). Kutumia voltage moja kutoka mwanzo wa safari kungeleta makosa katika vikao virefu.\n\nProgramu hupata sekunde fupi ambapo mkondo uko karibu na sifuri (|I| &lt; 3 A kwa angalau sekunde 5, bila mabadiliko ya ghafla ya voltage) na huunganisha mkondo laini kupitia hizo. Hii hutoa voltage ya ndani ya utulivu kwa kila wakati wa safari, ikifuatilia SoC kwa asili bila kupima SoC kwa wazi.</string>
+    <string name="info_s6_mosfet_title">R_mosfet na R_batt — kutenganisha upinzani</string>
+    <string name="info_s6_mosfet_body">R_eq_median hukokotolewa daima. Kisha hukawaidishwa hadi 25°C kupitia Arrhenius, ikitoa reqMedian25C — thamani ya mbadala ya mzigo sawa iliyorekebishwa kithemeli ya saketi nzima (seli + MOSFET + waya).\n\nR_batt (upinzani wa betri, umetenganishwa na uliobaki) hukokotolewa tu wakati vigezo vya MOSFET vimeusanidiwa:\nR_mosfet(T) = R_ds(on)_25°C × (1 + α × (T − 25)) + R_wiring\nR_batt = max(0, R_eq_median − R_mosfet(T_board))\nR_batt_median_25C = urekebishaji wa Arrhenius kwa R_batt\n\nBila usanidi wa MOSFET, R_batt na R_batt_median_25C hazioneshwi. Msimbo huchukulia R_eq ≈ R_batt — haujaribu kutenganisha tu.</string>
+    <string name="info_s6_arrhenius_title">Urekebishaji wa joto hadi 25°C</string>
+    <string name="info_s6_arrhenius_body">Betri ya baridi hupima upinzani mkubwa wa ndani kuliko ya joto — hata katika hali kamili. Ili safari zilinganishwe katika misimu, R_batt hurekebishwa hadi joto la rejea la 25°C.\n\nUrekebishaji hutumia mlingano wa Arrhenius (mfano wa kawaida wa kemia wa jinsi kasi — na upinzani — zinavyobadilika na joto):\n\nR_25°C = R_measured / exp((Ea/R_gas) × (1/T_meas − 1/298.15))\n\nEa (nishati ya uanzishaji) ni chaguo-msingi 20 kJ/mol, ya kawaida kwa Li-ion. Ikiwa kumbukumbu zako zinashughulikia angalau mabadiliko ya joto ya 5 °C, programu inaweza kukalibiri Ea kiotomatiki kutoka historia yako mwenyewe ya safari.</string>
+    <string name="info_s6_i2int_title">I_phase2_Int — dozi ya joto</string>
+    <string name="info_s6_i2int_body">Kipimo hiki huunganisha mraba wa mkondo wa awamu juu ya muda wa safari:\n\nI²_int = (∫ I_phase² dt) / T_ride\n\nJumlisha hukokotolewa kwa kanuni ya trapeza kwa kutumia alama za wakati halisi zinapopatikana, au hatua mbadala ya 0,1 s. Kuzidisha mkondo kwa wenyewe hufuo wa kuwa sawia na joto la Joule — mkondo kukuzwa mara mbili, joto kukuzwa mara nne. Ukawaidishaji kwa muda wa safari hufanya vikao virefu vitulivu na vifupi vya kibinyamazisho vilinganishwe kwa kiwango cha safari.\n\nChati huonyesha dozi kwa safari (mhimili wa kushoto) na jumla iliyokusanywa kutoka safari ya 1 hadi N (mhimili wa kulia, mstari mwekulu uliovunjika).\n\nI_phase2_Int inapatikana tu wakati rekoda yako inahifadhi mkondo wa awamu (EUC World au WheelLog na safu hiyo imewashwa).</string>
+    <string name="info_expand_label">Maelezo ya kiufundi</string>
+    <string name="info_collapse_label">Ficha maelezo</string>
+    <string name="info_s3_tech">R_pack_nominal = S × r_cell / P\n\nS = idadi ya seli zilizounganishwa mfululizo (imetokana na voltage ya juu ya pakiti)\nP = idadi ya matawi ya seli sambamba (inaweza kubadilishwa, chaguo-msingi 1)\nr_cell = upinzani wa ndani wa DC wa seli mpya ya kawaida kwa kemia iliyotambuliwa\n\nThamani ya P huwekwa kwenye kisanduku cha usanidi wa MOSFET. Haiathiri ukokotoaji wa upinzani — ni mara nyingi ya kizingiti cha tahadhari ya R_nominal pekee.</string>
+    <string name="info_m3_tech">R_mosfet_hot = R_ds(on)_25°C × (1 + α × (T_board − 25)) + R_wiring\n\nR_ds(on)_25°C = upinzani wa kuwasha kutoka jarida la data la MOSFET (huwekwa kwenye mipangilio)\nα = mgawo wa joto wa mstari (chaguo-msingi 0,007 /°C kwa MOSFET za silikoni)\nR_wiring = makadirio ya upinzani wa waya (inaweza kubadilishwa)\n\nKwa sababu R_ds(on)_25°C ni konstanti, R_mosfet_hot haifuatilii uchachushaji wa transistori. Mbaya halisi inaonekana kama R_eq_median inayopanda wakati R_mosfet_hot inabaki imetulia.</string>
+    <string name="info_s6_mosfet_tech">R_eq_median hukokotolewa daima. Hukawaidishwa hadi 25°C kupitia Arrhenius, ikitoa R_eq_median_25C.\n\nWakati vigezo vya MOSFET vimeusanidiwa:\n  R_mosfet(T) = R_ds(on)_25°C × (1 + α × (T − 25)) + R_wiring\n  R_batt = max(0, R_eq_median − R_mosfet(T_board))\n  R_batt_median_25C = urekebishaji wa Arrhenius kwa R_batt\n\nBila usanidi wa MOSFET, R_batt na R_batt_median_25C hazikokotolewi — msimbo huchukulia R_eq ≈ R_batt.</string>
+    <string name="info_s6_i2int_tech">I²_int = (∫ I_phase² dt) / T_ride\n\nJumlisha hukokotolewa kwa kanuni ya trapeza kwa kutumia alama za wakati halisi zinapopatikana, au hatua mbadala ya 0,1 s. Kuzidisha mkondo kwa wenyewe hufanya kipimo kuwa sawia na joto la Joule (P = R·I²). Ukawaidishaji kwa muda wa safari hufanya safari ndefu tulivu zilinganishwe na fupi za kibinyamazisho kwa kiwango cha safari.\n\nChati huonyesha dozi kwa safari (mhimili wa kushoto) na jumla iliyokusanywa kutoka safari ya 1 hadi N (mhimili wa kulia, mstari mwekulu uliovunjika).</string>
+    <string name="import_warn_title">Ingiza kumbukumbu ya EUC SoH</string>
+    <string name="import_warn_body">Ni kumbukumbu zilizotolewa nje na EUC SoH pekee zinazoweza kuingizwa. Kumbukumbu itathibitishwa kabla ya kufunguliwa — kila kumbukumbu isiyopita ukaguzi inakataliwa.</string>
+    <string name="import_warn_filename_example">WheelName_SoH_YYYYMMDD_HHMMSS.zip</string>
+    <string name="import_warn_continue">Chagua kumbukumbu</string>
+    <string name="import_extracting_title">Kumbukumbu inafunguliwa…</string>
+    <string name="onboarding_next">Inayofuata</string>
+    <string name="onboarding_prev">Iliyotangulia</string>
+    <string name="onboarding_finish">Maliza</string>
+    <string name="onboarding_skip">Ruka</string>
+    <string name="onboarding_welcome_title">Karibu kwenye EUC SoH Analyzer</string>
+    <string name="onboarding_welcome_body">Programu hii huchambua kumbukumbu zako za safari za EUC ili kufuatilia afya ya betri na elektroni ya nguvu kwa muda.\nTukague haraka uwezo mkuu.</string>
+    <string name="onboarding_scan_title">Kagua kumbukumbu zako</string>
+    <string name="onboarding_scan_body">Gusa Onyesha upya ili kutafuta kumbukumbu za WheelLog, EUC World na DarknessBot kwenye kifaa.\nMagurudumu yaliyogunduliwa huonekana kwenye orodha hapa chini.</string>
+    <string name="onboarding_info_title">Soma sehemu ya maelezo</string>
+    <string name="onboarding_info_body">Soma sehemu ya maelezo ili kuelewa jinsi programu inavyofanya kazi na inachokokotoa kweli.</string>
+    <string name="onboarding_darknessbot_title">Swichi ya DarknessBot</string>
+    <string name="onboarding_darknessbot_body">Washa swichi hii ili kujumuisha faili za DarknessBot (.dbb) katika uchambuzi.\nKumbuka: data ya DarknessBot ina usahihi uliopunguzwa kwa chapa chache za magurudumu.</string>
+    <string name="onboarding_import_title">Ingiza kumbukumbu ya EUC SoH</string>
+    <string name="onboarding_import_body">Chagua kumbukumbu ya EUC SoH ili kuingiza data kwenye simu na kuunganisha historia ya gurudumu moja na uchambuzi</string>
+    <string name="onboarding_analyze_title">Chambua gurudumu</string>
+    <string name="onboarding_analyze_body">Chagua gurudumu kutoka orodha kisha gusa kitufe cha Chambua kuanza uchambuzi wa SoH. Matokeo huonekana uchakataji unapokamilika.</string>
+    <string name="onboarding_export_title">Toa matokeo yako</string>
+    <string name="onboarding_export_body">Baada ya uchambuzi unaweza kutoa matokeo kama PDF, CSV au kumbukumbu kamili ya ZIP kutoka skrini ya matokeo.</string>
+    <string name="onboarding_results_welcome_title">Muhtasari wa matokeo</string>
+    <string name="onboarding_results_welcome_body">Skrini hii huonyesha vipimo vya SoH vya gurudumu lililochaguliwa.\nUnaweza kuona data ya kina, chati na kutoa ripoti.</string>
+    <string name="onboarding_results_files_title">Maelezo ya faili</string>
+    <string name="onboarding_results_files_body">Gusa kitufe cha faili ili kuona kumbukumbu zilizotumika au kukataliwa kwa uchambuzi.</string>
+    <string name="onboarding_results_charts_title">Chati</string>
+    <string name="onboarding_results_charts_body">Gusa kitufe cha Chati ili kuona chati za Gauss, Mwelekeo, CUSUM na Sehemu ya Kuvuka kwa vipimo vya gurudumu lako.</string>
+    <string name="onboarding_results_export_pdf_title">Toa PDF</string>
+    <string name="onboarding_results_export_pdf_body">Gusa ikoni ya PDF ili kutoa PDF yenye matokeo ya kina ya uchambuzi, ikijumuisha data na picha zote za chati.</string>
+    <string name="onboarding_results_export_csv_title">Toa CSV</string>
+    <string name="onboarding_results_export_csv_body">Gusa ikoni ya CSV ili kutoa CSV yenye muhtasari wa uchambuzi.</string>
+    <string name="onboarding_results_export_archive_title">Toa kumbukumbu</string>
+    <string name="onboarding_results_export_archive_body">Gusa ikoni ya kumbukumbu ili kutoa ZIP yenye ripoti ya PDF, data ya CSV na picha zote za chati.</string>
+    <string name="onboarding_results_export_share_title">Shiriki matokeo</string>
+    <string name="onboarding_results_export_share_body">Unapotengeneza faili (csv, pdf au zip), unaweza kushiriki kwa kitufe cha Shiriki. Kitufe cha Shiriki hushiriki faili iliyotengenezwa mwisho tu</string>
+    <string name="onboarding_help_cd">Onyesha mwongozo wa karibu</string>
+    <string name="import_error_unsupported_version">Hifadhi hii iliandikwa na toleo jipya la programu. Sasisha EUC SoH ili kui fungue.</string>
+    <string name="import_error_unexpected_entry">Hifadhi ina faili ambayo kielelezo chake hakikitangazi. Inawezekana imeharibiwa.</string>
+    <string name="unknown_wheel">gurudumu lisilojulikana</string>
 </resources>

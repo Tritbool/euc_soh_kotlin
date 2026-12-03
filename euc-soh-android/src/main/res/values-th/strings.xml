@@ -134,4 +134,152 @@
     <string name="mosfet_current_nparallel">ขนาน: %1$dP</string>
     <string name="analyzing_phase">กำลังวิเคราะห์</string>
     <string name="calibrating_phase">กำลังปรับเทียบ</string>
+
+    <!-- Translations of the info screen, onboarding and import texts -->
+    <string name="analyze_button_mock">วิเคราะห์</string>
+    <string name="info_title">เกี่ยวกับ EUC SoH</string>
+    <string name="offline_claim">ความเป็นส่วนตัวมาก่อน</string>
+    <string name="offline_claim_exlain">EUC SoH มุ่งเน้นการคำนวณสถิติจากการวิเคราะห์ไฟล์บันทึก EUC ในเครื่อง ทุกอย่างเกิดขึ้นและอยู่ในอุปกรณ์ของคุณ</string>
+    <string name="offline_claim_text" formatted="false">EUC SoH ทำงานแบบออฟไลน์ 100%</string>
+    <string name="offline_claim_b1">ไม่มีการเก็บข้อมูล</string>
+    <string name="offline_claim_b2">ไม่มีการแลกเปลี่ยนผ่านเครือข่าย</string>
+    <string name="offline_claim_b3">ไม่มีซอฟต์แวร์ปิดแหล่งที่มา </string>
+    <string name="offline_claim_b4">ไม่มีบุคคลที่สาม</string>
+    <string name="info_s1_title">เครื่องมือนี้ทำอะไร — และไม่ทำอะไร</string>
+    <string name="info_s1_does">EUC SoH อ่านไฟล์บันทึก CSV ที่สร้างโดย WheelLog หรือ EUC World และติดตามว่าแพ็กแบตเตอรี่ของคุณมีพฤติกรรมอย่างไรตลอดหลายพันกิโลเมตร คำถามหลักคือ: แพ็กจ่ายกระแสได้ยากขึ้นเรื่อยๆ หรือไม่? เหมือนถ่าน AA เก่าที่ยังขึ้น 1.5 โวลต์แต่จุด LED สว่างไม่ติดอีกแล้ว แพ็ก EUC ที่เสื่อมลงจะสูญเสียความสามารถในการจ่ายกระแสอย่างสะอาด — แรงดันตกมากขึ้นภายใต้โหลด ความร้อนสูงขึ้น EUC SoH วัดการเลื่อนไหลนี้ทีละเที่ยวและเตือนคุณเมื่อมันข้ามเกณฑ์ที่มีความหมาย</string>
+    <string name="info_s1_does_not_title">สิ่งที่ไม่ทำ:</string>
+    <string name="info_s1_limit1">ไม่ทำนายอายุการใช้งานที่เหลืออย่างแม่นยำ</string>
+    <string name="info_s1_limit2">ไม่ใช้แทนการทดสอบจริง (ออสซิลโลสโคป วัฏจักรการชาร์จ/ดีสชาร์จที่ควบคุม หรือเครื่องมือวินิจฉัย BMS — ระบบจัดการแบตเตอรี่)</string>
+    <string name="info_s1_limit3">ไม่นำล้อของคุณไปเทียบกับของผู้ขี่คนอื่น — ล้อแต่ละคันคือมาตรฐานของมันเอง</string>
+    <string name="info_s1_limit4">ตัวชี้วัดเป็นค่าสัมพัทธ์ไม่ใช่ค่าสัมบูรณ์: R_eq สูงไม่ได้หมายความว่าแบตเตอรี่แย่ในตัวเอง — เพียงแต่มันเลื่อนไปจากเส้นฐานเดิมของมันเอง และ R_eq เป็นค่าตัวแทน ไม่ใช่ความต้านทานที่วัดได้: มันถูกอนุมานจากว่าแรงดันแพ็กรุกลงมากเพียงใดภายใต้โหลด ดังนั้นให้อ่านมันเป็นดัชนีว่าผลักกระแสผ่านวงจรกำลังทั้งหมดได้ยากเพียงใด ไม่ใช่เป็นโอห์มที่จะตรวจสอบด้วยมัลติมิเตอร์</string>
+    <string name="info_s2_title">วิธีปฏิบัติตามผลลัพธ์</string>
+    <string name="info_s2_intro">สัญญาณเตือนจะเปรียบเทียบเที่ยวใหม่แต่ละเที่ยวกับประวัติของล้อคันเดียวกัน แอปจะคำนวณค่าเฉลี่ยและการกระจายทั่วไปจากเที่ยวที่ผ่านมาทั้งหมด แล้วทำเครื่องหมายว่าค่าล่าสุดอยู่ห่างจากเส้นฐานนั้นเพียงใด:</string>
+    <string name="info_s2_alarm_danger_label">อันตราย — ผิดปกติชัดเจน</string>
+    <string name="info_s2_alarm_danger_desc">ค่านี้อยู่นอกช่วงปกติของล้อคันนี้ไกลมาก ลดการขี่แบบรุนแรง (เร่งแรง ขี่เมื่อแบตเตอรี่ต่ำ) ตรวจสอบขั้วต่อของคุณ และพิจารณาให้ช่างตรวจสอบก่อนเดินทางไกล</string>
+    <string name="info_s2_alarm_orange_label">เตือน — เริ่มเลื่อนไหล</string>
+    <string name="info_s2_alarm_orange_desc">ค่านี้กำลังห่างจากเส้นฐานของมัน ไม่มีเรื่องเร่งด่วนแต่ควรจับตา ตรวจสอบให้บ่อยขึ้น</string>
+    <string name="info_s2_alarm_green_label">ปกติ — อยู่ในช่วงที่คาด</string>
+    <string name="info_s2_alarm_green_desc">ตัวชี้วัดอยู่ในช่วงที่คาดจากประวัติของล้อคันนี้</string>
+    <string name="info_s2_action">เมื่อสัญญาณอันตรายทำงานที่ R_eq หรือ R_batt: หลีกเลี่ยงการขี่เมื่อแบตเตอรี่ใกล้หมด หลีกเลี่ยงการขี่หนักต่อเนื่อง (ทางชัน บรรทุกหนัก) ใช้กราฟแนวโน้มและ CUSUM (อัลกอริทึมทางสถิติที่จับได้ว่าเมื่อใดที่การเลื่อนไหลช้าๆ กลายเป็นนัยสำคัญ) เพื่อหาว่าความเสื่อมเริ่มเมื่อไร</string>
+    <string name="info_s3_title">แอปทราบว่าความต้านทาน “ปกติ” เป็นอย่างไรได้อย่างไร</string>
+    <string name="info_s3_intro">เพื่อรู้ว่าความต้านทานที่วัดได้น่ากังวลหรือไม่ แอปต้องมีค่าอ้างอิง: แพ็กใหม่ที่ยังดีอยู่ชนิดเดียวกันจะวัดได้เท่าไร? แอปประมาณค่านี้โดยอัตโนมัติจากแรงดันสูงสุดที่เห็นในไฟล์บันทึกของคุณ — ไม่ต้องพิมพ์รุ่นเซลด้วยตนเอง แรงดันแพ็กสูงกว่าหมายถึงจำนวนเซลต่ออนุกรมมากกว่า ซึ่งหมายถึงความต้านทานรวมสูงกว่า\n\nจากแรงดันสูงสุดนั้น แอปจะอนุมานจำนวนเซลต่ออนุกรม แล้วค้นหาความต้านทานภายในทั่วไปของเซลใหม่ตามเคมีนั้น (รูปแบบ 18650 หรือ 21700) จากดาต้าชีตสาธารณะ</string>
+    <string name="info_s3_formula">R_pack_nominal = S × r_cell / P\n\nโดยที่ S = จำนวนเซลต่ออนุกรม, P = จำนวนกิ่งขนาน (ปรับได้ ค่าเริ่มต้น 1)</string>
+    <string name="info_s3_detail">ค่าอ้างอิงนี้ทำหน้าที่เป็นตาข่ายนิรภัยสัมบูรณ์: แม้ล้อของคุณจะวัดได้สูงเสมอ (เส้นฐานทางสถิติเลื่อนไปแล้ว) สัญญาณเตือนจะทำงานถ้า R_eq เกินตัวคูณที่ปรับได้ของค่าที่คาดของแพ็กใหม่ (ค่าเริ่มต้น 1.8×) สิ่งนี้จับล้อที่เสื่อมอยู่แล้วตั้งแต่คุณเริ่มบันทึก</string>
+    <string name="info_s3_example_title">ตัวอย่าง</string>
+    <string name="info_s3_example">ล้อ 100 โวลต์มักมีเซลแบบ 24S เมื่อ r_cell = 80 mΩ (21700 ใหม่) และ P = 1: R_nominal = 24 × 0.080 / 1 = 1.92 โอห์ม ค่า R_eq_median ที่วัดได้ 3.5 โอห์มจะประมาณ 1.8× ของค่าพิกัด ซึ่งจะทำให้สัญญาณเตือนสัมบูรณ์ทำงาน</string>
+    <string name="info_s3_note">ค่า P ตั้งในกล่องโต้ตอบการตั้งค่า MOSFET (ช่อง “เซลขนาน N ตัว”) มันไม่กระทบการคำนวณความต้านทาน — เฉพาะเกณฑ์สัญญาณเตือน R_nominal เท่านั้น</string>
+    <string name="info_s4_title">ตัวชี้วัดหลักและวิธีอ่าน</string>
+    <string name="info_m1_name">R_eq_median (mΩ)</string>
+    <string name="info_m1_desc">ตัวเลขสุขภาพหลัก — เป็นดัชนีตัวแทน ไม่ใช่ความต้านทานที่วัดได้ด้วยมัลติมิเตอร์ มันติดตามว่าวงจรกำลังทั้งหมดต้านการไหลของกระแสระหว่างเที่ยวมากเพียงใด — เหมือนแรงเสียดทานในท่อ สูงขึ้น = ความต้านทานมากขึ้น = แรงดันที่เสียไปภายใต้โหลดมากขึ้น = พื้นที่ปลอดภัยน้อยลง\n\nคำนวณเป็นค่ามัธยฐานของตัวอย่างความเร็วสูงและโหลดสูงทั้งหมดในหนึ่งเที่ยว</string>
+    <string name="info_m1_interp">R_eq_median เป็นตัวกระตุ้นสัญญาณเตือนหลัก มันจับความเสื่อมโดยไม่สนใจที่มา — เซล ทรานซิสเตอร์กำลัง (MOSFET) หรือสายไฟ — แต่ไม่ได้บอกว่าอะไรกำลังเสีย\n\nในการระบุที่มาของการเลื่อนไหล: SAG และ R_batt ที่เพิ่มขึ้นชี้ไปที่เซล temp_board_max ที่เพิ่มขึ้นโดย SAG คงที่ชี้ไปที่ MOSFET ตัวชี้วัดอื่นอธิบายสิ่งที่ R_eq_median สรุป</string>
+    <string name="info_m2_name">R_batt_median_25C (mΩ)</string>
+    <string name="info_m2_desc">ความต้านทานของเซลเท่านั้น — โดยหักส่วนร่วมของทรานซิสเตอร์กำลัง (MOSFET) และสายไฟออก แก้ไขตามอุณหภูมิเป็น 25°C เพื่อให้เที่ยวฤดูหนาวและฤดูร้อนเปรียบเทียบกันได้\n\nใช้ได้เฉพาะเมื่อคุณป้อนพารามิเตอร์ MOSFET ในการตั้งค่า ถ้าไม่มี จะแสดง R_eq_median_25C แทน — ซึ่งรวมทั้งวงจร</string>
+    <string name="info_m2_interp">เพิ่มขึ้นช้าๆ ตลอดหลายร้อยเที่ยว = เซลเสื่อมตามปกติ กระโดดทันที = เซลอาจเสีย ขั้วต่อไม่ดี หรือ BMS (ระบบจัดการแบตเตอรี่) เสีย คงที่ขณะที่ R_eq เพิ่ม = เซลปกติดี ให้ดูที่ MOSFET หรือสายไฟ</string>
+    <string name="info_m3_name">R_mosfet_hot (mΩ)</string>
+    <string name="info_m3_desc">ความต้านทานโดยประมาณของทรานซิสเตอร์กำลัง (MOSFET) ที่อุณหภูมิใช้งาน คำนวณจากความต้านทานขณะนำกระแสในดาต้าชีตที่คุณป้อน คูณด้วยปริมาณที่ความต้านทานเพิ่มตามความร้อน นี่คือแบบจำลองคงที่ — ไม่ปรับปรุงเมื่อทรานซิสเตอร์เสื่อม</string>
+    <string name="info_m3_interp">เพราะ R_ds(on)_25°C เป็นค่าคงที่ในแบบจำลอง R_mosfet_hot จึงไม่ติดตามการเสื่อมของ MOSFET โดยตรง สิ่งที่มันจับคือการเปลี่ยนแปลงทางความร้อนรอบเส้นฐานคงที่นั้น\n\nการเสื่อมจริงของ MOSFET (ความต้านทานขณะนำกระแสเพิ่มขึ้นจากการสึกกร่อนของออกไซด์ ความล้าของสายเชื่อม ฯลฯ) จะปรากฏเป็น R_eq_median ที่เพิ่มขึ้นตามเวลา — ไม่ใช่ที่ R_mosfet_hot เพียงอย่างเดียว\n\nลายเซ็นการวินิจฉัยของ MOSFET เสียคือ: R_eq_median เพิ่ม + temp_board_max เพิ่มในสภาวะกำลังที่เทียบเคียงได้ + SAG ยังค่อนข้างคงที่ (เซลยังดีอยู่) ถ้า SAG และ R_batt เพิ่มด้วย ความเสื่อมจะกว้างกว่า</string>
+    <string name="info_m4_name">sag_95p / sag_max (V)</string>
+    <string name="info_m4_desc">แรงดันที่ตกมากเพียงใดภายใต้โหลดหนัก เหมือนการบีบขวดน้ำที่แข็ง: แพ็กที่เสื่อมต้องทำงานหนักขึ้นเพื่อผลักกระแสเดียวกกัน และแรงดันทีกทลายมากกว่า วัดจากช่องว่างระหว่างแรงดันขณะพกผ่อนกับแรงดันจริงในชวงที่ตองการมาก</string>
+    <string name="info_m4_interp">sag ใหญ๋จะลดชวงว่างระหว่างแรงดันจริงกับเกณฑตัดของเฟริมแวร อันตรายโดยเฉพาะตอนแบตเตอรีนหรืออากาศเย็น — เฟริมแวรอาจตัดกำลังไฟอยางกะทันหันขณะเรงแรง</string>
+    <string name="info_m5_name">v_min_strong (V)</string>
+    <string name="info_m5_desc">แรงดันต่ำสุดที่แพ็กไปถึงในชวงโหลดหนัก ยิ่งใกลแรงดันตัดของเฟริมแวรของคุณเทาไร พืนที่ปลอดภัยกอนไฟตัดกะทันหันกอยลงเทาานั้น</string>
+    <string name="info_m5_interp">ลดลงตามเวลา = พืนที่ปลอดภัยกำลังหดลง ค่าที่ต่ำกวาเกณฑตัดของเฟริมแวรของคุณหมายความวาไฟอาจตัดกะทันหันขณะเรงแรง</string>
+    <string name="info_m6_name">temp_board_max (°C)</string>
+    <string name="info_m6_desc">อุณหภูมิสูงสุดที่บอร์ดคอนโทรลเลอร์ไปถึงระหว่างทริป ใช้เป็นตัวแทนของอุณหภูมิภายในทรานซิสเตอร์กำลัง ซึ่งร้อนกวาผิวบอร์ดแตวัดตรงจากไฟลบันทึกไมได</string>
+    <string name="info_m6_interp">แนวโนมเพิ่มขึ้นที่ความหนักของการขับขีคลายกัน หมายความวาความรอนสะสมเร็วกวาเดิม — สัญญาณของการนำความรอนที่เสื่อมลง (ซิลิโคนนำความรอนแหง, ทรานซิสเตอร์เกา) อุณหภูมิสูงตอเนืองเรงใหเกิดเสีย</string>
+    <string name="info_m7_name">i_95p / i_max (A)</string>
+    <string name="info_m7_desc">แพ็กถูกกดทางไฟฟาหนักแคไหน กระแสสูง = ความเครียดสูงทั้งกับเซลและทรานซิสเตอร์กำลัง</string>
+    <string name="info_m7_interp">สัญญาณเตือนที่ตัวชี้วัดเหลานี้แสดงถึงชวงขับขีที่รุนแรงผิดปกติ (ความเร่งสูง ภูมิประเทศชัน) กระแสสูงเรงทั้งการเสื่อมของแบตเตอรีและ MOSFET</string>
+    <string name="info_footer">EUC SoH เปนซอฟตแวรวิจัยแบบเปิดแหล่งเปดเผย ผลลัพธเปนเพียงการประมาณเสมอ ใหคำนึงความปลอดภัยเปนอันดับแรกและปรึกษาช่างที่ผานการอบรมกอนตัดสินใจเรื่องการบำรุงรกษา</string>
+    <string name="info_m8_name">I_phase2_Int (A²·s/km)</string>
+    <string name="info_m8_desc">ตัววัดภาระความรอนรวมที่ผานชวงกำลังไฟฟาตอทริป การเพิ่มกระแสเปนเทาตัวทำใหความรอนเพิ่มเปนสี่เทา (ผลของกระแส²) ดังนั้นชวงขับสั้นๆ ที่รุนแรงอาจแบกภาระความรอนมากกวาชวงยาวๆ ที่เนียบ ปรับมาตรฐานตอกิโลเมตรเพื่อเปรียบเทียบระหวางทริปอยางเปนธรรม</string>
+    <string name="info_m8_interp">แตละจุดคือหนึ่งทริป ยอดแหลมหมายความวาชวงนั้นหนักทางไฟฟา เส้นประ (แกนขวา) สะสมขนาดความรอนรวมตั้งแตทริปที่ 1 จนถึงวันนี้ — ใชมันประเมินประวัติความเครียดรวมของล้อคุณ\n\nใชไดก็ตอเมื่อแอปบันทึกของคุณบันทึกกระแสเฟส (EUC World หรือ WheelLog ที่เปดคอลัมน์นั้น)</string>
+    <string name="info_s5_title">การอ่านกราฟ: ตัวอยาง</string>
+    <string name="info_graph_ok_title">โปรไฟลปกติ — ล้อนิ่ง</string>
+    <string name="info_graph_ok_desc">R_eq_median แกววนรอบเสนฐานราบตลอดหลายพันกิโลเมตร จุดตางๆ ยังอยูในแถบสีเขียว-สมแนวโนมเพิ่มขึ้น นี่คือลักษณะของแพ็กที่สุขภาพดีและนิ่ง</string>
+    <string name="info_graph_ko_title">โปรไฟลผิดปกติ — เอนไหลดชัดเจน</string>
+    <string name="info_graph_ko_desc">R_eq_median เพิ่มขึ้นอยางตอเนื่องจากประมาณ 0.12 โอหมเปนเกิน 0.40 โอหมตลอด 27,000 กม. ขามแถบเตือนและในที่สุดขามเกณฑอันตราย ชวงสุดทายพุ่งขึ้นแรง นี่คือการเสื่อมที่เรงขึ้น — อัตราการขึ้นสำคัญพอๆ กับคาสมบูรณ</string>
+    <string name="info_graph_legend_green">เสนเขียว: แถบ −1σ (ต่ำกว่าคาเฉลี่ย)</string>
+    <string name="info_graph_legend_orange">เสนสม: เกณฑ +1σ (เตือนลวงหนา)</string>
+    <string name="info_graph_legend_red">เสนแดงประ: เกณฑอันตราย (µ + 2σ หรือคาสมบูรณ)</string>
+    <string name="files_open_with">เปิดดวย…</string>
+    <string name="darknessbot_toggle_label">รวมไฟล DarknessBot (.dbb)</string>
+    <string name="darknessbot_warning_title">ขอมูล DarknessBot — ความแมนยำจำกัด</string>
+    <string name="darknessbot_warning_body">DarknessBot ไมแยกกระแสเฟสออกจากกระแสแบตเตอรี ถาล้อของคุณเผยกระแสเฟส (โดยเฉพาะ Gotway/Begode) การคำนวณ R_eq และ R_batt จะผิดทางกายภาพ\n\nเปดใชงานเพื่อการคนควาเทาานั้น — อยาใชวินิจฉยสถานะสุขภาพจริงของแบตเตอรี</string>
+    <string name="darknessbot_warning_confirm">เปดใชงานตอไป</string>
+    <string name="darknessbot_warning_cancel">ยกเลิก</string>
+    <string name="import_archive_button">นำเข้าไฟลซิป</string>
+    <string name="import_confirm_title">นำเข้าไฟลซิป</string>
+    <string name="import_confirm_file">ไฟล: %1$s</string>
+    <string name="import_confirm_wheel_mac">MAC ล้อ: %1$s</string>
+    <string name="import_confirm_file_count">จำนวนไฟลในซิป: %1$d</string>
+    <string name="import_confirm_no_manifest">ซิปนี้ไมมี manifest ที่ใชได มันไมไดถูกสรางโดย EUC SoH</string>
+    <string name="import_confirm_warning">นำเข้าเฉพาะซิปที่สรางโดย EUC SoH (รูปแบบชื่อไฟล: WheelName_SoH_YYYYMMDD_HHMMSS.zip) จะตรวจสอบความสมบูรณของซิปกอนแตกออก</string>
+    <string name="import_confirm_extract">แตกซิป</string>
+    <string name="import_reading_manifest">กำลังอานาซิป…</string>
+    <string name="import_success_title">นำเข้าสำเร็จ</string>
+    <string name="import_success_body">นำเข้าล้อแลว: %1$s</string>
+    <string name="import_error_title">นำเข้าลมลวง</string>
+    <string name="import_error_manifest_missing">ซิปนี้ไมมี manifest มันไมไดถูกสรางโดย EUC SoH หรือซิปเสียหาย</string>
+    <string name="import_error_hmac_invalid">ลายเซ็นของซิปไมใชลายเซ็นที่ใชได อาจมีการแกไขซิปนอก EUC SoH</string>
+    <string name="import_error_file_corrupted">ไฟลในซิปเสียหายหนึ่งไฟลหรือมากกวา checksum SHA-256 ไมตรงกัน</string>
+    <string name="info_s6_title">คำนวณตัวชี้วัดอยางไร</string>
+    <string name="info_s6_req_title">R_eq — ตัวแทนโหลดสมมูล</string>
+    <string name="info_req_proxy_note">R_eq ไม่ใช่ความต้านทานที่คุณวัดได้ด้วยมัลติมิเตอร์ มันถูกอนุมานจากว่าแรงดันแพ็กรุกลงแค่ไหนขณะล้อดึงกระแส ดังนั้นมันจึงรวมเซล ทรานซิสเตอร์กำลัง สายไฟ และขั้วต่อเข้าเป็นตัวเลขเดียว — และมันยังเปลี่ยนแปลงตามอุณหภูมิ สถานะการชาร์จ และความหนักของการขับขี่ด้วย งานวิจัยที่แอปนี้อ้างอิงเรียกว่า Equivalent Load Proxy (ELP) ด้วยเหตุผลนี้พอดี ให้มองมันเป็นดัชนีที่คุณติดตามเทียบกับประวัติของคุณเอง ไม่ใช่ความต้านทานสมบูรณ์ในหน่วยโอห์ม</string>
+    <string name="info_s6_req_body">กฎของโอห์ม: แรงดันตก = กระแส × ความต้านทาน เมื่อล้อดึงกระแส แรงดันแพ็กจะลดลงต่ำกว่าค่าขณะพัก ยิ่งลดลงมากที่กระแสเท่าเดิม ความต้านทานก็ยิ่งสูง\n\nสำหรับแต่ละทริป แอปจะเลือกตัวอย่างที่ความเร็ว &gt; 20 กม./ชม. พร้อมการดึงกระแสที่มีนัยสำคัญ:\n\nR_eq = (V_idle − V_measured) / |I_battery|\n\nV_idle คือแรงดันพักเฉพาะที่ (สร้างกลับจากช่วงสั้นๆ ที่กระแสต่ำระหว่างทริป) R_eq_median คือค่ามัธยฐานของค่าต่อตัวอย่างทั้งหมดตลอดทริป</string>
+    <string name="info_s6_vidle_title">V_idle — แรงดันเฉพาะที่ขณะไม่มีโหลด</string>
+    <string name="info_s6_vidle_body">แรงดันพักของแบตเตอรี่เปลี่ยนไปตามที่มันถูกคายประจุ (ผลของสถานะการชาร์จ) การใช้แรงดันค่าเดียวจากต้นทริปจะนำข้อผิดพลาดเข้ามาในช่วงขับขี่ที่ยาว\n\nแอปจะหาช่วงสั้นๆ ที่กระแสใกล้ศูนย์ (|I| &lt; 3 A อย่างน้อย 5 วินาที ไม่มีการแกว่งของแรงดันกะทันหัน) แล้วสร้างเส้นโค้งเรียบผ่านจุดเหล่านั้น วิธีนี้ให้แรงดันพักเฉพาะที่สำหรับทุกขณะของทริป ติดตาม SoC ตามธรรมชาติโดยไม่ต้องวัด SoC โดยตรง</string>
+    <string name="info_s6_mosfet_title">R_mosfet และ R_batt — การแยกความต้านทาน</string>
+    <string name="info_s6_mosfet_body">R_eq_median จะถูกคำนวณเสมอ จากนั้นนำไปปรับมาตรฐานเป็น 25°C ด้วยสมการอาร์เรเนียส ได้ reqMedian25C — ซึ่งเป็นค่าแทนโหลดสมมูลที่แก้ตามอุณหภูมิของวงจรทั้งหมด (เซล + MOSFET + สายไฟ)\n\nR_batt (ความต้านทานของแบตเตอรี่ที่แยกจากส่วนอื่น) จะถูกคำนวณเมื่อมีการกำหนดพารามิเตอร์ MOSFET เท่านั้น:\nR_mosfet(T) = R_ds(on)_25°C × (1 + α × (T − 25)) + R_wiring\nR_batt = max(0, R_eq_median − R_mosfet(T_board))\nR_batt_median_25C = การแก้แบบอาร์เรเนียสของ R_batt\n\nถ้าไม่ได้ตั้งค่า MOSFET จะไม่แสดง R_batt และ R_batt_median_25C โค้ดไม่ได้สมมติว่า R_eq ≈ R_batt — มันเพียงแต่ไม่พยายามแยกส่วน</string>
+    <string name="info_s6_arrhenius_title">การแก้ตามอุณหภูมิเป็น 25°C</string>
+    <string name="info_s6_arrhenius_body">แบตเตอรี่เย็นวัดความต้านทานภายในสูงกว่าแบตเตอรี่อุ่น — แม้ในสภาพสมบูรณ์ เพื่อให้เห็นทริปเปรียบเทียบข้ามฤดูกาลได้ R_batt จึงถูกแก้ไปที่อุณหภูมิอ้างอิง 25°C\n\nการแก้นี้ใช้สมการอาร์เรเนียส (แบบจำลองทางเคมีมาตรฐานที่อธิบายว่าอัตราการเกิดปฏิกิริยา — และความต้านทาน — เปลี่ยนตามอุณหภูมิอย่างไร):\n\nR_25°C = R_measured / exp((Ea/R_gas) × (1/T_meas − 1/298.15))\n\nEa (พลังงานกระตุ้น) ค่าเริ่มต้นคือ 20 kJ/mol ซึ่งเป็นค่าทั่วไปของลิเธียมไอออน ถ้าล็อกของคุณครอบคลุมการเปลี่ยนแปลงของอุณหภูมิอย่างน้อย 5°C แอปสามารถสอบเทียบ Ea อัตโนมัติจากประวัติการขับขี่ของคุณเอง</string>
+    <string name="info_s6_i2int_title">I_phase2_Int — ขนาดรับความร้อน</string>
+    <string name="info_s6_i2int_body">ตัวชี้วัดนี้หาอินทิกรัลของกำลังสองของกระแสเฟสเทียบกับเวลาของทริป:\n\nI²_int = (∫ I_phase² dt) / T_ride\n\nอินทิกรัลคำนวณด้วยกฎสี่เหลี่ยมคางหมูโดยใช้เวลาจริงเมื่อมีให้ หรือใช้ขั้นสำรอง 0.1 วินาที การยกกำลังสองกระแสทำให้มันเป็นสัดส่วนกับความร้อนแบบจูล — การเพิ่มกระแสเป็นสองเท่าทำให้ความร้อนเป็นสี่เท่า การปรับมาตรฐานต่อเวลาทริปทำให้ช่วงยาวๆ ที่นิ่งกับช่วงสั้นๆ ที่รุนแรงเปรียบเทียบกันได้ในระดับทริป\n\nกราฟแสดงทั้งขนาดรับต่อทริป (แกนซ้าย) และผลรวมสะสมตั้งแต่ทริปที่ 1 ถึง N (แกนขวา เส้นประสีเทา)\n\nI_phase2_Int จะใช้ได้เมื่อตัวบันทึกของคุณเก็บกระแสเฟส (EUC World หรือ WheelLog ที่เปิดคอลัมน์นั้น)</string>
+    <string name="info_expand_label">รายละเอียดทางเทคนิค</string>
+    <string name="info_collapse_label">ซ่อนรายละเอียด</string>
+    <string name="info_s3_tech">R_pack_nominal = S × r_cell / P\n\nS = จำนวนเซลต่ออนุกรม (อนุมานจากแรงดันแพ็กสูงสุด)\nP = จำนวนกิ่งขนานของเซล (ปรับได้ ค่าเริ่มต้น 1)\nr_cell = ความต้านทานภายในแบบดีซีทั่วไปของเซลใหม่ตามเคมีที่ระบุ\n\nค่า P ตั้งในกล่องโต้ตอบการตั้งค่า MOSFET มันไม่กระทบการคำนวณความต้านทาน — มีผลเฉพาะตัวคูณเกณฑ์สัญญาณเตือน R_nominal</string>
+    <string name="info_m3_tech">R_mosfet_hot = R_ds(on)_25°C × (1 + α × (T_board − 25)) + R_wiring\n\nR_ds(on)_25°C = ความต้านทานขณะนำกระแสจากดาต้าชีต MOSFET (ป้อนในการตั้งค่า)\nα = สัมประสิทธิ์เชิงอุณหภูมิแบบเส้นตรง (ค่าเริ่มต้น 0.007 ต่อ °C สำหรับ MOSFET ซิลิคอน)\nR_wiring = ค่าประมาณความต้านทานสายไฟ (ปรับได้)\n\nเพราะ R_ds(on)_25°C เป็นค่าคงที่ R_mosfet_hot จึงไม่ติดตามการเสื่อมของทรานซิสเตอร์ การเสื่อมจริงจะปรากฏเป็น R_eq_median ที่เพิ่มขึ้น ขณะที่ R_mosfet_hot ยังคงที่</string>
+    <string name="info_s6_mosfet_tech">R_eq_median จะถูกคำนวณเสมอ แล้วปรับมาตรฐานเป็น 25°C ด้วยอาร์เรเนียส ได้ R_eq_median_25C\n\nเมื่อมีการกำหนดพารามิเตอร์ MOSFET:\n  R_mosfet(T) = R_ds(on)_25°C × (1 + α × (T − 25)) + R_wiring\n  R_batt = max(0, R_eq_median − R_mosfet(T_board))\n  R_batt_median_25C = การแก้แบบอาร์เรเนียสของ R_batt\n\nถ้าไม่ได้ตั้งค่า MOSFET จะไม่คำนวณ R_batt และ R_batt_median_25C — โค้ดไม่ได้สมมติว่า R_eq ≈ R_batt</string>
+    <string name="info_s6_i2int_tech">I²_int = (∫ I_phase² dt) / T_ride\n\nอินทิกรัลคำนวณด้วยกฎสี่เหลี่ยมคางหมูโดยใช้เวลาจริงเมื่อมีให้ หรือใช้ขั้นสำรอง 0.1 วินาที การยกกำลังสองกระแสทำให้ตัวชี้วัดเป็นสัดส่วนกับความร้อนแบบจูล (P = R·I²) การปรับมาตรฐานต่อเวลาทริปทำให้ทริปยาวๆ ที่นิ่งเปรียบเทียบได้กับทริปสั้นๆ ที่รุนแรงในระดับทริป\n\nกราฟแสดงทั้งขนาดรับต่อทริป (แกนซ้าย) และผลรวมสะสมตั้งแต่ทริปที่ 1 ถึง N (แกนขวา เส้นประสีเทา)</string>
+    <string name="import_warn_title">นำเข้าซิป EUC SoH</string>
+    <string name="import_warn_body">นำเข้าได้เฉพาะซิปที่ส่งออกโดย EUC SoH เท่านั้น ซิปจะถูกตรวจสอบก่อนแตกออก ซิปใดที่ไม่ผ่านการตรวจสอบจะถูกปฏิเสธ</string>
+    <string name="import_warn_filename_example">WheelName_SoH_YYYYMMDD_HHMMSS.zip</string>
+    <string name="import_warn_continue">เลือกซิป</string>
+    <string name="import_extracting_title">กำลังแตกซิป…</string>
+    <string name="onboarding_next">ตอไป</string>
+    <string name="onboarding_prev">ยอนกลับ</string>
+    <string name="onboarding_finish">เสร็จสืน</string>
+    <string name="onboarding_skip">ขามไป</string>
+    <string name="onboarding_welcome_title">ต้อนรบัสู้ EUC SoH Analyzer</string>
+    <string name="onboarding_welcome_body">แอปนีวิเคราะหไฟลบันทึกการขับขี EUC ของคณ เพือติดตามสขภาพของแบตเตอรีและวงจรกำลงไฟฟาตามเวลา\nมาดดูความสามารถหลกแบบรงๆ กัน</string>
+    <string name="onboarding_scan_title">สแกนไฟลบันทึกของคณ</string>
+    <string name="onboarding_scan_body">แตะ ปดขนใหม่ เพือคนหาไฟลบันทึก WheelLog, EUC World และ DarknessBot บนอปกรณ\nล้อที่คนเจอจะปรากฏในรายขางลาง</string>
+    <string name="onboarding_info_title">อานสวนขอมูล</string>
+    <string name="onboarding_info_body">อานสวนขอมูลเพือเขาใจวาแอปทำงานอยางไร และคำนวณอะไรบาง</string>
+    <string name="onboarding_darknessbot_title">ตวสลับ DarknessBot</string>
+    <string name="onboarding_darknessbot_body">เปดตวสลับนีเพือรวมไฟล DarknessBot (.dbb) เขาในการวเคราะห\nหมายเหตุ: ขอมูล DarknessBot มีความแมนยำจำกัดในลอบางยห้อ</string>
+    <string name="onboarding_import_title">นำเขาซิป EUC SoH</string>
+    <string name="onboarding_import_body">เลอกซิป EUC SoH เพือนำขอมูลเขาสูโทรศัพท และเชอมประวตติของลอเขาการวเคราะห</string>
+    <string name="onboarding_analyze_title">วเคราะหลอ</string>
+    <string name="onboarding_analyze_body">เลอกลอจากรายการ แลวแตะปุม วเคราะห เพือเริมนการวเคราะห SoH ผลลัพธจะปรากฏเมือประมวลผลเสร็จ</string>
+    <string name="onboarding_export_title">สงผลลัพธของคณ</string>
+    <string name="onboarding_export_body">หลังการวเคราะห คณสามารถสงผลลัพธเปน PDF, CSV หรือซิปสมบูรณจากหนาผลลัพธ</string>
+    <string name="onboarding_results_welcome_title">ภาพรวมผลลัพธ</string>
+    <string name="onboarding_results_welcome_body">หนานี้แสดงตวชวัด SoH ของลอที่เลอก\nคณสามารถดดูรายละเอียด ขอมูล กราฟ และสงรายงาน</string>
+    <string name="onboarding_results_files_title">รายละเอียดไฟล</string>
+    <string name="onboarding_results_files_body">แตะปุมไฟล เพือดดูไฟลบันทึกที่ใช หรือถูกปฏเสธสำหรับการวเคราะห</string>
+    <string name="onboarding_results_charts_title">กราฟ</string>
+    <string name="onboarding_results_charts_body">แตะปุม กราฟ เพือดดูกราฟการกระจายแกาส แนวโนม CUSUM และจดหักของตวชวัดของลอคณ</string>
+    <string name="onboarding_results_export_pdf_title">สงออก PDF</string>
+    <string name="onboarding_results_export_pdf_body">แตะไอคอน PDF เพือสงออก PDF ที่มีผลลัพธการวเคราะหรายละเอียด รวมถงขอมูลและรูปกราฟทังหมด</string>
+    <string name="onboarding_results_export_csv_title">สงออก CSV</string>
+    <string name="onboarding_results_export_csv_body">แตะไอคอน CSV เพือสงออก CSV สรุปการวเคราะห</string>
+    <string name="onboarding_results_export_archive_title">สงออกซิป</string>
+    <string name="onboarding_results_export_archive_body">แตะไอคอนซิป เพือสงออก ZIP ที่มีรายงาน PDF ขอมูล CSV และรูปกราฟทังหมด</string>
+    <string name="onboarding_results_export_share_title">แบงปนผลลัพธ</string>
+    <string name="onboarding_results_export_share_body">เมือคณสรางไฟล (csv, pdf หรือ zip) แลว สามารถแบงปนไดดวยปุม แบงปน ปุม แบงปน จะสงเฉพาะไฟลที่สรางลาลุดเทาานั้น</string>
+    <string name="onboarding_help_cd">แสดงคูมือต้อนรบั</string>
+    <string name="import_error_unsupported_version">อาร์ไคฟ์น้ีเขียนโดยแอปเวอร์ชันใหม่กว่า อัปเดต EUC SoH เพื่อเปิด</string>
+    <string name="import_error_unexpected_entry">อาร์ไคฟ์มีไฟล์ท่ีรายการแสดง (manifest) ไม่ประกาศไว้ อาจถูกแก้ไขดัดแปลง</string>
+    <string name="unknown_wheel">ล้อที่ไม่ทราบ</string>
 </resources>

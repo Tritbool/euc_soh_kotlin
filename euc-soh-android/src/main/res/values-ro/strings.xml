@@ -113,4 +113,152 @@
     <string name="mosfet_current_nparallel">Paralel: %1$dP</string>
     <string name="analyzing_phase">Analiză</string>
     <string name="calibrating_phase">Calibrare</string>
+
+    <!-- Translations of the info screen, onboarding and import texts -->
+    <string name="analyze_button_mock">Analizează</string>
+    <string name="info_title">Despre EUC SoH</string>
+    <string name="offline_claim">Confidențialitatea pe primul loc</string>
+    <string name="offline_claim_exlain">EUC SoH se concentrează pe calcularea statisticilor din parsarea locală a jurnalelor EUC. Totul se întâmplă și rămâne pe dispozitivul tău.</string>
+    <string name="offline_claim_text" formatted="false">EUC SoH funcționează 100% offline</string>
+    <string name="offline_claim_b1">Fără colectare de date</string>
+    <string name="offline_claim_b2">Fără schimb de rețea</string>
+    <string name="offline_claim_b3">Fără software cu sursă închisă </string>
+    <string name="offline_claim_b4">Fără terți</string>
+    <string name="info_s1_title">Ce face acest instrument — și ce nu face</string>
+    <string name="info_s1_does">EUC SoH citește jurnalele CSV produse de WheelLog sau EUC World și urmărește cum se comportă pachetul tău de baterii de-a lungul a mii de kilometri. Întrebarea principală: este tot mai greu pentru pachet să lase curentul să treacă prin el? Ca o baterie AA veche care încă arată 1,5 V dar nu mai poate aprinde un LED puternic, un pachet EUC care îmbătrânește își pierde capacitatea de a livra curent curat — tensiunea scade mai mult sub sarcină, căldura crește. EUC SoH măsoară această derivă cursă după cursă și te avertizează când trece de praguri semnificative.</string>
+    <string name="info_s1_does_not_title">Ce NU face:</string>
+    <string name="info_s1_limit1">Nu prezice o durată de viață rămasă exactă.</string>
+    <string name="info_s1_limit2">Nu înlocuiește testele practice (osciloscop, ciclu controlat de încărcare/descărcare sau un instrument de diagnostic BMS — sistem de management al bateriei).</string>
+    <string name="info_s1_limit3">Nu îți compară roata cu celelalte roți ale altor rutieri — fiecare roată este propria referință.</string>
+    <string name="info_s1_limit4">Indicatorii sunt relativi, nu absoluți: un R_eq ridicat nu înseamnă că bateria este proastă în sine — doar că a derivat față de propriul nivel de referință din trecut. Și R_eq este un substitut, nu o rezistență măsurată: este dedus din cât de mult scade tensiunea pachetului sub sarcină, deci citește-l ca un index al cât de greu este să împingi curentul prin întregul circuit de putere, nu ca ohmi pe care i-ai putea verifica cu un multimetru.</string>
+    <string name="info_s2_title">Cum acționezi în funcție de rezultate</string>
+    <string name="info_s2_intro">Alarmele compară fiecare cursă nouă cu istoricul aceleiși roți. Aplicația calculează o medie și o dispersie tipică din toate cursele anterioare și marchează cât de departe sunt valorile recente de acest nivel de referință:</string>
+    <string name="info_s2_alarm_danger_label">Pericol — în mod clar anormal</string>
+    <string name="info_s2_alarm_danger_desc">Valoarea este mult în afara intervalului normal pentru această roată. Redu condusul agresiv (accelerare puternică, condus cu baterie descărcată), verifică conectorii și ia în considerare o inspecție profesională înainte de orice drum lung.</string>
+    <string name="info_s2_alarm_orange_label">Avertisment — derivă incipientă</string>
+    <string name="info_s2_alarm_orange_desc">Valoarea se îndepărtează de nivelul său de referință. Nimic urgent, dar merită urmărit. Verifică mai des.</string>
+    <string name="info_s2_alarm_green_label">Normal — în intervalul așteptat</string>
+    <string name="info_s2_alarm_green_desc">Metrici în intervalul așteptat pentru istoricul acestei roți.</string>
+    <string name="info_s2_action">Când o alarmă de pericol se declanșează pe R_eq sau R_batt: evită condusul cu bateria aproape goală, evită condusul greu susținut (urcări abrupte, sarcină mare). Folosește graficele de trend și CUSUM (un algoritm statistic care detectează când o derivă lentă devine semnificativă) pentru a găsi când a început degradarea.</string>
+    <string name="info_s3_title">De unde știe aplicația cum arată rezistența „normală“</string>
+    <string name="info_s3_intro">Pentru a ști dacă rezistența măsurată este alarmantă, aplicația are nevoie de o referință: ce ar măsura un pachet nou sănătos de același tip? O estimează automat din tensiunea maximă văzută în jurnalele tale — nu trebuie să introduci manual modelul celulei. O tensiune mai mare a pachetului înseamnă mai multe celule în serie, ceea ce înseamnă rezistență totală mai mare.\n\nDin acea tensiune maximă, aplicația deduce numărul de celule în serie și caută o rezistență internă tipică pentru celule noi din acea chimie (format 18650 sau 21700) din fișe de date publice.</string>
+    <string name="info_s3_formula">R_pack_nominal = S × r_cell / P\n\nunde S = numărul de celule în serie, P = numărul de ramuri paralele (configurabil, implicit 1)</string>
+    <string name="info_s3_detail">Această valoare de referință acționează ca plasă de siguranță absolută: chiar dacă roata ta a măsurat mereu sus (deci nivelul de referință statistic este deja deplasat), se declanșează o alarmă dacă R_eq depășește un multiplu configurabil al valorii așteptate pentru un pachet nou (implicit 1,8×). Aceasta prinde roțile care erau deja degradate când ai început să înregistrezi.</string>
+    <string name="info_s3_example_title">Exemplu</string>
+    <string name="info_s3_example">O roată de 100 V are de obicei celule 24S. Cu r_cell = 80 mΩ (21700 proaspete) și P = 1: R_nominal = 24 × 0,080 / 1 = 1,92 Ω. Un R_eq_median măsurat de 3,5 Ω ar fi ~1,8× nominal, declanșând alarma absolută.</string>
+    <string name="info_s3_note">Valoarea P se setează în dialogul de configurare MOSFET (câmpul „N celule paralele”). Nu afectează calculul rezistenței — doar pragul de alarmă R_nominal.</string>
+    <string name="info_s4_title">Metricile cheie și cum să-i citești</string>
+    <string name="info_m1_name">R_eq_median (mΩ)</string>
+    <string name="info_m1_desc">Numărul principal de sănătate — un index substitut, nu o rezistență pe care ai putea-o măsura cu un multimetru. Urmărește cât de mult se opune întregul circuit de putere fluxului de curent în timpul unei curse — ca frecarea într-o țeavă. Mai mare = mai multă rezistență = mai multă tensiune pierdută sub sarcină = marjă de siguranță mai mică.\n\nCalculat ca mediana tuturor eșantioanelor de viteză mare și sarcină mare dintr-o cursă.</string>
+    <string name="info_m1_interp">R_eq_median este declanșatorul principal de alarme. Captează degradarea indiferent de origine — celule, tranzistoare de putere (MOSFET) sau cablaj — dar nu îți spune ce cedează.\n\nPentru a atribui deriva: SAG și R_batt în creștere indică celulele; temp_board_max în creștere cu SAG stabil indică MOSFET-urile. Celelalte metrici explică ceea ce R_eq_median rezumă.</string>
+    <string name="info_m2_name">R_batt_median_25C (mΩ)</string>
+    <string name="info_m2_desc">Rezistența doar a celulelor — cu contribuția tranzistoarelor de putere (MOSFET) și a cablajului scăzută. Corectată termic la 25°C pentru ca cursele de iarnă și vară să fie comparabile.\n\nDisponibilă doar dacă ai introdus parametrii MOSFET în setări. Fără ei, se afișează R_eq_median_25C — care include întregul circuit.</string>
+    <string name="info_m2_interp">Creștere lentă pe sute de curse = îmbătrânire normală a celulelor. Salt brusc = posibilă defectare a unei celule, conector defect sau defect BMS (sistem de management al bateriei). Plat în timp ce R_eq crește = celulele sunt în regulă, uită-te la MOSFET-uri sau cablaj.</string>
+    <string name="info_m3_name">R_mosfet_hot (mΩ)</string>
+    <string name="info_m3_desc">Rezistența estimată a tranzistoarelor de putere (MOSFET) la temperatura lor de funcționare. Calculată din rezistența de conducție din fișa de date pe care ai introdus-o, scalată după cât de mult crește rezistența cu căldura. Acesta este un model fix — nu se actualizează pe măsură ce tranzistoarele îmbătrânesc.</string>
+    <string name="info_m3_interp">Deoarece R_ds(on)_25°C este o constantă fixă în model, R_mosfet_hot nu urmărește direct îmbătrânirea MOSFET-urilor. Ceea ce captează este variația termică în jurul acelui nivel de referință fix.\n\nDegradarea reală a MOSFET-urilor (rezistență de conducție crescută din cauza uzurii oxidului, oboselii firelor etc.) va apărea în R_eq_median care crește în timp — nu în R_mosfet_hot singur.\n\nSemnătura diagnostică a defectării MOSFET este: R_eq_median în creștere + temp_board_max în creștere la condiții de putere comparabile + SAG rămâne relativ stabil (celulele încă sănătoase). Dacă SAG și R_batt cresc și ele, degradarea este mai răspândită.</string>
+    <string name="info_m4_name">sag_95p / sag_max (V)</string>
+    <string name="info_m4_desc">Cât de mult scade tensiunea sub sarcină grea. Ca și cum ai strânge o sticlă rigidă de apă: un pachet care îmbătrânește trebuie să muncească mai din greu pentru a împinge același curent, iar tensiunea se prăbușește mai mult. Măsurat ca diferența dintre tensiunea de repaus și tensiunea reală în momentele de cerere mare.</string>
+    <string name="info_m4_interp">Un sag mare micșorează distanța dintre tensiunea reală și pragul de deconectare al firmware-ului. Deosebit de periculos la baterie scăzută sau pe vreme rece — firmware-ul poate tăia neașteptat alimentarea la accelerare puternică.</string>
+    <string name="info_m5_name">v_min_strong (V)</string>
+    <string name="info_m5_desc">Cea mai joasă tensiune la care a ajuns pachetul într-un moment de sarcină grea. Cu cât aceasta se apropie mai mult de tensiunea de deconectare a firmware-ului tău, cu atât ai mai puțină marjă înainte de o tăiere bruscă a alimentării.</string>
+    <string name="info_m5_interp">În scădere în timp = marja de siguranță se micșorează. O valoare sub pragul de deconectare al firmware-ului tău înseamnă că o tăiere bruscă a alimentării este posibilă la accelerare puternică.</string>
+    <string name="info_m6_name">temp_board_max (°C)</string>
+    <string name="info_m6_desc">Cea mai mare temperatură la care a ajuns placa controlerului în timpul unei curse. Folosită ca substitut pentru temperatura din interiorul tranzistoarelor de putere, care lucrează mai fierbinte decât suprafața plăcii dar nu pot fi măsurate direct din jurnale.</string>
+    <string name="info_m6_interp">Un trend ascendent la intensitate similară de condus înseamnă că căldura se acumulează mai repede decât înainte — un semn de conductivitate termică degradată (pastă termică uscată, tranzistoare îmbătrânite). Temperaturile ridicate susținute accelerează defectarea.</string>
+    <string name="info_m7_name">i_95p / i_max (A)</string>
+    <string name="info_m7_desc">Cât de tare este împins pachetul electric. Curent mare = stres mare atât pentru celule cât și pentru tranzistoarele de putere.</string>
+    <string name="info_m7_interp">Alarmele pe aceste metrici indică sesiuni de condus neobișnuit de agresive (accelerare mare, teren abrupt). Curenții mari accelerează atât degradarea bateriei cât și a MOSFET-urilor.</string>
+    <string name="info_footer">EUC SoH este software de cercetare cu sursă deschisă. Rezultatele sunt doar orientative. Prioritizează întotdeauna siguranța și consultă un tehnician calificat pentru deciziile de întreținere.</string>
+    <string name="info_m8_name">I_phase2_Int (A²·s/km)</string>
+    <string name="info_m8_desc">O măsură a sarcinii termice totale trimise prin etajul de putere per cursă. Dublarea curentului pătrublește căldura (efectul curent²) — deci o sesiune scurtă agresivă poate purta mai multă greutate termică decât una lungă liniștită. Normalizată per kilometru pentru comparare corectă între curse.</string>
+    <string name="info_m8_interp">Fiecare punct este o cursă. Un vârf înseamnă că sesiunea a fost intensă electric. Linia întreruptă (axa dreaptă) acumulează doza termică totală de la cursa 1 până azi — folosește-o pentru a evalua istoricul general de stres al roții tale.\n\nDisponibilă doar când aplicația ta de înregistrare înregistrează curentul de fază (EUC World sau WheelLog cu acea coloană activată).</string>
+    <string name="info_s5_title">Citirea graficelor: exemple</string>
+    <string name="info_graph_ok_title">Profil normal — roată stabilă</string>
+    <string name="info_graph_ok_desc">R_eq_median fluctuează în jurul unui nivel de referință plat de-a lungul a mii de kilometri. Punctele rămân în interiorul benzii verde-portocalii fără trend ascendent. Așa arată un pachet sănătos, stabil.</string>
+    <string name="info_graph_ko_title">Profil anormal — derivă pronunțată</string>
+    <string name="info_graph_ko_desc">R_eq_median crește constant de la ~0,12 Ω la peste 0,40 Ω pe 27.000 km, traversând banda de avertisment și în final pragul de Pericol. Sesiunile recente se ridică brusc. Aceasta este degradare accelerată — rata de creștere contează la fel de mult ca valoarea absolută.</string>
+    <string name="info_graph_legend_green">Linia verde: banda −1σ (sub medie)</string>
+    <string name="info_graph_legend_orange">Linia portocalie: pragul +1σ (avertisment timpuriu)</string>
+    <string name="info_graph_legend_red">Linia roșie întreruptă: pragul de Pericol (µ + 2σ sau absolut)</string>
+    <string name="files_open_with">Deschide cu…</string>
+    <string name="darknessbot_toggle_label">Include fișiere DarknessBot (.dbb)</string>
+    <string name="darknessbot_warning_title">Date DarknessBot — acuratețe limitată</string>
+    <string name="darknessbot_warning_body">DarknessBot nu distinge curentul de fază de curentul bateriei. Dacă roata ta expune curent de fază (în special Gotway/Begode), calculele R_eq și R_batt vor fi fizic incorecte.\n\nActivează doar pentru explorare — nu-l folosi pentru a diagnoza starea reală de sănătate a bateriei.</string>
+    <string name="darknessbot_warning_confirm">Activează oricum</string>
+    <string name="darknessbot_warning_cancel">Anulează</string>
+    <string name="import_archive_button">Importă arhivă</string>
+    <string name="import_confirm_title">Importă arhivă</string>
+    <string name="import_confirm_file">Fișier: %1$s</string>
+    <string name="import_confirm_wheel_mac">MAC roată: %1$s</string>
+    <string name="import_confirm_file_count">Fișiere în arhivă: %1$d</string>
+    <string name="import_confirm_no_manifest">Această arhivă nu conține un manifest valid. Nu a fost creată de EUC SoH.</string>
+    <string name="import_confirm_warning">Importă doar arhive create de EUC SoH (format nume fișier: WheelName_SoH_YYYYMMDD_HHMMSS.zip). Integritatea arhivei va fi verificată înainte de extragere.</string>
+    <string name="import_confirm_extract">Extrage</string>
+    <string name="import_reading_manifest">Se citește arhiva…</string>
+    <string name="import_success_title">Import reușit</string>
+    <string name="import_success_body">Rotă importată: %1$s</string>
+    <string name="import_error_title">Import eșuat</string>
+    <string name="import_error_manifest_missing">Această arhivă nu conține un manifest. Nu a fost creată de EUC SoH sau arhiva este coruptă.</string>
+    <string name="import_error_hmac_invalid">Semnătura arhivei este invalidă. Arhiva ar fi putut fi modificată în afara EUC SoH.</string>
+    <string name="import_error_file_corrupted">Unul sau mai multe fișiere din arhivă sunt corupte. Suma de control SHA-256 nu se potrivește.</string>
+    <string name="info_s6_title">Cum sunt calculate metricile</string>
+    <string name="info_s6_req_title">R_eq — substitut de sarcină echivalentă</string>
+    <string name="info_req_proxy_note">R_eq nu este o rezistență pe care ai putea-o măsura cu un multimetru. Este dedus din cât de mult scade tensiunea pachetului în timp ce roata trage curent, deci îmbină celulele, tranzistoarele de putere, cablajul și conectorii într-un singur număr — și se mișcă și cu temperatura, starea de încărcare și cât de tare ai condus. Lucrarea pe care se bazează această aplicație îl numește Equivalent Load Proxy (ELP) exact din acest motiv. Tratează-l ca pe un index pe care îl urmărești față de propriul tău istoric, nu ca pe o rezistență absolută în ohmi.</string>
+    <string name="info_s6_req_body">Legea lui Ohm: căderea de tensiune = curent × rezistență. Când roata trage curent, tensiunea pachetului scade sub ceea ce ar fi în repaus. Cu cât scade mai mult pentru același curent, cu atât rezistența este mai mare.\n\nPentru fiecare cursă, aplicația alege eșantioane la viteză &gt; 20 km/h cu un consum de curent semnificativ:\n\nR_eq = (V_idle − V_measured) / |I_battery|\n\nV_idle este tensiunea locală de repaus (reconstruită din moment scurte de curent mic în timpul cursei). R_eq_median este mediana tuturor valorilor per eșantion de-a lungul cursei.</string>
+    <string name="info_s6_vidle_title">V_idle — tensiune locală fără sarcină</string>
+    <string name="info_s6_vidle_body">Tensiunea de repaus a unei baterii se schimbă pe măsură ce se descarcă (efectul stării de încărcare). Folosirea unei singure tensiuni de la începutul unei curse ar introduce erori pe sesiuni lungi.\n\nAplicația găsește momente scurte în care curentul este aproape de zero (|I| &lt; 3 A timp de cel puțin 5 s, fără oscilație bruscă de tensiune) și interpolează o curbă netedă prin ele. Aceasta oferă o tensiune locală de repaus pentru fiecare moment al cursei, urmărind SoC în mod natural fără o măsurare explicită SoC.</string>
+    <string name="info_s6_mosfet_title">R_mosfet și R_batt — împărțirea rezistenței</string>
+    <string name="info_s6_mosfet_body">R_eq_median se calculează întotdeauna. Apoi este normalizată la 25°C prin Arrhenius, dând reqMedian25C — substitutul corectat termic al sarcinii echivalente pentru întregul circuit (celule + MOSFET + cablaj).\n\nR_batt (rezistența bateriei izolată de restul) se calculează doar cu parametri MOSFET configurați:\nR_mosfet(T) = R_ds(on)_25°C × (1 + α × (T − 25)) + R_wiring\nR_batt = max(0, R_eq_median − R_mosfet(T_board))\nR_batt_median_25C = corecția Arrhenius a lui R_batt\n\nFără configurare MOSFET, R_batt și R_batt_median_25C nu se afișează. Codul nu presupune R_eq ≈ R_batt — pur și simplu nu încearcă împărțirea.</string>
+    <string name="info_s6_arrhenius_title">Corecție de temperatură la 25°C</string>
+    <string name="info_s6_arrhenius_body">O baterie rece măsoară o rezistență internă mai mare decât una caldă — chiar în stare ideală. Pentru ca cursele să fie comparabile între sezoane, R_batt este corectată la temperatura de referință de 25°C.\n\nCorecția folosește ecuația lui Arrhenius (un model chimic standard pentru cum vitezele — și rezistența — se schimbă cu temperatura):\n\nR_25°C = R_measured / exp((Ea/R_gas) × (1/T_meas − 1/298.15))\n\nEa (energia de activare) este implicit 20 kJ/mol, tipic pentru Li-ion. Dacă jurnalele tale acoperă cel puțin 5 °C variație de temperatură, aplicația poate calibra Ea automat din propriul tău istoric de condus.</string>
+    <string name="info_s6_i2int_title">I_phase2_Int — doză termică</string>
+    <string name="info_s6_i2int_body">Această metrică integrează pătratul curentului de fază pe durata cursei:\n\nI²_int = (∫ I_phase² dt) / T_ride\n\nIntegrala este calculată cu regula trapezului folosind marcajele reale de timp când sunt disponibile, sau cu un pas de rezervă de 0,1 s. Ridicarea curentului la pătrat îl face proporțional cu încălzirea Joule — dublarea curentului pătrublește căldura. Normalizarea pe timpul cursei face comparabile la nivelul cursei o sesiune lungă liniștită și una scurtă agresivă.\n\nGraficul arată atât doza per cursă (axa stângă) cât și suma cumulată de la cursa 1 la N (axa dreaptă, linie întreruptă gri).\n\nI_phase2_Int este disponibil doar când loggerul tău salvează curentul de fază (EUC World sau WheelLog cu acea coloană activată).</string>
+    <string name="info_expand_label">Detalii tehnice</string>
+    <string name="info_collapse_label">Ascunde detaliile</string>
+    <string name="info_s3_tech">R_pack_nominal = S × r_cell / P\n\nS = numărul de celule în serie (dedus din tensiunea maximă a pachetului)\nP = numărul de ramuri paralele de celule (configurabil, implicit 1)\nr_cell = rezistență internă DC tipică pentru o celulă nouă din chimia identificată\n\nValoarea P se setează în dialogul de configurare MOSFET. Nu afectează calculul rezistenței — doar multiplul pragului de alarmă R_nominal.</string>
+    <string name="info_m3_tech">R_mosfet_hot = R_ds(on)_25°C × (1 + α × (T_board − 25)) + R_wiring\n\nR_ds(on)_25°C = rezistența de conducție din fișa de date MOSFET (introdusă în setări)\nα = coeficient termic liniar (implicit 0,007 /°C pentru MOSFET-uri de siliciu)\nR_wiring = estimare a rezistenței cablajului (configurabil)\n\nDeoarece R_ds(on)_25°C este o constantă, R_mosfet_hot nu urmărește îmbătrânirea tranzistoarelor. Degradarea reală apare ca R_eq_median în creștere în timp ce R_mosfet_hot rămâne plat.</string>
+    <string name="info_s6_mosfet_tech">R_eq_median se calculează întotdeauna. Este normalizată la 25°C prin Arrhenius, dând R_eq_median_25C.\n\nCând parametrii MOSFET sunt configurați:\n  R_mosfet(T) = R_ds(on)_25°C × (1 + α × (T − 25)) + R_wiring\n  R_batt = max(0, R_eq_median − R_mosfet(T_board))\n  R_batt_median_25C = corecția Arrhenius a lui R_batt\n\nFără configurare MOSFET, R_batt și R_batt_median_25C nu se calculează — codul nu presupune R_eq ≈ R_batt.</string>
+    <string name="info_s6_i2int_tech">I²_int = (∫ I_phase² dt) / T_ride\n\nIntegrala este calculată cu regula trapezului folosind marcajele reale de timp când sunt disponibile, sau cu un pas de rezervă de 0,1 s. Ridicarea curentului la pătrat face metrica proporțională cu încălzirea Joule (P = R·I²). Normalizarea pe timpul cursei face comparabile la nivelul cursei cursele lungi liniștite cu cele scurte agresive.\n\nGraficul arată atât doza per cursă (axa stângă) cât și suma cumulată de la cursa 1 la N (axa dreaptă, linie întreruptă gri).</string>
+    <string name="import_warn_title">Importă arhivă EUC SoH</string>
+    <string name="import_warn_body">Pot fi importate doar arhive exportate de EUC SoH. Arhiva va fi verificată înainte de extragere — orice arhivă care nu trece verificarea este respinsă.</string>
+    <string name="import_warn_filename_example">WheelName_SoH_YYYYMMDD_HHMMSS.zip</string>
+    <string name="import_warn_continue">Alege arhiva</string>
+    <string name="import_extracting_title">Se extrage arhiva…</string>
+    <string name="onboarding_next">Următorul</string>
+    <string name="onboarding_prev">Înapoi</string>
+    <string name="onboarding_finish">Finalizează</string>
+    <string name="onboarding_skip">Omite</string>
+    <string name="onboarding_welcome_title">Bine ai venit la EUC SoH Analyzer</string>
+    <string name="onboarding_welcome_body">Această aplicație analizează jurnalele tale de curse EUC pentru a urmări în timp starea de sănătate a bateriei și a electronicii de putere.\nSă facem o trecere rapidă prin funcțiile principale.</string>
+    <string name="onboarding_scan_title">Scanează-ți jurnalele</string>
+    <string name="onboarding_scan_body">Apasă Reîmprospătează pentru a căuta fișiere de jurnal WheelLog, EUC World și DarknessBot pe dispozitiv.\nRotile detectate apar în lista de mai jos.</string>
+    <string name="onboarding_info_title">Citește secțiunea informativă</string>
+    <string name="onboarding_info_body">Citește secțiunea informativă pentru a înțelege cum funcționează aplicația și ce calculează ea exact.</string>
+    <string name="onboarding_darknessbot_title">Comutator DarknessBot</string>
+    <string name="onboarding_darknessbot_body">Activează acest comutator pentru a include fișierele DarknessBot (.dbb) în analiză.\nNotă: datele DarknessBot au acuratețe limitată pentru anumite mărci de roți.</string>
+    <string name="onboarding_import_title">Importă arhivă EUC SoH</string>
+    <string name="onboarding_import_body">Alege o arhivă EUC SoH pentru a importa date pe telefon și a atașa istoricul unei roți analizei</string>
+    <string name="onboarding_analyze_title">Analizează o roată</string>
+    <string name="onboarding_analyze_body">Alege o roată din listă, apoi apasă butonul Analizează pentru a porni analiza SoH. Rezultatele apar când procesarea este gata.</string>
+    <string name="onboarding_export_title">Exportă-ți rezultatele</string>
+    <string name="onboarding_export_body">După analiză poți exporta rezultatele ca PDF, CSV sau arhivă ZIP completă din ecranul de rezultate.</string>
+    <string name="onboarding_results_welcome_title">Prezentare generală a rezultatelor</string>
+    <string name="onboarding_results_welcome_body">Acest ecran afișează metricile SoH ale roții selectate.\nPoți vedea date detaliate, grafice și poți exporta rapoarte.</string>
+    <string name="onboarding_results_files_title">Detalii fișiere</string>
+    <string name="onboarding_results_files_body">Apasă butonul de fișiere pentru a vedea fișierele de jurnal folosite sau respinse pentru analiză.</string>
+    <string name="onboarding_results_charts_title">Grafice</string>
+    <string name="onboarding_results_charts_body">Apasă butonul Grafice pentru a vedea graficele Gauss, Trend, CUSUM și Punct de inflexiune pentru metricile roții tale.</string>
+    <string name="onboarding_results_export_pdf_title">Exportă PDF</string>
+    <string name="onboarding_results_export_pdf_body">Apasă pictograma PDF pentru a exporta un PDF cu rezultate detaliate ale analizei, inclusiv datele și toate imaginile graficelor.</string>
+    <string name="onboarding_results_export_csv_title">Exportă CSV</string>
+    <string name="onboarding_results_export_csv_body">Apasă pictograma CSV pentru a exporta un CSV cu un rezumat al analizei.</string>
+    <string name="onboarding_results_export_archive_title">Exportă arhiva</string>
+    <string name="onboarding_results_export_archive_body">Apasă pictograma de arhivă pentru a exporta un ZIP cu raport PDF, date CSV și toate imaginile graficelor.</string>
+    <string name="onboarding_results_export_share_title">Partajează rezultatele</string>
+    <string name="onboarding_results_export_share_body">Când ai generat un fișier (csv, pdf sau zip), îl poți partaja cu butonul Partajează. Butonul Partajează trimite doar ultimul fișier generat</string>
+    <string name="onboarding_help_cd">Afișează ghidul de bun venit</string>
+    <string name="import_error_unsupported_version">Această arhivă a fost scrisă de o versiune mai nouă a aplicației. Actualizează EUC SoH pentru a o deschide.</string>
+    <string name="import_error_unexpected_entry">Arhiva conține un fișier pe care manifestul său nu îl declară. Este posibil să fi fost falsificată.</string>
+    <string name="unknown_wheel">roată necunoscută</string>
 </resources>

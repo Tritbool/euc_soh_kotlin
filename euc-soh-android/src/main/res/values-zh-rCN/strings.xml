@@ -113,4 +113,152 @@
     <string name="mosfet_current_nparallel">并联：%1$dP</string>
     <string name="analyzing_phase">分析中</string>
     <string name="calibrating_phase">校准中</string>
+
+    <!-- Translations of the info screen, onboarding and import texts -->
+    <string name="analyze_button_mock">分析</string>
+    <string name="info_title">关于 EUC SoH</string>
+    <string name="offline_claim">隐私优先</string>
+    <string name="offline_claim_exlain">EUC SoH 专注于通过本地解析 EUC 日志来计算统计数据。所有操作都在您的设备上进行并保留在设备中。</string>
+    <string name="offline_claim_text" formatted="false">EUC SoH 可 100% 离线运行</string>
+    <string name="offline_claim_b1">不收集数据</string>
+    <string name="offline_claim_b2">不进行网络交换</string>
+    <string name="offline_claim_b3">不使用闭源软件 </string>
+    <string name="offline_claim_b4">不涉及第三方</string>
+    <string name="info_s1_title">本工具能做什么——以及不能做什么</string>
+    <string name="info_s1_does">EUC SoH 读取由 WheelLog 或 EUC World 生成的 CSV 日志，并跟踪您的电池组在数千公里中的表现。核心问题是：电池组是否越来越难通过电流？就像一节旧的 AA 电池仍能显示 1.5 V，却再也点不亮一颗高亮度 LED：老化的 EUC 电池组会失去干净输出电流的能力——负载下电压跌落更大，发热升高。EUC SoH 每次骑行都会测量这一漂移，并在其越过有意义的阈值时提醒您。</string>
+    <string name="info_s1_does_not_title">它不会做什么：</string>
+    <string name="info_s1_limit1">它不会预测精确的剩余寿命。</string>
+    <string name="info_s1_limit2">它不会取代实际测试（示波器、受控的充放电循环，或 BMS——电池管理系统——诊断工具）。</string>
+    <string name="info_s1_limit3">它不会把您的独轮车与其他骑手的比较——每辆车都是自己的基准。</string>
+    <string name="info_s1_limit4">各项指标是相对的，而非绝对的：较高的 R_eq 并不表示电池本身差——只表示它已偏离自身过去的基准。而且 R_eq 是一个代理量，不是测得的电阻：它由负载下电池电压跌落多少推算得出，因此应把它当作一个指数来理解，反映整个功率回路推动电流的难易程度，而不是您能用万用表测出的欧姆值。</string>
+    <string name="info_s2_title">如何根据结果采取行动</string>
+    <string name="info_s2_intro">警报会将每次新骑行与同一辆车的历史进行比较。应用根据以往所有骑行计算平均值和典型离散度，并标出最新值偏离该基准的程度：</string>
+    <string name="info_s2_alarm_danger_label">危险——明显异常</string>
+    <string name="info_s2_alarm_danger_desc">该值远超这辆车的正常范围。请减少激烈骑行（急加速、低电量骑行），检查您的接插件，并在长途出行前考虑进行专业检查。</string>
+    <string name="info_s2_alarm_orange_label">警告——早期漂移</string>
+    <string name="info_s2_alarm_orange_desc">该值正在偏离其基准。并无紧急情况，但值得留意。请更频繁地检查。</string>
+    <string name="info_s2_alarm_green_label">正常——在预期范围内</string>
+    <string name="info_s2_alarm_green_desc">指标处于该车历史预期范围内。</string>
+    <string name="info_s2_action">当 R_eq 或 R_batt 触发危险警报时：避免在电池几乎耗尽时骑行，避免持续高强度骑行（陡坡、重载）。使用趋势图和 CUSUM 图（一种统计算法，可发现缓慢漂移何时变得显著）来找出性能下降的起点。</string>
+    <string name="info_s3_title">应用如何知道“正常”电阻是什么样子</string>
+    <string name="info_s3_intro">要知道您测得的电阻是否令人担忧，应用需要一个参照：同类型一块健康的新电池组会测出多少？它会根据您日志中出现的最高电压自动估算——无需手动输入电芯型号。更高的电池电压意味着更多串联电芯，也就意味着更高的总电阻。\n\n应用由该最高电压推导出串联电芯数量，并从公开数据手册中查表得到该化学体系（18650 或 21700 规格）新电芯的典型内阻。</string>
+    <string name="info_s3_formula">R_pack_nominal = S × r_cell / P\n\n其中 S = 串联电芯数，P = 并联支路数（可配置，默认 1）</string>
+    <string name="info_s3_detail">这一参照值充当绝对安全网：即使您的车辆一直测出高值（即统计基准本身已经偏移），只要 R_eq 超过新电池组预期值的可配置倍数（默认 1.8×），仍会触发警报。这能捕获在您开始记录时就已退化的车辆。</string>
+    <string name="info_s3_example_title">示例</string>
+    <string name="info_s3_example">一辆 100V 车辆通常采用 24S 电芯。当 r_cell = 80 mΩ（全新 21700）且 P = 1 时：R_nominal = 24 × 0.080 / 1 = 1.92 Ω。若测得 R_eq_median 为 3.5 Ω，约为标称值的 ~1.8×，将触发绝对警报。</string>
+    <string name="info_s3_note">P 值在 MOSFET 配置对话框中设置（“N 个并联电芯”字段）。它不影响电阻计算——只影响 R_nominal 警报阈值。</string>
+    <string name="info_s4_title">关键指标及其解读</string>
+    <string name="info_m1_name">R_eq_median (mΩ)</string>
+    <string name="info_m1_desc">最主要的健康数值——一个代理指数，而非您能用万用表测出的电阻。它跟踪整个功率回路在骑行中对电流流动的阻碍程度——如同管道中的摩擦。越高 = 电阻越大 = 负载下损失的电压越多 = 安全余量越小。\n\n按一次骑行中所有高速、高负载样本的中位数计算。</string>
+    <string name="info_m1_interp">R_eq_median 是主要的警报触发源。无论来源如何，它都能捕捉性能下降——电芯、功率晶体管（MOSFET）或走线——但它不会告诉您具体是什么在失效。\n\n若要定位漂移来源：SAG 与 R_batt 上升指向电芯；在 SAG 稳定时 temp_board_max 上升则指向 MOSFET。其他指标解释了 R_eq_median 所概括的内容。</string>
+    <string name="info_m2_name">R_batt_median_25C (mΩ)</string>
+    <string name="info_m2_desc">仅电芯的电阻——已扣除功率晶体管（MOSFET）和走线的贡献。已按温度校正到 25°C，使冬季与夏季骑行可以比较。\n\n仅当您在设置中输入了 MOSFET 参数时可用。否则显示 R_eq_median_25C——它包含整个回路。</string>
+    <string name="info_m2_interp">数百次骑行中缓慢上升 = 电芯正常老化。突然跳升 = 可能电芯故障、接插件不良或 BMS（电池管理系统）故障。保持平稳而 R_eq 上升 = 电芯正常，请查看 MOSFET 或走线。</string>
+    <string name="info_m3_name">R_mosfet_hot (mΩ)</string>
+    <string name="info_m3_desc">功率晶体管（MOSFET）在其工作温度下的估算电阻。由您输入的数据手册导通电阻计算，并按电阻随温度升高的幅度进行缩放。这是一个固定模型——不会随晶体管老化而更新。</string>
+    <string name="info_m3_interp">由于 R_ds(on)_25°C 在模型中是固定常数，R_mosfet_hot 不会直接跟踪 MOSFET 老化。它捕捉的是围绕该固定基准的热变化。\n\n真实的 MOSFET 退化（因氧化层磨损、键合疲劳等导致导通电阻增大）会表现为 R_eq_median 随时间上升——而不是 R_mosfet_hot 本身。\n\nMOSFET 故障的诊断特征是：R_eq_median 上升 + 在可比功率条件下 temp_board_max 上升 + SAG 保持相对稳定（电芯仍然健康）。如果 SAG 和 R_batt 也上升，则退化范围更广。</string>
+    <string name="info_m4_name">sag_95p / sag_max (V)</string>
+    <string name="info_m4_desc">电压在重负载下跌落多少。就像挤压一个硬水瓶：老化的电池组必须更费力才能推动同样的电流，电压塌陷得更厉害。以静置电压与高需求时刻实际电压之间的差值来衡量。</string>
+    <string name="info_m4_interp">较大的 sag 会缩小实际电压与固件切断阈值之间的差距。在低电量或寒冷天气下尤其危险——固件可能在急加速时意外切断动力。</string>
+    <string name="info_m5_name">v_min_strong (V)</string>
+    <string name="info_m5_desc">电池组在重负载时刻达到的最低电压。该值越接近您固件的切断电压，您在突然断电之前的余量就越小。</string>
+    <string name="info_m5_interp">随时间下降 = 安全余量在缩小。数值低于您固件的切断阈值，意味着急加速时可能突然断电。</string>
+    <string name="info_m6_name">temp_board_max (°C)</string>
+    <string name="info_m6_desc">骑行中控制器电路板达到的最高温度。用作功率晶体管内部温度的代理，它们比电路板表面更热，但无法从日志中直接测得。</string>
+    <string name="info_m6_interp">在相似骑行强度下呈上升趋势，意味着热量比以前积累得更快——这是导热性能退化的迹象（导热硅脂干涸、晶体管老化）。持续高温会加速失效。</string>
+    <string name="info_m7_name">i_95p / i_max (A)</string>
+    <string name="info_m7_desc">电池组在电气上被推动的程度。大电流 = 电芯和功率晶体管都承受高应力。</string>
+    <string name="info_m7_interp">这些指标上的警报表示出现了异常激烈的骑行（大加速度、陡峭地形）。大电流会同时加速电池和 MOSFET 的退化。</string>
+    <string name="info_footer">EUC SoH 是开源研究软件。结果仅供参考。请务必把安全放在首位，并在做出维护决定前咨询合格的技术人员。</string>
+    <string name="info_m8_name">I_phase2_Int (A²·s/km)</string>
+    <string name="info_m8_desc">每次骑行中经过功率级的总热负荷度量。电流加倍会使热量变为四倍（电流² 效应）——因此一次短暂的激烈骑行可能比一次漫长的平稳骑行承载更多热负荷。按每公里归一化，以便在不同骑行之间公平比较。</string>
+    <string name="info_m8_interp">每个点代表一次骑行。出现峰值表示该次骑行在电气上很激烈。虚线（右轴）累计从第 1 次骑行到今天的总热剂量——用它来评估您车辆的整体应力历史。\n\n仅当您的记录应用记录相电流时可用（EUC World 或启用了该列的 WheelLog）。</string>
+    <string name="info_s5_title">读图示例</string>
+    <string name="info_graph_ok_title">正常曲线——稳定的车辆</string>
+    <string name="info_graph_ok_desc">R_eq_median 在数千公里中围绕一条平坦基准波动。各点保持在绿橙带内，没有上升趋势。健康的稳定电池组就是这样的。</string>
+    <string name="info_graph_ko_title">异常曲线——明显漂移</string>
+    <string name="info_graph_ko_desc">R_eq_median 在 27000 公里中从约 0.12 Ω 稳定上升到 0.40 Ω 以上，越过警告带，最终越过危险阈值。最近几次骑行急剧上冲。这是加速的性能退化——上升速率与绝对值同样重要。</string>
+    <string name="info_graph_legend_green">绿线：−1σ 带（低于平均值）</string>
+    <string name="info_graph_legend_orange">橙线：+1σ 阈值（早期预警）</string>
+    <string name="info_graph_legend_red">红色虚线：危险阈值（µ + 2σ 或绝对值）</string>
+    <string name="files_open_with">打开方式…</string>
+    <string name="darknessbot_toggle_label">包含 DarknessBot 文件（.dbb）</string>
+    <string name="darknessbot_warning_title">DarknessBot 数据——精度有限</string>
+    <string name="darknessbot_warning_body">DarknessBot 不区分相电流与电池电流。如果您的车辆提供相电流（尤其是 Gotway/Begode），R_eq 和 R_batt 的计算将在物理上不正确。\n\n仅供探索时启用——不要用于诊断真实的电池健康状态。</string>
+    <string name="darknessbot_warning_confirm">仍然启用</string>
+    <string name="darknessbot_warning_cancel">取消</string>
+    <string name="import_archive_button">导入归档</string>
+    <string name="import_confirm_title">导入归档</string>
+    <string name="import_confirm_file">文件：%1$s</string>
+    <string name="import_confirm_wheel_mac">车辆 MAC：%1$s</string>
+    <string name="import_confirm_file_count">归档中的文件数：%1$d</string>
+    <string name="import_confirm_no_manifest">此归档不包含有效的清单。它不是由 EUC SoH 创建的。</string>
+    <string name="import_confirm_warning">只导入由 EUC SoH 创建的归档（文件名格式：WheelName_SoH_YYYYMMDD_HHMMSS.zip）。解压前会校验归档完整性。</string>
+    <string name="import_confirm_extract">解压</string>
+    <string name="import_reading_manifest">正在读取归档…</string>
+    <string name="import_success_title">导入成功</string>
+    <string name="import_success_body">已导入的车辆：%1$s</string>
+    <string name="import_error_title">导入失败</string>
+    <string name="import_error_manifest_missing">此归档不包含清单。它不是由 EUC SoH 创建的，或归档已损坏。</string>
+    <string name="import_error_hmac_invalid">归档签名无效。该归档可能在 EUC SoH 之外被修改过。</string>
+    <string name="import_error_file_corrupted">归档中有一个或多个文件已损坏。SHA-256 校验和不匹配。</string>
+    <string name="info_s6_title">指标的计算方式</string>
+    <string name="info_s6_req_title">R_eq——等效负载代理</string>
+    <string name="info_req_proxy_note">R_eq 不是您能用万用表测出的电阻。它由车辆吸取电流时电池电压跌落多少推算得出，因此它把电芯、功率晶体管、走线和接插件合并成一个数值——而且它还会随温度、荷电状态以及您骑行的激烈程度而变化。本应用所依据的论文正因此把它称为等效负载代理（Equivalent Load Proxy，ELP）。请把它当作一个相对于您自身历史来跟踪的指数，而不是以欧姆为单位的绝对电阻。</string>
+    <string name="info_s6_req_body">欧姆定律：电压降 = 电流 × 电阻。当车辆吸取电流时，电池电压会低于其静置时的数值。同样电流下跌落越大，电阻越高。\n\n对每次骑行，应用选取速度 &gt; 20 km/h 且具有明显电流抽取的样本：\n\nR_eq = (V_idle − V_measured) / |I_battery|\n\nV_idle 是局部静置电压（由骑行中短暂的低电流时刻重建）。R_eq_median 是整次骑行中所有逐样本数值的中位数。</string>
+    <string name="info_s6_vidle_title">V_idle——局部空载电压</string>
+    <string name="info_s6_vidle_body">电池的静置电压会随放电而变化（荷电状态效应）。只使用骑行开始时某一个电压会在长时间骑行中引入误差。\n\n应用会找出电流接近零的短暂时刻（|I| &lt; 3 A 至少 5 s，且无电压突变），并据此插值出一条平滑曲线。这为骑行的每一时刻都给出一个局部静置电压，从而在没有显式 SoC 测量的情况下自然跟踪 SoC。</string>
+    <string name="info_s6_mosfet_title">R_mosfet 与 R_batt——拆分电阻</string>
+    <string name="info_s6_mosfet_body">R_eq_median 始终会计算。随后通过 Arrhenius 归一化到 25°C，得到 reqMedian25C——它是整个回路（电芯 + MOSFET + 走线）等效负载的温度校正值。\n\n只有在配置了 MOSFET 参数时才计算 R_batt（从其余部分中分离出的电池电阻）：\nR_mosfet(T) = R_ds(on)_25°C × (1 + α × (T − 25)) + R_wiring\nR_batt = max(0, R_eq_median − R_mosfet(T_board))\nR_batt_median_25C = 对 R_batt 的 Arrhenius 校正\n\n未配置 MOSFET 时不显示 R_batt 和 R_batt_median_25C。代码不会假设 R_eq ≈ R_batt——它只是不去尝试拆分。</string>
+    <string name="info_s6_arrhenius_title">温度校正到 25°C</string>
+    <string name="info_s6_arrhenius_body">冷电池的实测内阻高于热电池——即使处于理想状态。为了使各季节的骑行可以比较，R_batt 会校正到 25°C 参考温度。\n\n该校正使用 Arrhenius 方程（一个描述速率——以及电阻——如何随温度变化的标准化学模型）：\n\nR_25°C = R_measured / exp((Ea/R_gas) × (1/T_meas − 1/298.15))\n\nEa（活化能）默认为 20 kJ/mol，是锂离子电池的典型值。如果您的日志覆盖至少 5 °C 的温度变化，应用可以根据您自身的骑行历史自动标定 Ea。</string>
+    <string name="info_s6_i2int_title">I_phase2_Int——热剂量</string>
+    <string name="info_s6_i2int_body">该指标对相电流的平方在骑行时间上积分：\n\nI²_int = (∫ I_phase² dt) / T_ride\n\n积分用梯形法则计算，有真实时间戳时使用真实时间戳，否则使用 0.1 s 的备用步长。电流取平方使其与焦耳热成正比——电流加倍热量变为四倍。按骑行时长归一化，使长时间平稳骑行与短时间激烈骑行在单次骑行层面可比。\n\n图表同时显示每次骑行的剂量（左轴）以及从第 1 次到第 N 次的累计总和（右轴，灰色虚线）。\n\n仅当您的记录器保存相电流时 I_phase2_Int 才可用（EUC World 或启用了该列的 WheelLog）。</string>
+    <string name="info_expand_label">技术细节</string>
+    <string name="info_collapse_label">隐藏细节</string>
+    <string name="info_s3_tech">R_pack_nominal = S × r_cell / P\n\nS = 串联电芯数（由电池最高电压推导）\nP = 并联电芯支路数（可配置，默认 1）\nr_cell = 所识别化学体系下新电芯的典型直流内阻\n\nP 值在 MOSFET 配置对话框中设置。它不影响电阻计算——只影响 R_nominal 警报阈值的倍数。</string>
+    <string name="info_m3_tech">R_mosfet_hot = R_ds(on)_25°C × (1 + α × (T_board − 25)) + R_wiring\n\nR_ds(on)_25°C = MOSFET 数据手册中的导通电阻（在设置中输入）\nα = 线性温度系数（硅 MOSFET 默认 0.007 /°C）\nR_wiring = 走线电阻的估计值（可配置）\n\n由于 R_ds(on)_25°C 是常数，R_mosfet_hot 不跟踪晶体管老化。真实的退化表现为 R_eq_median 上升，而 R_mosfet_hot 保持平稳。</string>
+    <string name="info_s6_mosfet_tech">R_eq_median 始终会计算。通过 Arrhenius 归一化到 25°C，得到 R_eq_median_25C。\n\n当 MOSFET 参数已配置时：\n  R_mosfet(T) = R_ds(on)_25°C × (1 + α × (T − 25)) + R_wiring\n  R_batt = max(0, R_eq_median − R_mosfet(T_board))\n  R_batt_median_25C = 对 R_batt 的 Arrhenius 校正\n\n未配置 MOSFET 时不计算 R_batt 和 R_batt_median_25C——代码不会假设 R_eq ≈ R_batt。</string>
+    <string name="info_s6_i2int_tech">I²_int = (∫ I_phase² dt) / T_ride\n\n积分用梯形法则计算，有真实时间戳时使用真实时间戳，否则使用 0.1 s 的备用步长。电流取平方使该指标与焦耳热成正比（P = R·I²）。按骑行时长归一化，使长时间平稳骑行与短时间激烈骑行在单次骑行层面可比。\n\n图表同时显示每次骑行的剂量（左轴）以及从第 1 次到第 N 次的累计总和（右轴，灰色虚线）。</string>
+    <string name="import_warn_title">导入 EUC SoH 归档</string>
+    <string name="import_warn_body">只能导入由 EUC SoH 导出的归档。解压前会校验归档——任何未通过校验的归档都会被拒绝。</string>
+    <string name="import_warn_filename_example">WheelName_SoH_YYYYMMDD_HHMMSS.zip</string>
+    <string name="import_warn_continue">选择归档</string>
+    <string name="import_extracting_title">正在解压归档…</string>
+    <string name="onboarding_next">下一步</string>
+    <string name="onboarding_prev">上一步</string>
+    <string name="onboarding_finish">完成</string>
+    <string name="onboarding_skip">跳过</string>
+    <string name="onboarding_welcome_title">欢迎使用 EUC SoH Analyzer</string>
+    <string name="onboarding_welcome_body">本应用分析您的 EUC 骑行日志，以跟踪电池和功率电子器件的健康状况随时间的变化。\n让我们快速了解一下主要功能。</string>
+    <string name="onboarding_scan_title">扫描您的日志</string>
+    <string name="onboarding_scan_body">点按“刷新”可在设备上查找 WheelLog、EUC World 和 DarknessBot 日志文件。\n检测到的车辆会显示在下方列表中。</string>
+    <string name="onboarding_info_title">阅读信息说明部分</string>
+    <string name="onboarding_info_body">请阅读信息说明部分，以了解应用的工作方式以及它究竟计算了什么。</string>
+    <string name="onboarding_darknessbot_title">DarknessBot 开关</string>
+    <string name="onboarding_darknessbot_body">启用此开关可将 DarknessBot 文件（.dbb）纳入分析。\n注意：对某些品牌的车辆，DarknessBot 数据的精度有限。</string>
+    <string name="onboarding_import_title">导入 EUC SoH 归档</string>
+    <string name="onboarding_import_body">选择一个 EUC SoH 归档，将数据导入手机，并把某辆车的数据历史并入分析</string>
+    <string name="onboarding_analyze_title">分析一辆车</string>
+    <string name="onboarding_analyze_body">从列表中选择一辆车，然后点按“分析”按钮开始 SoH 分析。处理完成后会显示结果。</string>
+    <string name="onboarding_export_title">导出您的结果</string>
+    <string name="onboarding_export_body">分析完成后，您可以在结果屏幕将结果导出为 PDF、CSV 或完整的 ZIP 归档。</string>
+    <string name="onboarding_results_welcome_title">结果概览</string>
+    <string name="onboarding_results_welcome_body">此屏幕显示所选车辆的 SoH 指标。\n您可以查看详细数据、图表并导出报告。</string>
+    <string name="onboarding_results_files_title">文件详情</string>
+    <string name="onboarding_results_files_body">点按文件按钮可查看分析所用或被拒绝的日志文件。</string>
+    <string name="onboarding_results_charts_title">图表</string>
+    <string name="onboarding_results_charts_body">点按“图表”按钮可查看您车辆各指标的高斯分布图、趋势图、CUSUM 图和拐点图。</string>
+    <string name="onboarding_results_export_pdf_title">导出 PDF</string>
+    <string name="onboarding_results_export_pdf_body">点按 PDF 图标可导出包含详细分析结果（包括数据和全部图表图像）的 PDF。</string>
+    <string name="onboarding_results_export_csv_title">导出 CSV</string>
+    <string name="onboarding_results_export_csv_body">点按 CSV 图标可导出包含分析摘要的 CSV。</string>
+    <string name="onboarding_results_export_archive_title">导出归档</string>
+    <string name="onboarding_results_export_archive_body">点按归档图标可导出包含 PDF 报告、CSV 数据和全部图表图像的 ZIP。</string>
+    <string name="onboarding_results_export_share_title">分享结果</string>
+    <string name="onboarding_results_export_share_body">生成文件（csv、pdf 或 zip）后，您可以使用“分享”按钮分享它。“分享”按钮只分享最近生成的文件</string>
+    <string name="onboarding_help_cd">显示欢迎向导</string>
+    <string name="import_error_unsupported_version">此归档由较新版本的应用程序写入。请更新 EUC SoH 以打开它。</string>
+    <string name="import_error_unexpected_entry">归档中包含其清单未声明的文件。它可能已被篡改。</string>
+    <string name="unknown_wheel">未知轮</string>
 </resources>

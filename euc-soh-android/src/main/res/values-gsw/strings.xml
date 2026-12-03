@@ -113,4 +113,152 @@
     <string name="mosfet_current_nparallel">Parallel: %1$dP</string>
     <string name="analyzing_phase">Analysiere</string>
     <string name="calibrating_phase">Kalibriere</string>
+
+    <!-- Translations of the info screen, onboarding and import texts -->
+    <string name="analyze_button_mock">Analysiere</string>
+    <string name="info_title">Über EUC SoH</string>
+    <string name="offline_claim">Dateschutz zerscht</string>
+    <string name="offline_claim_exlain">EUC SoH konzentriert sich uf d Berechnig vo Statistik us dr lokale Analyse vo EUC-Protokoll. Alles passiert uf dim Grät und bliibt au dört.</string>
+    <string name="offline_claim_text" formatted="false">EUC SoH lauft 100% offline</string>
+    <string name="offline_claim_b1">Kei Datesammlig</string>
+    <string name="offline_claim_b2">Kei Netzwerkaustausch</string>
+    <string name="offline_claim_b3">Kei Closed-Source-Software </string>
+    <string name="offline_claim_b4">Kei Dritti</string>
+    <string name="info_s1_title">Was des Werkzeug macht — und was es nid macht</string>
+    <string name="info_s1_does">EUC SoH liest CSV-Protokoll, wo vo WheelLog oder EUC World erstellt wore sind, und verfolgt, wie sich din Batteriepack über tausendi Kilometer verhaltet. D Kernfrag isch: tuet s Pack em Strom immer schwerer durchzlah? Genö wie en elti AA-Batterie, wo immer no 1,5 V azeigt, aber e helli LED nümme zum Leuchte bringt — es elts EUC-Pack verliert d Fähigkeit, Strom sauber abzuliefere — d Spannung bricht under Last stärker ii, d Wermi nimmt zue. EUC SoH mischti d Verschiebig nach jedem Fahrte und warnt di, wenn sie über sinnvoli Gränze goht.</string>
+    <string name="info_s1_does_not_title">Was es NID macht:</string>
+    <string name="info_s1_limit1">Es sagt kei gnöui Reschtlebensdauer voraus.</string>
+    <string name="info_s1_limit2">Es ersetzt kei echte Tests (Oszilloskop, kontrollierte Lade-/Entladezykle, oder es BMS — Batterie-Managementsystem — Diagnosewerkzeug).</string>
+    <string name="info_s1_limit3">Es verglycht din Rad nid mit de Räder vo andere Fahrer — jedes Rad isch sy ei Maßstab.</string>
+    <string name="info_s1_limit4">D Metriche sind relativ, nid absolut: es hohes R_eq heißt nid, dass d Batterie an sich schläch isch — nume, dass sie sich vo ihrer eigene früenere Basislinie entfernt het. Und R_eq isch en Ersatzwert, nid e gmessener Widerstand: er wird daraus abgleitet, wie wyt d Packspanning under Last ifällt, los es also als Index läse, wie schwär s isch, Strom durch de ganz Leistigskrais z drücke, und nid als Ohm, wo me mit em Multimeter nachmässe könti.</string>
+    <string name="info_s2_title">Wie mer uf d Ergebnis reagiert</string>
+    <string name="info_s2_intro">D Alarm vergleiched jedes nöji Fahrte mit dr Gschicht vom gliiche Rad. D App berechnet en Durchschnett und d typischi Streuig us alle früenere Fahrte und markiert, wie wyt di letschte Wärt vo dere Basislinie ewäg sind:</string>
+    <string name="info_s2_alarm_danger_label">Gfahr — klar unnormal</string>
+    <string name="info_s2_alarm_danger_desc">De Wärt isch wyt außerhalb vom normale Beraich vo dem Rad. Nimm weniger aggressiv Fahrte (stark Beschleunige, Fahre mit leerer Batterie), prüef dini Stecker und überleg dir en fachmännische Kontroll vor lange Strecke.</string>
+    <string name="info_s2_alarm_orange_label">Warnig — früeji Verschiebig</string>
+    <string name="info_s2_alarm_orange_desc">De Wärt entfernt sich vo sinere Basislinie. Nüt Dringends, aber es lohnt sich, s im Auge z behalte. Prüef s häufiger.</string>
+    <string name="info_s2_alarm_green_label">Normal — im erwartete Beraiich</string>
+    <string name="info_s2_alarm_green_desc">D Metriche sind im erwartete Beraiich für d Gschicht vo dem Rad.</string>
+    <string name="info_s2_action">Wenn en gfahr-Alarm bi R_eq oder R_batt uslöst: fahr nid mit fascht leerer Batterie, meide durchgängig harschs Fahrte (steili Astieg, schwari Last). Bruich d Trend- und CUSUM-Diagramm (en statistische Algorithmus, wo erkennt, wenn e langsami Verschiebig signifikant wird) zum usezfinde, wänn d Verschlechterig aagfange het.</string>
+    <string name="info_s3_title">Woher d App weiß, wie „normal“e Widerstand usgseht</string>
+    <string name="info_s3_intro">Zum wüsse, ob de gmesseni Widerstand bedenklich isch, bruucht d App en Referänz: was würd es gunds nöis Pack vo gliiche Typ mässe? Sie schätzt das automatisch us dr höchschte Spannung, wo in dine Protokoll gseh wird — du muesch kei Zällmodell manuell igäh. Höcheri Packspanning heißt meh Zelle in Reihe, und das heißt höhere Gesamtwiderstand.\n\nUs dere höchschte Spannung leitet d App d Zahl vo de Reiheschaltige ab und schlatet de typischi Innenwiderstand vo ere nöie Zell für die Chemii (18650 oder 21700 Format) in öffentliche Dateblatter nach.</string>
+    <string name="info_s3_formula">R_pack_nominal = S × r_cell / P\n\nwo S = Zahl vo de in Reihe geschaltete Zelle, P = Zahl vo de parallel Zwiig (iistellbar, Standard 1)</string>
+    <string name="info_s3_detail">De Referänzwert wirkt als absolut Sicherheitsnetz: au wenn din Rad immer hoch gmässe het (also d statistischi Basislinie scho verschobe isch), löst en Alarm us, wenn R_eq es iistellbare Vielfache vom erwartete Wärt für es nöis Pack überschritet (Standard 1,8×). Das fangt Räder ab, wo scho verschlechtert wore sind, wo du aagfange hesch ufzezeichne.</string>
+    <string name="info_s3_example_title">Bispiel</string>
+    <string name="info_s3_example">Es 100-V-Rad het normalerwys 24S Zelle. Mit r_cell = 80 mΩ (nöii 21700) und P = 1: R_nominal = 24 × 0,080 / 1 = 1,92 Ω. Es gmässes R_eq_median vo 3,5 Ω werdi ~1,8× vom Nominalwärt sii und en absolute Alarm uslöse.</string>
+    <string name="info_s3_note">De P-Wert wird im MOSFET-Konfigurationsdialog iigstellt (Fäld „N paralleli Zelle“). Er beeinflusst d Widerstandsberechnig nid — nume d Alarmgränz R_nominal.</string>
+    <string name="info_s4_title">D Hoptmetriche und wie mer sie läst</string>
+    <string name="info_m1_name">R_eq_median (mΩ)</string>
+    <string name="info_m1_desc">D Hauptgsundheitszahl — en Ersatzindex, nid en Widerstand, wo me mit em Multimeter mässe könti. Sie verfolgt, wie sich de ganz Leistigskrais em Stromfluss während em Fahrte widersetzt — wie Riebii in eme Rohr. Höcher = meh Widerstand = meh verlorene Spannung under Last = weniger Sicherheitsreserve.\n\nBerechnet als Median vo alle schnälle und stark belastete Probe bim Fahrte.</string>
+    <string name="info_m1_interp">R_eq_median isch de Hopt-uslöser für d Alarm. Sie fangt d Verschlechterig unabhängig vo dr Quelle — Zelle, Leistigstransistore (MOSFET) oder Verkabelig — aber sie seit dir nid, was kaputt isch.\n\nZum d Quelle vo dr Verschiebig iizgränze: steigendi SAG und R_batt deuet uf d Zelle; steigendi temp_board_max bi stabilem SAG deuet uf e MOSFET. Dini Metriche erkläre, was R_eq_median zämefasst.</string>
+    <string name="info_m2_name">R_batt_median_25C (mΩ)</string>
+    <string name="info_m2_desc">Numen dr Zällwiderstand — mit em Bytrag vo de Leistigstransistore (MOSFET) und dr Verkabelig abzo. Thermisch uf 25°C korrigiert, so dass Winter- und Summerfahrte vergleichbar sind.\n\nNur verfüegbar, wenn du d MOSFET-Parameter i de Iistellige iigäh hesch. Sunst wird R_eq_median_25C aazeigt — der umfasst de ganz Krais.</string>
+    <string name="info_m2_interp">Langsams Wachst über hundert Fahrte = normal Zällalterig. Es plötzliche Sprung = möglichi defekti Zell, schlächte Stecker oder en BMS-Defekt (Batterie-Managementsystem). Flach während R_eq steigt = d Zelle sind in Ordnung, lueg bi MOSFET oder Verkabelig.</string>
+    <string name="info_m3_name">R_mosfet_hot (mΩ)</string>
+    <string name="info_m3_desc">De gschätzti Widerstand vo de Leistigstransistore (MOSFET) bi ihre Betriebstemperatur. Berechnet us em Iischatte-Widerstand us em Dateblatt, wo du iigäh hesch, skaliert dodenach, wie stark de Widerstand mit dr Wermi steigt. Das isch es festes Modell — es wird bi alternde Transistore nid aktualisiert.</string>
+    <string name="info_m3_interp">Wil R_ds(on)_25°C im Modell e festi Konstanti isch, verfolgt R_mosfet_hot d MOSFET-Alterig nid direkt. Was es fangt, isch d thermischi Schwankig um die festi Basislinie.\n\nEcht MOSFET-Verschlechterig (höchere Iischatte-Widerstand dur Oxidschicht-Verschleiß, Bond-Düermüdigkeit usw.) zeigt sich als steigends R_eq_median über d Zyt — nid im R_mosfet allein.\n\nS Diagnose-Muster für en MOSFET-Defekt isch: R_eq_median steigt + temp_board_max steigt bi vergleichbare Leistigsbedingige + SAG bliibt relativ stabil (d Zelle sind no gsund). Wenn SAG und R_batt au steiged, isch d Verschlechteri breiter.</string>
+    <string name="info_m4_name">sag_95p / sag_max (V)</string>
+    <string name="info_m4_desc">Wie wyt d Spannung under starke Last ifällt. Wie wenn me en Wasserflasch fest drückt: es elts Pack muss härter schaffe, zum gliiche Strom durchzlah, und d Spannung bricht stärker ii. Gmässe als d Differenz zwüscher Leerlaufspanning und de tatsächliche Spannung in Momänt vo starke Aaforderig.</string>
+    <string name="info_m4_interp">Es großes sag verchlineret de Aaschtand zwüscher tatsächliche Spannung und dr Abschaltschwelle vo dr Firmware. bsunders gfährlich bi leerer Batterie oder chalte Wätter — d Firmware cha bim starke Beschleunige unerwartet dr Strom abstelle.</string>
+    <string name="info_m5_name">v_min_strong (V)</string>
+    <string name="info_m5_desc">Di höchschti Spannung, wo s Pack in eme Momänt vo starke Last erreicht het. Je nearer de Wärt an dr Abschaltspanning vo dinere Firmware isch, desto chliner isch dini Sicherheitsreserve vor em plötzliche Stromabbruch.</string>
+    <string name="info_m5_interp">Es Sunki über d Zyt = d Sicherheitsreserve wird chliner. En Wärt unter dr Abschaltschwelle vo dinere Firmware heißt, dass es plötzliche Stromabbruch bim starke Beschleunige möglich isch.</string>
+    <string name="info_m6_name">temp_board_max (°C)</string>
+    <string name="info_m6_desc">Di höchschti Temperatur, wo s Steuerboard bim Fahrte erreicht het. Wird als Ersatzwert für d Temperatur in de Leistigstransistore bruucht, wo heisser laufe als d Board-Oberflächi, aber us de Protokoll nid direkt gmässe were.</string>
+    <string name="info_m6_interp">Es Ufwärts-Trend bi ähnliche Fahrintensität heißt, dass sich d Wermi schneller aaufaut als zuor — en Zeiche für verschlechterti Wärmeleitfähigkeit (usgröchneti Wärmepaste, elti Transistore). Hohe durchgängigi Temperature beschleunige s Usfalle.</string>
+    <string name="info_m7_name">i_95p / i_max (A)</string>
+    <string name="info_m7_desc">Wie stark s Pack elektrisch belastet wird. Hohe Strom = hohe Streß für d Zelle und für d Leistigstransistore.</string>
+    <string name="info_m7_interp">Alarm bi dene Metriche zeiget ungewöhnli aggressivi Fahrtsitzige (stark Beschleunige, steils Geländ). Hohe Ström beschleunige sowohl d Batterie- als au d MOSFET-Verschlechteri.</string>
+    <string name="info_footer">EUC SoH isch Open-Source-Forschigssoftware. D Ergebnis sind nume Richtwärt. Stell immer d Sicherheit an erschte Stell und konschtier en qualifiziert Techniker für Wartigsentschäidige.</string>
+    <string name="info_m8_name">I_phase2_Int (A²·s/km)</string>
+    <string name="info_m8_desc">Es Maß für d gsamti thermischi Belastig, wo während em Fahrte dur d Leistigsstuefe gange isch. Wenn me de Strom verdopplet, vervierfacht sich d Wermi (Strom²-Effekt) — eso cha e churzi aggressivi Sitzig meh thermischi Last drage als e langi ruhi. Normalisiert pro Kilometer für en faire Vergleich zwüsche Fahrte.</string>
+    <string name="info_m8_interp">Jeder Punkt isch ei Fahrte. En Spitze heißt, dass d Sitzig elektrisch intensiv isch. D Gstrichleti (rächts Achse) addiert d gsamti Wermidosis vo Fahrte 1 bis hüt — bruich sie, zum d allgemein Streßgschicht vo dim Rad iiischätze.\n\nNur verfüegbar, wenn dini Aufzeichnungs-App de Phasestrom ufzeichnet (EUC World oder WheelLog mit dere Spalte aktiviert).</string>
+    <string name="info_s5_title">Diagramm läse: Bispiel</string>
+    <string name="info_graph_ok_title">Normal Profil — stabil Rad</string>
+    <string name="info_graph_ok_desc">R_eq_median schwankt um e flachi Basislinie über tausendi Kilometer. D Punkte bliibed im grüen-orange Band ohni Ufwärts-Trend. So gseht es gsunds, stabils Pack us.</string>
+    <string name="info_graph_ko_title">Unnormal Profil — klari Verschiebig</string>
+    <string name="info_graph_ko_desc">R_eq_median wächst gliichmäßig vo ~0,12 Ω uf über 0,40 Ω über 27 000 km, goht dur s Warnband und schließli über d gfahr-Gränz. Di letschte Sitzige schießed steil no o. Das isch en beschleunigti Verschlechteri — d Wachstumsgeschwindigkeit zellt genau so viel wie dr absolut Wärt.</string>
+    <string name="info_graph_legend_green">Grüeni Lii: −1σ Band (under em Durchschnett)</string>
+    <string name="info_graph_legend_orange">Orange Lii: +1σ Gränz (früehji Warnig)</string>
+    <string name="info_graph_legend_red">Röti gstrichleti: gfahr-Gränz (µ + 2σ oder absolut)</string>
+    <string name="files_open_with">Öffne mit…</string>
+    <string name="darknessbot_toggle_label">DarknessBot-Dateie ii/beziehe (.dbb)</string>
+    <string name="darknessbot_warning_title">DarknessBot-Date — beschränkti Gnauigkeit</string>
+    <string name="darknessbot_warning_body">DarknessBot unterscheidet nid zwüsche Phasestrom und Batterie-Strom. Wenn din Rad Phasestrom liefert (bsunders Gotway/Begode), werded d R_eq- und R_batt-Berechnige physikalisch falsch.\n\nNur zum Erforsche aktiviere — bruich es nid zum echte Batteriegsundheits-Zustand z diagnose.</string>
+    <string name="darknessbot_warning_confirm">Trotzdem aktiviere</string>
+    <string name="darknessbot_warning_cancel">Abbreche</string>
+    <string name="import_archive_button">Archiv importiere</string>
+    <string name="import_confirm_title">Archiv importiere</string>
+    <string name="import_confirm_file">Datei: %1$s</string>
+    <string name="import_confirm_wheel_mac">Rad-MAC: %1$s</string>
+    <string name="import_confirm_file_count">Dateie im Archiv: %1$d</string>
+    <string name="import_confirm_no_manifest">Des Archiv het kei gültigs Manifest. Es isch nid vo EUC SoH erstellt wore.</string>
+    <string name="import_confirm_warning">Importier nume Archivar, wo vo EUC SoH erstellt wore sind (Dateiname-Format: WheelName_SoH_YYYYMMDD_HHMMSS.zip). D Integrität vom Archiv wird vor em Uspacke überprüeft.</string>
+    <string name="import_confirm_extract">Uspacke</string>
+    <string name="import_reading_manifest">Archiv wird läse…</string>
+    <string name="import_success_title">Import erfolgriich</string>
+    <string name="import_success_body">Importiertes Rad: %1$s</string>
+    <string name="import_error_title">Import fählgschlage</string>
+    <string name="import_error_manifest_missing">Des Archiv het kei Manifest. Es isch nid vo EUC SoH erstellt wore oder s Archiv isch beschädigt.</string>
+    <string name="import_error_hmac_invalid">D Unterschrift vom Archiv isch ungültig. Vilicht isch s Archiv außerhalb vo EUC SoH veränderd wore.</string>
+    <string name="import_error_file_corrupted">Ein oder meh Dateie im Archiv sind beschädigt. D SHA-256-Prüefsumm stimmt nid überii.</string>
+    <string name="info_s6_title">Wie d Metriche berechnet were</string>
+    <string name="info_s6_req_title">R_eq — Ersatzwert für en entsprechede Last</string>
+    <string name="info_req_proxy_note">R_eq isch nid en Widerstand, wo me mit em Multimeter mässe könti. Er wird daraus abgleitet, wie wyt d Packspanning ifällt, während s Rad Strom zieht, eso vereint er d Zelle, d Leistigstransistore, d Verkabelig und d Stecker in einere Zahl — und er bewegt sich au mit Temperatur, Ladezustand und wie hart du gfahr hesch. D Disziplin, wo die App uf bout, heißt genau dodenewäge Equivalent Load Proxy (ELP). Behandl en als Index, wo du gege dini ei Gschicht verfolgsch, und nid als absolute Widerstand in Ohm.</string>
+    <string name="info_s6_req_body">Ohms Gsetz: Spannungsabfall = Strom × Widerstand. Wenn s Rad Strom zieht, fallt d Packspanning unter das, was im Leerlauf weri. Je größer de Abfall bi gliichem Strom, desto höcher de Widerstand.\n\nPro Fahrte wählt d App Probe bi Gschwindigkeit &gt; 20 km/h mit merklichem Stromzie:\n\nR_eq = (V_idle − V_measured) / |I_battery|\n\nV_idle isch d lokal Leerlaufspanning (rekonstruiert us churze Momänt chleine Stroms während em Fahrte). R_eq_median isch dr Median vo alle Wärt pro Probe durch s Fahrte.</string>
+    <string name="info_s6_vidle_title">V_idle — lokal Last-ubi Spannung</string>
+    <string name="info_s6_vidle_body">D Leerlaufspanning vo dr Batterie verändert sich, wenn sie sich entladet (Ladezustand-Effekt). Wenn me ei Spannung vom Aafang vom Fahrte bruucht, chönd Fähler über langi Sitzige ii.\n\nD App findet churzi Momänt, wo de Strom noh bi null isch (|I| &lt; 3 A für mindeschtens 5 s, ohni plötzlichi Spannungsschwankig) und interpoliert e weiche Verlouf dure. Das git pro Momänt vo dr Fahrt en lokal Leerlaufspanning, verfolgt SoC natürli ohni usdrücklichi So-Messig.</string>
+    <string name="info_s6_mosfet_title">R_mosfet und R_batt — de Widerstand ufdiele</string>
+    <string name="info_s6_mosfet_body">R_eq_median wird immer berechnet. Denn wird er uf 25°C normalisiert über Arrhenius, das git reqMedian25C — dr thermisch korrigierti Ersatzwert für entsprechede Last vom ganze Krais (Zelle + MOSFET + Verkabelig).\n\nR_batt (dr Batterie-Widerstand, isoliert vom Rescht) wird nume bi konfigurierte MOSFET-Parameter berechnet:\nR_mosfet(T) = R_ds(on)_25°C × (1 + α × (T − 25)) + R_wiring\nR_batt = max(0, R_eq_median − R_mosfet(T_board))\nR_batt_median_25C = Arrhenius-Korrektur für R_batt\n\nOhni MOSFET-Konfiguration were R_batt und R_batt_median_25C nid aazeigt. De Code nimmt nid R_eq ≈ R_batt aa — er versuecht nume nid, sie z trenne.</string>
+    <string name="info_s6_arrhenius_title">Temperaturkorrektur uf 25°C</string>
+    <string name="info_s6_arrhenius_body">E chalti Batterie mischt ene höhere Innenwiderstand als e warmi — sogar im ideale Zuestand. Zum Fahrte über d Jahresziite vergleichbar z mache, wird R_batt uf d Referenstemperatur 25°C korrigiert.\n\nD Korrektur bruucht d Arrhenius-Gleichig (Standard-Chemie-Modell dafür, wie Gschwindigkeit — und Widerstand — sich mit dr Temperatur ändere):\n\nR_25°C = R_measured / exp((Ea/R_gas) × (1/T_meas − 1/298.15))\n\nEa (Aktivierigsenergie) isch standardmäßig 20 kJ/mol, typisch für Li-Ion. Wenn dini Protokoll mindestens 5 °C Temperaturänderig abdecked, cha d App Ea automatisch us dinere ei Fahrts-Gschicht kalibriere.</string>
+    <string name="info_s6_i2int_title">I_phase2_Int — Wermidosis</string>
+    <string name="info_s6_i2int_body">De Metriche integriert s Quadrat vom Phasestrom über d Fahrzyt:\n\nI²_int = (∫ I_phase² dt) / T_ride\n\nS Integral wird mit dr Trapez-Regel mit echte Zytstämpfel usgrechnet, wenn verfügbar, oder mit eme 0,1-s-Ersatzschritt. D Quadrierig vom Strom macht ihn proportional zu Joule-Heizig — Strom verdopple, Wermi vervierfache. D Normalierig über d Fahrzyt macht langi ruhi und churzi aggressivi Sitzig uf Fahrte-Ebene vergleichbar.\n\nS Diagramm zeigt sowohl d Dosis pro Fahrte (links Achse) als au d kumulierti Summe vo Fahrte 1 bis N (rächts Achse, grauti gstrichleti).\n\nI_phase2_Int isch nume verfüegbar, wenn din Recorder de Phasestrom speicheret (EUC World oder WheelLog mit dere Spalte aktiviert).</string>
+    <string name="info_expand_label">Technischi Details</string>
+    <string name="info_collapse_label">Details usblende</string>
+    <string name="info_s3_tech">R_pack_nominal = S × r_cell / P\n\nS = Zahl vo de in Reihe geschaltete Zelle (abgleitet us dr höchschte Packspanning)\nP = Zahl vo de parallele Zällsträng (iistellbar, Standard 1)\nr_cell = typische inner DC-Widerstand vo ere nöie Zell für d identifizierti Chemii\n\nP-Wert wird im MOSFET-Konfigurationsdialog iigstellt. Er beeinflusst d Widerstandsberechnig nid — nume s Vielfache vo dr R_nominal-Alarmgränz.</string>
+    <string name="info_m3_tech">R_mosfet_hot = R_ds(on)_25°C × (1 + α × (T_board − 25)) + R_wiring\n\nR_ds(on)_25°C = Iischatte-Widerstand us em MOSFET-Dateblatt (wird i de Iistellige iigäh)\nα = lineare Temperaturkoeffizient (Standard 0,007 /°C für Silizium-MOSFET)\nR_wiring = Schätzung vom Verkabeligswiderstand (iistellbar)\n\nWil R_ds(on)_25°C e Konstanti isch, verfolgt R_mosfet_hot d Transistor-Alterig nid. Echt Verschlechterig zeigt sich als steigends R_eq_median während R_mosfet_hot flach bliibt.</string>
+    <string name="info_s6_mosfet_tech">R_eq_median wird immer berechnet. Er wird über Arrhenius uf 25°C normalisiert und git R_eq_median_25C.\n\nWenn MOSFET-Parameter konfiguriert sind:\n  R_mosfet(T) = R_ds(on)_25°C × (1 + α × (T − 25)) + R_wiring\n  R_batt = max(0, R_eq_median − R_mosfet(T_board))\n  R_batt_median_25C = Arrhenius-Korrektur für R_batt\n\nOhni MOSFET-Konfiguration were R_batt und R_batt_median_25C nid berechnet — de Code nimmt nid R_eq ≈ R_batt aa.</string>
+    <string name="info_s6_i2int_tech">I²_int = (∫ I_phase² dt) / T_ride\n\nS Integral wird mit dr Trapez-Regel mit echte Zytstämpfel usgrechnet, wenn verfügbar, oder mit eme 0,1-s-Ersatzschritt. D Quadrierig vom Strom macht de Metriche proportional zu Joule-Heizig (P = R·I²). D Normalierig über d Fahrzyt macht langi ruhi Fahrte uf Fahrte-Ebene mit churze aggressivi vergleichbar.\n\nS Diagramm zeigt sowohl d Dosis pro Fahrte (links Achse) als au d kumulierti Summe vo Fahrte 1 bis N (rächts Achse, grauti gstrichleti).</string>
+    <string name="import_warn_title">EUC SoH-Archiv importiere</string>
+    <string name="import_warn_body">Nume Archivar, wo vo EUC SoH exportiert wore sind, chönd importiert were. S Archiv wird vor em Uspacke überprüeft — jedes Archiv, wo d Prüefig nid bestoot, wird abglehnt.</string>
+    <string name="import_warn_filename_example">WheelName_SoH_YYYYMMDD_HHMMSS.zip</string>
+    <string name="import_warn_continue">Archiv uswähle</string>
+    <string name="import_extracting_title">Archiv wird uspackt…</string>
+    <string name="onboarding_next">Witer</string>
+    <string name="onboarding_prev">Zrugg</string>
+    <string name="onboarding_finish">Fertig</string>
+    <string name="onboarding_skip">Überspringe</string>
+    <string name="onboarding_welcome_title">Willkomme bi EUC SoH Analyzer</string>
+    <string name="onboarding_welcome_body">Die App analysiert dini EUC-Fahrprotokoll, zum s Batterie- und Leistigs-Elektronikgsundheit über d Zyt z verfolge.\nLo uns schnell d Hauptfunktione durchgoh.</string>
+    <string name="onboarding_scan_title">Scan dini Protokoll</string>
+    <string name="onboarding_scan_body">Tipf uf Aktualisiere, zum WheelLog-, EUC World- und DarknessBot-Protokoll uf em Grät z sueche.\nGfundeti Räder erscheinen i dr Lischte unde.</string>
+    <string name="onboarding_info_title">Läs de Info-Abschnitt</string>
+    <string name="onboarding_info_body">Läs de Info-Abschnitt, zum z verstoh, wie d App funktioniert und was sie tatsächlich berechnet.</string>
+    <string name="onboarding_darknessbot_title">DarknessBot-Schalter</string>
+    <string name="onboarding_darknessbot_body">Aktivier de Schalter, zum DarknessBot-Dateie (.dbb) i d Analyse ii/beziehe.\nBmarkig: DarknessBot-Date händ beschränkti Gnauigkeit für e paar Radmarken.</string>
+    <string name="onboarding_import_title">EUC SoH-Archiv importiere</string>
+    <string name="onboarding_import_body">Wähl es EUC SoH-Archiv us, zum Däte uf s Telefon importiere und d Gschicht vo em Rad mit dr Analyse verbinde</string>
+    <string name="onboarding_analyze_title">Rad analysiere</string>
+    <string name="onboarding_analyze_body">Wähl es Rad us dr Lischte und tipf denn uf de Analysiere-Chnopf, zum d SoH-Analyse z starte. D Ergebnis erscheinen, wenn d Verarbeitig fertig isch.</string>
+    <string name="onboarding_export_title">Exportier dini Ergebnis</string>
+    <string name="onboarding_export_body">Nach dr Analyse chasch d Ergebnis als PDF, CSV oder es vollständigs ZIP-Archiv uf em Ergebnis-Bildschirm exportiere.</string>
+    <string name="onboarding_results_welcome_title">Ergebnis-Überblick</string>
+    <string name="onboarding_results_welcome_body">De Bildschirm zeigt d SoH-Metriche vom uswellte Rad.\nDu chasch detailliert Däte, Diagramm segh und Bericht exportiere.</string>
+    <string name="onboarding_results_files_title">Date-Details</string>
+    <string name="onboarding_results_files_body">Tipf uf de Date-Chnopf, zum d Protokoll z gseh, wo für d Analyse bruucht oder abglehnt wore sind.</string>
+    <string name="onboarding_results_charts_title">Diagramm</string>
+    <string name="onboarding_results_charts_body">Tipf uf de Diagramm-Chnopf, zum Gauss-, Trend-, CUSUM- und Schnittpunkt-Diagramm für d Metriche vo dim Rad z gseh.</string>
+    <string name="onboarding_results_export_pdf_title">PDF exportiere</string>
+    <string name="onboarding_results_export_pdf_body">Tipf uf s PDF-Symbol, zum es PDF mit detaillierti Analyse-Ergebnis exportiere, iigschlusse Däte und alli Diagramm-Bilder.</string>
+    <string name="onboarding_results_export_csv_title">CSV exportiere</string>
+    <string name="onboarding_results_export_csv_body">Tipf uf s CSV-Symbol, zum es CSV mit ere Zäammenfassig vo dr Analyse z exportiere.</string>
+    <string name="onboarding_results_export_archive_title">Archiv exportiere</string>
+    <string name="onboarding_results_export_archive_body">Tipf uf s Archiv-Symbol, zum es ZIP mit PDF-Bericht, CSV-Däte und alle Diagramm-Bilder z exportiere.</string>
+    <string name="onboarding_results_export_share_title">Ergebnis teile</string>
+    <string name="onboarding_results_export_share_body">Wenn du ei Datei erstellsch (csv, pdf oder zip), chasch sie mit em Teile-Chnopf teile. De Teile-Chnopf teilt nume di letscht erstellti Datei</string>
+    <string name="onboarding_help_cd">Willkommens-Fieriger zeige</string>
+    <string name="import_error_unsupported_version">S Archiv isch von ere nöiere Version vo dr App gschriibe worde. Aktualisier EUC SoH, zum s z öffne.</string>
+    <string name="import_error_unexpected_entry">S Archiv enthält e Datei, wo iir Manifest nöd aagit. Es könt manipuliert worde sii.</string>
+    <string name="unknown_wheel">unbekanntes Rad</string>
 </resources>

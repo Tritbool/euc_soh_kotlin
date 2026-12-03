@@ -113,4 +113,150 @@
     <string name="mosfet_current_nparallel">Paraleloan: %1$dP</string>
     <string name="analyzing_phase">Analizatzen</string>
     <string name="calibrating_phase">Kalibratzen</string>
+    <string name="analyze_button_mock">Analizatu</string>
+    <string name="info_title">EUC SoH-i buruz</string>
+    <string name="offline_claim">Pribatutasuna lehenik</string>
+    <string name="offline_claim_exlain">EUC SoH estatistikak kalkulatzean zentratzen da EUC egunkari lokalak aztertzean. Dena zure gailuan gertatzen da eta zure gailuan geratzen da.</string>
+    <string name="offline_claim_text" formatted="false">EUC SoH guztiz konexiorik gabe dabil (100%)</string>
+    <string name="offline_claim_b1">Datu-bilketarik ez</string>
+    <string name="offline_claim_b2">Sare-trukerik ez</string>
+    <string name="offline_claim_b3">Itxita dagoen software-rik ez</string>
+    <string name="offline_claim_b4">Hirugarren alderdirik ez</string>
+    <string name="info_s1_title">Tresna honek zer egiten duen — eta zer ez</string>
+    <string name="info_s1_does">EUC SoH-k WheelLog-ek edo EUC World-ek sortutako CSV egunkariak irakurtzen ditu eta zure bateria-paketearen portaera jarraitzen du milaka kilometroetan. Bere galdera nagusia: gero eta zailagoa bihurtu da korrontea paketetik pasatzea? Oraindik 1,5 V erakusten duen baina LED distiratsu bat ezin duen piztu AA bateria zahar baten antzera, zahartzen ari den EUC pakete batek korrontea garbi emateko gaitasuna galtzen du — karga pean tentsioa gehiago erortzen da, beroa igotzen da. EUC SoH-k desbideratze hori irteeraz irteera neurtzen du eta atalase esanguratsuak gainditzen dituenenean abisatu egiten zaitu.</string>
+    <string name="info_s1_does_not_title">Zer EZ duen egiten:</string>
+    <string name="info_s1_limit1">Ez du bizitza-luzera zehatzik aurreikusten.</string>
+    <string name="info_s1_limit2">Ez du esku-zuzeneko probak ordezkatzen (oskiloskopioa, karga/deskarga ziklo kontrolatua, edo BMS diagnosia tresna — Kudeaketa Sistema).</string>
+    <string name="info_s1_limit3">Ez du zure gurpila beste gidari batzuekin alderatzen — gurpil bakoitza da erreferentzia propioa.</string>
+    <string name="info_s1_limit4">Erakusleak erlatiboak dira, ez absolutuak: R_eq altu batek ez du esan nahi bateria bakarka txarra denik — bere iraganeko oinarritik desbideratu dela baizik. Eta R_eq ordezko bat da, ez neurtutako erresistentzia bat: karga pean tentsioa zenbat erortzen denetik abiatuta ondorioztatzen da, beraz irakurri korronte oso zirkuitua zenbat kostatzen den neurtzen duen indize gisa, ez multimetro batekin egiaztatu ditzakezun ohm gisa.</string>
+    <string name="info_s2_title">Nola jokatu emaitzen arabera</string>
+    <string name="info_s2_intro">Alarmek irteera berri bakoitza gurpil beraren historiarekin alderatzen dute. Aplikazioak batez besteko bat eta hedapen tipikoa kalkulatzen ditu iraganeko irteera guztietatik, eta azken balioak oinarri horretatik zenbat dauden adierazten du:</string>
+    <string name="info_s2_alarm_danger_label">Arriskua — argi eta garbi anomaloa</string>
+    <string name="info_s2_alarm_danger_desc">Balioa gurpil honetarako tarte normaletik oso kanpo dago. Murriztu gidaketa erasokorra (azelerazio gogorrak, bateria gutxiegitasunarekin gidatzea), egiaztatu konektoreak, eta kontsideratu ikuskapen profesional bat edozein bidaia luze baino lehen.</string>
+    <string name="info_s2_alarm_orange_label">Abisua — hasierako desbideratzea</string>
+    <string name="info_s2_alarm_orange_desc">Balioa bere oinarritik urruntzen ari da. Ez dago ezer larri, baina begirada bat jartzea balio du. Maizago egiaztatu.</string>
+    <string name="info_s2_alarm_green_label">Normala — espero den tartean</string>
+    <string name="info_s2_alarm_green_desc">Neurriak gurpil honen historiarentzat espero den tartean.</string>
+    <string name="info_s2_action">Arrisku-alarma bat R_eq-n edo R_batt-n pizten denean: saihestu ia hutsik dagoen bateariarekin gidatzea, saihestu gidaketa gogor iraunkorra (malda handiak, karga astuna). Erabili joera eta CUSUM grafikak (desbideratze motela esanguratsu bihurtzen denean antzematen duen algoritmo estatistikoa) degradazioa noiz hasi zen aurkitzeko.</string>
+    <string name="info_s3_title">Nola daki aplikazioak « normala » den erresistentzia zer den</string>
+    <string name="info_s3_intro">Neurtutako zure erresistentzia alarmagarria den jakiteko, aplikazioak erreferentzia behar du: zer neurtuko luke mota bereko pakete berri eta osasuntsu batek? Automatiki estimatzen du zure egunkarietan ikusitako tentsio maximoatik abiatuta — ez da behar zelula-eredua eskuz sartzea. Pakete-tentsio altuagoak seriean zelula gehiago esan nahi du, eta horrek guztizko erresistentzia altuagoa.\n\nTentsio maximo horretatik, aplikazioak seriean dauden zelula kopurua ondorioztatzen du eta kimika horretako zelula berrientzako barne-erresistentzia tipikoa bilatzen du (18650 edo 21700 formatua) fitxa publikoetan.</string>
+    <string name="info_s3_formula">R_pack_nominal = S × r_cell / P\n\nnon S = seriean dauden zelula kopurua, P = paraleloan dauden zelula kopurua (konfiguragarria, lehenetsia 1)</string>
+    <string name="info_s3_detail">Erreferentzia-balio horrek segurtasun-sare absolutu gisa jokatzen du: zure gurpilak beti altu neurtu badu (beraz estatistika-oinarria dagoeneko lekualdatuta dago), alarma bat pizten da R_eq pakete berriaren espero den balioaren bidergarri konfiguragarria gainditzen badu (lehenetsia 1,8×). Horrek erregistratzen hasi zinetenean jada degradatuta zeuden gurpilak harrapatzen ditu.</string>
+    <string name="info_s3_example_title">Adibidea</string>
+    <string name="info_s3_example">100V-ko gurpil batek normalean 24S zelula ditu. r_cell = 80 mΩ (21700 berria) eta P = 1: R_nominal = 24 × 0,080 / 1 = 1,92 Ω. 3,5 Ω-ko R_eq_median neurtua ~1,8× nominala litzateke, alarma absolutua piztuz.</string>
+    <string name="info_s3_note">P balioa MOSFET konfigurazio elkarrizketan ezar daiteke (\"N zelula paraleloan\" eremua). Ez du erresistentzia-kalkuluan eragiten — R_nominal alarma-atalasearen bidergarrian baizik.</string>
+    <string name="info_s4_title">Neurri nagusiak eta nola irakurri</string>
+    <string name="info_m1_name">R_eq_median (mΩ)</string>
+    <string name="info_m1_desc">Osasunaren zenbaki nagusia — ordezko index bat, ez multimetro batekin neurtu dezakezun erresistentzia bat. Potentzia-zirkuitu osoak irteera batean korronte-fluxuari zenbat eusten dion jarraitzen du — hodi bateko marruskadura bezala. Altuagoa = erresistentzia gehiago = karga pean galdutako tentsio gehiago = segurtasun-marte gutxiago.\n\nIrteera bateko abiadura handiko eta karga handiko lagin guztien median gisa kalkulatuta.</string>
+    <string name="info_m1_interp">R_eq_median da alarma-abiarazle nagusia. Jatorria edozein dela ere degradazioa hartzen du — zelulak, potentzia-transistoreak (MOSFETak), edo kableatua — baina ez dizu zer den huts egiten ari denik esaten.\n\nDesbideratzea atribitzeko: igotzen ari diren SAG eta R_batt zelulei seinalatzen diete; SAG egonkorrarekin igotzen den temp_board_max MOSFETei seinalatzen die. Gainerako neurriek R_eq_median-ek laburbiltzen duena azaltzen dute.</string>
+    <string name="info_m2_name">R_batt_median_25C (mΩ)</string>
+    <string name="info_m2_desc">Zelulen erresistentzia bakarrik — potentzia-transistoreen (MOSFETak) eta kableatuaren ekarpena kenduta. Tenperaturatik 25°C-ra zuzenduta neguko eta udako irteerak alderagarriak izan daitezen.\n\nEskuragarri MOSFET parametroak ezarri badituzu besterik ez. Horiek gabe, R_eq_median_25C erakusten da horren ordez — zirkuitu osoa barne hartzen du.</string>
+    <string name="info_m2_interp">Hazkunde motela ehunka irteeratan = zelulen zahartze normala. Bat-bateko jauzia = zelula-hutsegite posiblea, konektore txarra, edo BMS (Bateria Kudeaketa Sistema) hutsegitea. Berdin R_eq igotzen den bitartean = zelulek ondo jarraitzen dute, begiratu MOSFETak edo kableatua.</string>
+    <string name="info_m3_name">R_mosfet_hot (mΩ)</string>
+    <string name="info_m3_desc">Potentzia-transistoreen (MOSFETak) erresistentzia estimatua haien eragiketa-tenperaturan. Zuk sartutako fitxako eroate-erresistentziatik kalkulatuta, erresistentzia beroarekin zenbat igotzen den eskalatuta. Eredu finkoa da — ez da eguneratzen transistoreak zahartzen diren heinean.</string>
+    <string name="info_m3_interp">R_ds(on)_25°C ereduaren konstante finkoa denez, R_mosfet_hot-ek ez du MOSFETen zahartzea zuzenean jarraitzen. Hartzen duena oinarri finko horren inguruko aldaketa termikoa da.\n\nMOSFETen benetako degradazioa (egoera-eroale erresistentzia handitzea oxidoaren higaduragatik, lotura-harien nekatzeagatik, etab.) R_eq_median denboran igotzean agertuko da — ez R_mosfet_hot bakarrik.\n\nMOSFET hutsegitearen diagnosia-sinadura hau da: R_eq_median goranzko joeran + temp_board_max handitzen potentzia-baldintza alderagarrietan + SAG erlatiboki egonkor mantentzen (zelulak oraindik osasuntsu). SAG eta R_batt ere igotzen badira, degradazioa zabalagoa da.</string>
+    <string name="info_m4_name">sag_95p / sag_max (V)</string>
+    <string name="info_m4_desc">Tentsioa zenbat erortzen den karga gogorrean. Ura dagoen botila gogor bat estutzen duzun bezala: zahartzen ari den pakete batek lan gehiago egin behar du korrente bera pasatzeko, eta tentsioa gehiago erortzen da. Atsedene-tentsioaren eta uneko tentsioaren arteko aldea gisa neurtzen da, eskari handiko uneetan.</string>
+    <string name="info_m4_interp">Sag altu batek uneko tentsioaren eta firmware-aren ebaketa-atalasearen arteko aldea txikitzen du. Oso arriskutsua bateria gutxiegitasunarekin edo hotzean — firmware-ak ustekabean etz dezake potentzia azelerazio gogor batean.</string>
+    <string name="info_m5_name">v_min_strong (V)</string>
+    <string name="info_m5_desc">Paketeak karga gogorreko une batean lortu duen tentsio baxuena. Zure firmware-aren ebaketa-tentsiora zenbat eta hurbilago, orduan eta marte gutxiago duzu bat-bateko potentzia-ebaketa bat baino lehen.</string>
+    <string name="info_m5_interp">Denboran jaisten = segurtasun-martea estutzen. Zure firmware-aren ebaketa-atalasetik behera erortzen den balio batek esan nahi du bat-bateko potentzia-ebaketa bat posible dela azelerazio gogor batean.</string>
+    <string name="info_m6_name">temp_board_max (°C)</string>
+    <string name="info_m6_desc">Kontrolatzaile-plakak irteera batean lortu duen tenperaturarik altuena. Potentzia-transistoreen barneko tenperaturaren ordezko gisa erabilia, plazaz gainda beroago dabiltzalako baina ezin direnez egunkarietatik zuzenean neurtu.</string>
+    <string name="info_m6_interp">Goranzko joera bat antzeko intentsitateko gidaketan aurretik baino azkarrago metatzen dela beroa — eroankortasun termiko degradatu baten seinale (termopasta lehorra, zahartzen ari diren transistoreak). Tenperatura altu iraunkorreek hutsegitea azeleratzen dute.</string>
+    <string name="info_m7_name">i_95p / i_max (A)</string>
+    <string name="info_m7_desc">Paketea elektrikoki zenbat estutzen den. Korrente altua = estres handia bai zeletan bai potentzia-transistoreetan.</string>
+    <string name="info_m7_interp">Neurri hauen gaineko alarmek ohikoa baino askoz erasokorragoak diren gidaketa-saioak adierazten dituzte (azelerazio handia, lurralde malkartsua). Korrente altuek bai bateriaren bai MOSFETen degradazioa azeleratzen dute.</string>
+    <string name="info_footer">EUC SoH iturri irekiko ikerketa-softwarea da. Emaitzak adierazgarriak besterik ez dira. Beti eman lehentasuna segurtasunari eta kontsultatu teknikari kualifikatu bat mantentze-erabakietarako.</string>
+    <string name="info_m8_name">I_phase2_Int (A²·s/km)</string>
+    <string name="info_m8_desc">Irteera bakoitzean potentzia-mailatik pasatako bero-karga osoaren neurria. Korrontea bikoizteak beroa laukoizten du (korrente² efektua) — beraz saio labur eta erasokor batek saio luze lasai batek baino pisu termiko gehiago eraman dezake. Kilometroko normalizatuta irteeren arteko alderaketa zuzena egiteko.</string>
+    <string name="info_m8_interp">Puntu bakoitza irteera bat da. Spike batek saio hori elektrikoki intentsua zela esan nahi du. Marra etena (eskuineko ardatza) 1. irteeratik gaur arteko dosi termiko osoa metatzen du — erabili zure gurpilaren estres-historia orokorra ebaluatzeko.\n\nEskuragarri zure egunkari-aplikazioak fase-korrontea erregistratzen duenean bakarrik (EUC World edo WheelLog zutabe hori gaituta).</string>
+    <string name="info_s5_title">Grafikoak irakurtzea: adibideak</string>
+    <string name="info_graph_ok_title">Profil normala — gurpil egonkorra</string>
+    <string name="info_graph_ok_desc">R_eq_median oinarri lau baten inguruan fluktuatzen du milaka kilometroetan. Puntuak berde-laranja bandaren barruan mantentzen dira goranzko joerarik gabe. Hau da osasuntsu eta egonkor dagoen pakete baten itxura.</string>
+    <string name="info_graph_ko_title">Profil anomaloa — desbideratze argia</string>
+    <string name="info_graph_ko_desc">R_eq_median modu egonkorrean igotzen da ~0,12 Ω-tik 0,40 Ω gaindera 27 000 km-tan, abisu-banda zeharkatuz eta azkenik Arriskua atalasea. Azken saioek spike gogorrak dituzte. Azeleratzen ari den degradazioa da hau — igoeraren abiadura balio absolutua bezain garrantzitsua da.</string>
+    <string name="info_graph_legend_green">Marre berdea: −1σ banda (batez bestetik behera)</string>
+    <string name="info_graph_legend_orange">Marre laranja: +1σ atalasea (hasierako abisua)</string>
+    <string name="info_graph_legend_red">Marre eten gorria: Arriskua atalasea (µ + 2σ edo absolutua)</string>
+    <string name="files_open_with">Irezi honekin…</string>
+    <string name="darknessbot_toggle_label">Gehitu DarknessBot fitxategiak (.dbb)</string>
+    <string name="darknessbot_warning_title">DarknessBot datuak — zehaztasun mugatua</string>
+    <string name="darknessbot_warning_body">DarknessBot-ek ez du fase-korrontea bateria-korrontetik bereizten. Zure gurpilak fase-korrontea agerian jartzen badu (Gotway/Begode bereziki), R_eq eta R_batt kalkuluak fisikoki okerrak izango dira.\n\nGaitu esploraziorako bakarrik — ez erabili bateriaren benetako osasun-egoera diagnostikatzeko.</string>
+    <string name="darknessbot_warning_confirm">Gaitu hala ere</string>
+    <string name="darknessbot_warning_cancel">Utzi</string>
+    <string name="import_archive_button">Inportatu artxiboa</string>
+    <string name="import_confirm_title">Inportatu artxiboa</string>
+    <string name="import_confirm_file">Fitxategia: %1$s</string>
+    <string name="import_confirm_wheel_mac">Gurpilaren MAC: %1$s</string>
+    <string name="import_confirm_file_count">Artxiboko fitxategiak: %1$d</string>
+    <string name="import_confirm_no_manifest">Artxibo honek ez du baliozko manifesturik. Ez zuen EUC SoH-k sortu.</string>
+    <string name="import_confirm_warning">Inportatu EUC SoH-k sortutako artxiboak bakarrik (fitxategi-izenaren formatua: WheelName_SoH_YYYYMMDD_HHMMSS.zip). Artxiboaren osotasuna egiaztatuko da erauzi aurretik.</string>
+    <string name="import_confirm_extract">Erauzi</string>
+    <string name="info_s6_req_title">R_eq — karga baliokidearen ordezkoa</string>
+    <string name="info_req_proxy_note">R_eq ez da multimetro batekin neurtu dezakezun erresistentzia bat. Gurpilak korrontea xahutzen duen bitartean paketearen tentsioa zenbat erortzen denetik ondorioztatzen da, beraz zelulak, potentzia-transistoreak, kableatua eta konektoreak zenbaki bakarrean biltzen ditu — eta tenperaturarekin, karga-egoerarekin eta zenbat gogor ibili zaren mugitzen da ere. Aplikazio hau bertan oinarritzen den lanak Equivalent Load Proxy (ELP) deitzen dio arrazoi zehatz honengatik. Tratatu zure historia propioaren aurka jarraitzen duzun indize gisa, ez ohm-etan erresistentzia absolutu gisa.</string>
+    <string name="info_s6_req_body">Ohm-en legea: tentsio-erorkorra = korrontea × erresistentzia. Gurpilak korrontea xahutzen duenean, paketearen tentsioa atsedenean izango lukeena baino beherago erortzen da. Zenbat eta erorkorra handiagoa korrente berarentzat, orduan eta altuagoa erresistentzia.\n\nIrteera bakoitzean, aplikazioak 20 km/h gaineko abiadurarekin eta korrente-eskari esanguratsuarekin laginak hartzen ditu:\n\nR_eq = (V_idle − V_neurtua) / |I_bateria|\n\nV_idle tokiko atsedene-tentsioa da (irteeran zeharreko korrente baxuko une laburretatik berreraikia). R_eq_median irteera osoko lagin bakoitzaren balio guztien mediana da.</string>
+    <string name="info_s6_vidle_title">V_idle — tokiko kargarik gabeko tentsioa</string>
+    <string name="info_s6_vidle_body">Bateria baten atsedene-tentsioa aldatzen da deskargatzen den heinean (Karga-egoeraren efektua). Irteera baten hasierako tentsio bakarra erabiltzeak akatsak sartuko lituzke saio luzeetan.\n\nAplikazioak korrontea zerotik gertu dagoen une laburrak aurkitzen ditu (|I| &lt; 3 A gutxienez 5 s, tentsio-aldaketa bortitzik gabe) eta kurba leun bat interpolatzen haien artetik. Horrek tokiko atsedene-tentsioa ematen du irteerako une bakoitzerako, SoC modu naturalean jarraituz SoC neurri espliziturik gabe.</string>
+    <string name="info_s6_mosfet_title">R_mosfet eta R_batt — erresistentzia zatitzea</string>
+    <string name="info_s6_arrhenius_title">Tenperatura-zuzenketa 25°C-ra</string>
+    <string name="info_s6_arrhenius_body">Hotza dagoen bateria batek beroa dagoen batek baino barne-erresistentzia altuagoa neurtzen du — osasun perfektuan egonda ere. Irteerak urtaroetan zehar alderagarriak izateko, R_batt 25°C-ko erreferentzia-tenperaturara zuzentzen da.\n\nZuzenketa Arrhenius ekuazioa erabiltzen du (kimikako eredu estandarra abiadurak — eta erresistentzia — tenperaturarekin nola aldatzen diren jakiteko):\n\nR_25°C = R_neurtua / exp((Ea/R_gas) × (1/T_neur − 1/298,15))\n\nEa (aktibazio-energia) 20 kJ/mol da lehenetsita, tipikoa Li-ionentzat. Zure egunkariek gutxienez 5°C-ko tenperatura-aldaketa hartzen badute, aplikazioak Ea automatikoki kalibra dezake zure gidaketa-historia propioetik.</string>
+    <string name="info_s6_i2int_title">I_phase2_Int — dosi termikoa</string>
+    <string name="info_s6_i2int_body">Neurri honegintzatzen du fase-korrontearen karratua irteeraren iraupenean zehar:\n\nI²_int = (∫ I_fasea² dt) / T_irteera\n\nIntegrala trapecioaren arauarekin kalkulatzen da benetako denbora-zigiluak erabiliz daudenean, edo 0,1 s-ko ordezko batekin. Korrontea karratura igotzeak Joule beroketarekiko proportzional bihurtzen du — korrontea bikoizteak beroa laukoizten du. Irteeraren iraupenarekin normalizatzeak irteera luze lasai bat eta saio labur erasokor bat alderagarri bihurtzen ditu irteeraka.\n\nGrafikoak irteerako dosia (ezkerreko ardatza) eta 1. irteeratik Nra arteko batura metatua (eskuineko ardatza, marre gris etena) erakusten ditu.\n\nI_phase2_Int zure erregistradoreak fase-korrontea erregistratzen duenean bakarrik dago eskuragarri (EUC World edo WheelLog zutabe hori gaituta).</string>
+    <string name="info_expand_label">Xehetasun teknikoak</string>
+    <string name="info_collapse_label">Ezkutatu xehetasunak</string>
+    <string name="info_s6_mosfet_tech">R_eq_median beti kalkulatzen da. 25°C-ra normalizatzen da Arrhenius-en bidez R_eq_median_25C emateko.\n\nMOSFET parametroak konfiguratuta daudenean:\n  R_mosfet(T) = R_ds(on)_25°C × (1 + α × (T − 25)) + R_kableatua\n  R_batt = max(0, R_eq_median − R_mosfet(T_plaka))\n  R_batt_median_25C = R_batt-en Arrhenius zuzenketa\n\nMOSFET konfiguraziorik gabe, R_batt eta R_batt_median_25C ez dira kalkulatzen — kodeak ez du R_eq ≈ R_batt onartzen.</string>
+    <string name="info_s6_i2int_tech">I²_int = (∫ I_fasea² dt) / T_irteera\n\nIntegrala trapecioaren arauarekin kalkulatzen da benetako denbora-zigiluak erabiliz daudenean, edo 0,1 s-ko ordezko batekin. Korrontea karratura igotzeak neurria Joule beroketarekiko proportzional bihurtzen du (P = R·I²). Irteeraren iraupenarekin normalizatzeak irteera luze lasaiak eta labur erasokorrak alderagarri bihurtzen ditu irteeraka.\n\nGrafikoak irteerako dosia (ezkerreko ardatza) eta 1. irteeratik Nra arteko batura metatua (eskuineko ardatza, marre gris etena) erakusten ditu.</string>
+    <string name="import_warn_title">Inportatu EUC SoH artxibo bat</string>
+    <string name="import_warn_body">EUC SoH-k esportatutako artxiboak bakarrik inporta daitezke. Artxiboa egiaztatuko da erauzi aurretik — egiaztapenean huts egiten duen edozein artxibo baztertu egingo da.</string>
+    <string name="import_warn_filename_example">WheelName_SoH_YYYYMMDD_HHMMSS.zip</string>
+    <string name="import_warn_continue">Hautatu artxiboa</string>
+    <string name="import_extracting_title">Artxiboa erauzten…</string>
+    <string name="onboarding_next">Hurrengoa</string>
+    <string name="onboarding_prev">Aurrekoa</string>
+    <string name="onboarding_finish">Amaitu</string>
+    <string name="onboarding_skip">Jarraitu aurrera</string>
+    <string name="onboarding_welcome_title">Ongi etorri EUC SoH Analyzer-era</string>
+    <string name="onboarding_welcome_body">Aplikazio honek zure EUC ibilbide-egunkariak aztertzen ditu bateria eta potentzia-elektronikaren osasuna denboran zehar jarraitzeko.\nEman diezaiegun begirada azkar bat eginbide nagusiei.</string>
+    <string name="onboarding_scan_title">Eskaneatu zure egunkariak</string>
+    <string name="onboarding_scan_body">Sakatu Freskatu zure gailuan WheelLog, EUC World eta DarknessBot egunkari-fitxategiak bilatzeko.\nDetektatutako gurpilak beheko zerrendan agertuko dira.</string>
+    <string name="onboarding_info_title">Irakurri informazio atala</string>
+    <string name="onboarding_info_body">Irakurri informazio atala aplikazioa nola dabilen eta xehetasunez zer kalkulatzen duen ulertzeko.</string>
+    <string name="onboarding_darknessbot_title">DarknessBot etengailua</string>
+    <string name="onboarding_darknessbot_body">Gaitu etengailu hau DarknessBot (.dbb) fitxategiak azterketan sartzeko.\nOharra: DarknessBot datuek zehaztasun mugatua dute gurpil-marka batzuentzat.</string>
+    <string name="onboarding_import_title">Inportatu EUC SoH artxibo bat</string>
+    <string name="onboarding_import_body">Hautatu EUC SoH artxibo bat zure telefonora datuak inportatzeko eta gurpilaren historia azterketan sartzeko</string>
+    <string name="onboarding_analyze_title">Analizatu gurpil bat</string>
+    <string name="onboarding_analyze_body">Hautatu gurpil bat zerrendatik, gainera sakatu Analizatu botoia SoH azterketa hasteko. Emaitzak prozesamendua amaitzen denean agertuko dira.</string>
+    <string name="onboarding_export_title">Esportatu zure emaitzak</string>
+    <string name="onboarding_results_files_title">Fitxategien xehetasunak</string>
+    <string name="onboarding_results_files_body">Sakatu fitxategien botoia azterketarako erabilitako / bazterturiko egunkari-fitxategiak ikusteko.</string>
+    <string name="onboarding_results_charts_title">Grafikoak</string>
+    <string name="onboarding_results_charts_body">Sakatu Grafikak botoia zure gurpilaren neurrietarako Gaussian, Joera, CUSUM eta Inflexio grafikak ikusteko.</string>
+    <string name="onboarding_results_export_pdf_title">Esportatu PDF</string>
+    <string name="onboarding_results_export_pdf_body">Sakatu PDF ikonoa azterketaren emaitzak xehetasunez dituen PDF bat esportatzeko, datuak eta grafiko-irudi guztiak barne.</string>
+    <string name="onboarding_results_export_csv_title">Esportatu CSV</string>
+    <string name="onboarding_results_export_csv_body">Sakatu CSV ikonoa azterketaren laburpena duen CSV bat esportatzeko.</string>
+    <string name="onboarding_results_export_archive_title">Esportatu artxiboa</string>
+    <string name="onboarding_results_export_archive_body">Sakatu artxiboaren ikonoa PDF txostena, CSV datuak eta grafiko-irudi guztiak dituen ZIP bat esportatzeko.</string>
+    <string name="onboarding_results_export_share_title">Partekatu emaitzak</string>
+    <string name="onboarding_results_export_share_body">Fitxategi bat sortu duenean (csv, pdf edo zip), partekatu botoia erabiliz parteka dezakezu. Partekatu botoiak sortutako azken fitxategia baino ez du partekatzen</string>
+    <string name="onboarding_help_cd">Erakutsi hasierako gida</string>
+    <string name="onboarding_export_body">Azterketaren ondoren, emaitzak PDF, CSV edo ZIP artxibo oso gisa esporta ditzakezu emaitzen pantailatik.</string>
+    <string name="onboarding_results_welcome_title">Emaitzen ikuspegi orokorra</string>
+    <string name="onboarding_results_welcome_body">Pantaila honek hautatutako gurpilaren SoH neurriak erakusten ditu.\nDatu xehatuak, grafikoak eta txostenak ikusi ditzakezu.</string>
+    <string name="info_s3_tech">R_pack_nominal = S × r_cell / P\n\nS = seriean dauden zelula kopurua (paketearen tentsio maxmotik ondorioztatua)\nP = paraleloan dauden zelula-kateen kopurua (konfiguragarria, lehenetsia 1)\nr_cell = detektatutako kimikako zelula berri baten DC barne-erresistentzia tipikoa\n\nP balioa MOSFET konfigurazio elkarrizketan ezar daiteke. Ez du erresistentzia-kalkuluan eragiten — R_nominal alarma-atalasearen bidergarrian baizik.</string>
+    <string name="info_m3_tech">R_mosfet_hot = R_ds(on)_25°C × (1 + α × (T_plaka − 25)) + R_kableatua\n\nR_ds(on)_25°C = MOSFET fitxako egoera-eroale erresistentzia (ezarpenetan sartuta)\nα = koefiziente termiko lineala (lehenetsia 0,007 /°C Si MOSFETentzat)\nR_kableatua = kableatuaren erresistentziaren estimazioa (konfiguragarria)\n\nR_ds(on)_25°C konstante finkoa denez, R_mosfet_hot-ek ez du transistoreen zahartzea jarraitzen. Benetako degradazioa R_eq_median igotzean agertzen da R_mosfet_hot berdin mantentzen den bitartean.</string>
+    <string name="info_s6_mosfet_body">R_eq_median beti kalkulatzen da. Gero 25°C-ra normalizatzen da Arrhenius-en bidez reqMedian25C emateko — hau da zirkuitu osoaren (zelulak + MOSFETak + kableatua) tenperaturatik zuzendutako karga baliokidearen ordezkoa.\n\nR_batt (gainerakoetatik isolatutako bateriaren erresistentzia) MOSFET parametroak konfiguratuta daudenean bakarrik kalkulatzen da:\nR_mosfet(T) = R_ds(on)_25°C × (1 + α × (T − 25)) + R_kableatua\nR_batt = max(0, R_eq_median − R_mosfet(T_plaka))\nR_batt_median_25C = R_batt-en Arrhenius zuzenketa\n\nMOSFET konfiguraziorik gabe, R_batt eta R_batt_median_25C ez dira erakusten. Kodeak ez du R_eq ≈ R_batt onartzen — ez du zatiketa saiatzen.</string>
+    <string name="import_reading_manifest">Artxiboa irakurtzen…</string>
+    <string name="import_success_title">Inportazioa ondo</string>
+    <string name="import_success_body">Inportatutako gurpila: %1$s</string>
+    <string name="import_error_title">Inportazioak huts egin du</string>
+    <string name="import_error_manifest_missing">Artxibo honek ez du manifesturik. Ez zuen EUC SoH-k sortu edo artxiboa hondatuta dago.</string>
+    <string name="import_error_hmac_invalid">Artxiboaren sinadura baliogabea da. Baliteke artxiboa EUC SoH-tik kanpo aldatu izana.</string>
+    <string name="import_error_file_corrupted">Artxiboko fitxategi bat edo gehiago hondatuta daude. SHA-256 egiaztapen-baturak ez du bat egiten.</string>
+    <string name="import_error_unsupported_version">Artxibo hau aplikazioaren bertsio berriago batek idatzi zuen. Eguneratu EUC SoH irekitzeko.</string>
+    <string name="import_error_unexpected_entry">Artxiboak bere manifestuak aldarrikatu egiten ez duen fitxategi bat dauka. Baliteke manipulatu izana.</string>
+    <string name="unknown_wheel">gurpil ezezaguna</string>
+    <string name="info_s6_title">Nola kalkulatzen diren neurriak</string>
 </resources>

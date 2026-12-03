@@ -61,7 +61,7 @@ import io.github.eucsoh.android.ui.onboarding.OnboardingManager
 import io.github.eucsoh.android.ui.onboarding.OnboardingStep
 import io.github.eucsoh.android.ui.onboarding.SpotlightOverlay
 import io.github.eucsoh.android.visualization.ArchiveImportService
-import io.github.eucsoh.android.visualization.ArchiveManifest
+import io.github.eucsoh.contract.ArchiveManifest
 import io.github.eucsoh.android.visualization.ImportResult
 import androidx.compose.ui.res.stringResource
 import io.github.eucsoh.android.R
@@ -1039,7 +1039,7 @@ fun ImportArchiveFlow(
                             Text(
                                 stringResource(
                                     R.string.import_confirm_wheel_mac,
-                                    manifest!!.wheelMac
+                                    manifest!!.wheelMac ?: stringResource(R.string.unknown_wheel)
                                 )
                             )
                             Text(
@@ -1121,6 +1121,8 @@ fun ImportArchiveFlow(
                             is ImportResult.Error -> when (result.reason) {
                                 "manifest_missing" -> stringResource(R.string.import_error_manifest_missing)
                                 "hmac_invalid" -> stringResource(R.string.import_error_hmac_invalid)
+                                "unsupported_version" -> stringResource(R.string.import_error_unsupported_version)
+                                "unexpected_entry" -> stringResource(R.string.import_error_unexpected_entry)
                                 "file_corrupted" -> stringResource(R.string.import_error_file_corrupted)
                                 else -> result.reason
                             }

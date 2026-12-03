@@ -113,4 +113,152 @@
     <string name="mosfet_current_nparallel">Párhuzamos: %1$dP</string>
     <string name="analyzing_phase">Elemzés</string>
     <string name="calibrating_phase">Kalibrálás</string>
+
+    <!-- Translations of the info screen, onboarding and import texts -->
+    <string name="analyze_button_mock">Elemzés</string>
+    <string name="info_title">Az EUC SoH-ról</string>
+    <string name="offline_claim">Adatvédelem először</string>
+    <string name="offline_claim_exlain">Az EUC SoH az EUC-naplók helyi feldolgozásából származó statisztikák kiszámítására összpontosít. Minden az eszközödön történik és marad.</string>
+    <string name="offline_claim_text" formatted="false">Az EUC SoH 100% offline működik</string>
+    <string name="offline_claim_b1">Nincs adatgyűjtés</string>
+    <string name="offline_claim_b2">Nincs hálózati csere</string>
+    <string name="offline_claim_b3">Nincs zárt forráskódú szoftver </string>
+    <string name="offline_claim_b4">Nincs harmadik fél</string>
+    <string name="info_s1_title">Mit csinál ez az eszköz — és mit nem</string>
+    <string name="info_s1_does">Az EUC SoH elolvassa a WheelLog vagy EUC World által készített CSV-naplókat, és nyomon követi, hogyan viselkedik az akkumulátor-csomagod több ezer kilométeren át. A fő kérdés: egyre nehezebb-e áramot átpréselni a csomagodon? Mint egy régi AA elem, amely még 1,5 V-ot mutat, de már nem gyújt ki egy erős LED-et, az öregső EUC-csomag elveszíti a képességét, hogy tisztán adja le az áramot — terhelés alatt nagyobb a feszültségesés, nő a hő. Az EUC SoH menetről menet méri ezt az eltolódást, és figyelmeztet, ha jelentős küszöböket lép át.</string>
+    <string name="info_s1_does_not_title">Mit NEM csinál:</string>
+    <string name="info_s1_limit1">Nem jósol meg pontos hátralévő élettartamot.</string>
+    <string name="info_s1_limit2">Nem helyettesíti a gyakorlati méréseket (oszcilloszkóp, vezérelt töltési/kisütési ciklus, vagy egy BMS — akkumulátor-menedzsment rendszer — diagnosztikai eszköz).</string>
+    <string name="info_s1_limit3">Nem hasonlítja össze a kereked más motorosokéval — minden keret a saját referenciája.</string>
+    <string name="info_s1_limit4">A mutatók relatívak, nem abszolútak: egy magas R_eq nem jelenti azt, hogy az akku önmagában rossz — csak azt, hogy eltért a saját múltbeli alapvonalától. És az R_eq egy helyettesítő, nem mért ellenállás: abból következik, mennyivel süllyed a csomagfeszültség terhelés alatt, ezért úgy olvasd, mint egy indexet arról, mennyire nehéz áramot átpréselni az egész teljesítményáramkörön, nem mint ohmokat, amelyeket multiméterrel ellenőrizhetnél.</string>
+    <string name="info_s2_title">Hogyan járj el az eredmények alapján</string>
+    <string name="info_s2_intro">A riasztások minden új menetet ugyanannak a keretnek a történetével hasonlítják össze. Az alkalmazás kiszámítja az átlagot és a jellegzetes szórását az összes korábbi menetnek, és jelzi, mennyire távol esnek a legfrissebb értékek ettől az alapvonaltól:</string>
+    <string name="info_s2_alarm_danger_label">Veszély — egyértelműen abnormális</string>
+    <string name="info_s2_alarm_danger_desc">Az érték messze esik ennek a keretnek a normál tartományán kívül. Csökkentsd az agresszív vezetést (erőteljes gyorsítás, alacsony akkumulátorral vezetés), ellenőrizd a csatlakozóidat, és fontold meg egy szakmai ellenőrzést hosszabb út előtt.</string>
+    <string name="info_s2_alarm_orange_label">Figyelmeztetés — korai eltolódás</string>
+    <string name="info_s2_alarm_orange_desc">Az érték eltávolodik az alapvonalától. Semmi sem sürgős, de érdemes szemmel tartani. Ellenőrizd gyakrabban.</string>
+    <string name="info_s2_alarm_green_label">Normális — a várt tartományban</string>
+    <string name="info_s2_alarm_green_desc">A mutatók a keret történetének várt tartományában vannak.</string>
+    <string name="info_s2_action">Amikor veszélyriasztás indul az R_eq-n vagy az R_batt-n: kerüld a majdnem üres akkumulátorral vezetést, kerüld az egyenletesen kemény vezetést (meredek emelkedők, nehéz teher). Használd a trend és CUSUM diagramokat (egy statisztikai algoritmus, amely észleli, amikor egy lassú eltolódás jelentőssé válik), hogy megtaláld, mikor kezdődött a romlás.</string>
+    <string name="info_s3_title">Honnan tudja az alkalmazás, hogyan néz ki a „normális“ ellenállás</string>
+    <string name="info_s3_intro">Hogy tudja az alkalmazás, riasztó-e a mért ellenállás, szüksége van egy referenciára: mit mérne egy egészséges, új, azonos típusú csomag? Ezt automatikusan becsüli a naplóidban látott maximális feszültségből — nem kell kézzel megadnod a cellamodellt. Magasabb csomagfeszültség több sorba kapcsolt cellát jelent, ami nagyobb összesített ellenállást jelent.\n\nEbből a maximális feszültségből az alkalmazás levezeti a sorba kapcsolt cellák számát, és felkeresi egy új cella jellegzetes belső ellenállását az adott kémiához (18650 vagy 21700 forma) nyilvános adatlapokról.</string>
+    <string name="info_s3_formula">R_pack_nominal = S × r_cell / P\n\nahol S = sorba kapcsolt cellák száma, P = párhuzamos ágak száma (állítható, alapértelmezés 1)</string>
+    <string name="info_s3_detail">Ez a referenciaérték abszolút biztonsági hálóként működik: még ha a kereked mindig magasat mért is (tehát a statisztikai alapvonal már eltolódott), riasztás indul, ha az R_eq meghaladja az új csomag várt értékének egy állítható többszörösét (alapértelmezés 1,8×). Ez elkapja azokat a kereteket, amelyek már romlottak voltak, amikor elkezdted a naplózást.</string>
+    <string name="info_s3_example_title">Példa</string>
+    <string name="info_s3_example">Egy 100 V-os keretnek jellemzően 24S cellája van. r_cell = 80 mΩ (friss 21700) és P = 1 esetén: R_nominal = 24 × 0,080 / 1 = 1,92 Ω. Egy mért R_eq_median 3,5 Ω ~1,8×-a lenne a névlegesnek, ami kiváltaná az abszolút riasztást.</string>
+    <string name="info_s3_note">A P értéket a MOSFET-konfiguráció párbeszédablakban állíthatod be („N párhuzamos cella“ mező). Nem befolyásolja az ellenállás számítását — csak az R_nominal riasztási küszöböt.</string>
+    <string name="info_s4_title">Főbb mutatók és hogyan olvasd őket</string>
+    <string name="info_m1_name">R_eq_median (mΩ)</string>
+    <string name="info_m1_desc">Az egészség fő száma — helyettesítő index, nem olyan ellenállás, amelyet multiméterrel mérhetnél. Nyomon követi, mennyire áll ellen az egész teljesítményáramkör az áram folyásának egy menet során — mint a súrlódás egy csőben. Magasabb = több ellenállás = több feszültségveszteség terhelés alatt = kisebb biztonsági tartalék.\n\nMinden nagy sebességű, nagy terhelésű minta mediánjaként számítva egy menetben.</string>
+    <string name="info_m1_interp">Az R_eq_median az elsődleges riasztáskiváltó. A romlást függetlenül a forrásától ragadja meg — cellák, teljesítménytranzisztorok (MOSFET-ek), vagy vezetékezés — de nem mondja meg, mi hibás.\n\nAz eltolódás hozzárendeléséhez: emelkedő SAG és R_batt a cellákra mutat; emelkedő temp_board_max stabil SAG mellett a MOSFET-ekre mutat. A többi mutató elmagyarázza, amit az R_eq_median összefoglal.</string>
+    <string name="info_m2_name">R_batt_median_25C (mΩ)</string>
+    <string name="info_m2_desc">Csak a cellák ellenállása — a teljesítménytranzisztorok (MOSFET-ek) és a vezetékezés hozzájárulásának kivonásával. 25°C-ra hőmérséklet-korrigálva, hogy a téli és nyári menetek összehasonlíthatók legyenek.\n\nCsak akkor érhető el, ha megadtad a MOSFET-paramétereket a beállításokban. Nélkülük az R_eq_median_25C jelenik meg — amely a teljes áramkört tartalmazza.</string>
+    <string name="info_m2_interp">Lassú növekedés több száz menet alatt = normál cellaöregedés. Hirtelen ugrás = lehetséges cellahiba, rossz csatlakozó, vagy BMS-hiba (akkumulátor-menedzsment rendszer). Állandó, miközben az R_eq nő = a cellák rendben vannak, nézd a MOSFET-eket vagy a vezetékezést.</string>
+    <string name="info_m3_name">R_mosfet_hot (mΩ)</string>
+    <string name="info_m3_desc">A teljesítménytranzisztorok (MOSFET-ek) becsült ellenállása a működési hőmérsékletükön. Az általad megadott adatlap-ellenállásból számítva, felszorozva azzal, mennyivel nő az ellenállás a hővel. Ez egy rögzített modell — nem frissül, ahogy a tranzisztorok öregszenek.</string>
+    <string name="info_m3_interp">Mivel az R_ds(on)_25°C a modellben egy rögzített állandó, az R_mosfet_hot nem követi közvetlenül a MOSFET-ek öregedését. Ami azt megragad, az a hőmérsékleti ingadozás ezen rögzített alapvonal körül.\n\nA valódi MOSFET-romlás (növekvő bekapcsolt állapotú ellenállás oxidkopás, kötésfáradtság stb. miatt) az R_eq_median idővel növekvő értékében jelenik meg — nem önmagában az R_mosfet_hot-ban.\n\nA MOSFET-hiba diagnosztikai jele: R_eq_median emelkedik + temp_board_max nő összehasonlítható teljesítményviszonyok mellett + SAG viszonylag stabil marad (a cellák még egészségesek). Ha az SAG és az R_batt is nő, a romlás szélesebb körű.</string>
+    <string name="info_m4_name">sag_95p / sag_max (V)</string>
+    <string name="info_m4_desc">Mennyivel esik a feszültség kemény terhelés alatt. Mint egy merev vizespalack összenyomása: egy öregső csomagnak keményebben kell dolgoznia ugyanaz az áram átpréseléséhez, és a feszültség jobban összeomlik. A nyugalomi feszültség és a tényleges feszültség különbségeként mérve a nagy igénybevétel pillanataiban.</string>
+    <string name="info_m4_interp">A nagy sag kicsinyíti a távolságot a tényleges feszültség és a firmware kikapcsolási küszöbe között. Különösen veszélyes alacsony akkumulátornál vagy hideg időben — a firmware váratlanul elvághatja az áramot kemény gyorsítás közben.</string>
+    <string name="info_m5_name">v_min_strong (V)</string>
+    <string name="info_m5_desc">A legalacsonyabb feszültség, amelyet a csomag egy kemény terhelési pillanatban elért. Minél közelebb kerül a firmware kikapcsolási feszültségéhez, annál kisebb a tartalékod egy hirtelen áramszünet előtt.</string>
+    <string name="info_m5_interp">Idővel csökkenő = a biztonsági tartalék fogy. Ha az érték a firmware kikapcsolási küszöbe alá süllyed, hirtelen áramszünet lehetséges kemény gyorsítás közben.</string>
+    <string name="info_m6_name">temp_board_max (°C)</string>
+    <string name="info_m6_desc">A legmelegebb hőmérséklet, amelyre a vezérlőpanel felmelegedett egy menet során. A teljesítménytranzisztorok belső hőmérsékletének helyettesítójeként használjuk, amelyek a panel felületénél melegebben működnek, de a naplókból nem mérhetők közvetlenül.</string>
+    <string name="info_m6_interp">Egy emelkedő tendencia hasonló vezetési intenzitás mellett azt jelenti, hogy a hő gyorsabban halmozódik fel mint korábban — a romló hővezetés jele ( kiszáradt hőpaszta, öregső tranzisztorok). A magas, tartós hőmérsékletek gyorsítják a meghibásodást.</string>
+    <string name="info_m7_name">i_95p / i_max (A)</string>
+    <string name="info_m7_desc">Mennyire van elektromosan terhelve a csomag. Magas áram = nagy igénybevétel mind a cellákon, mind a teljesítménytranzisztorokon.</string>
+    <string name="info_m7_interp">A riasztások ezeken a mutatókon szokatlanul agresszív vezetési szakaszokat jeleznek (magas gyorsítás, meredek terep). A magas áramok gyorsítják mind az akkumulátor, mind a MOSFET-ek romlását.</string>
+    <string name="info_footer">Az EUC SoH nyílt forráskódú kutatási szoftver. Az eredmények csak tájékoztató jellegűek. Mindig a biztonságot tartsd első helyen, és karbantartási döntéseknél konzultálj egy szakképzett szerelővel.</string>
+    <string name="info_m8_name">I_phase2_Int (A²·s/km)</string>
+    <string name="info_m8_desc">A teljesítményfokozaton menetenként átküldött összesített hőterhelés mértéke. Az áram megkétszerezésénél a hő négyszeresére nő (áram²-hatás) — így egy rövid, agresszív szakasz több hőterhet hordozhat mint egy hosszú, nyugodt. Kilométerre normalizálva a menetek méltányos összehasonlításához.</string>
+    <string name="info_m8_interp">Minden pont egy menet. Egy csúcs azt jelenti, hogy a szakasz elektromosan intenzív volt. A szaggatott vonal (jobb tengely) összesíti a teljes hő dózist az 1. menettől a mai napig — használd a keret összesített igénybevételi történetének felméréséhez.\n\nCsak akkor érhető el, ha a naplózó alkalmazásod rögzíti a fázisáramot (EUC World vagy WheelLog az adott oszlop engedélyezésével).</string>
+    <string name="info_s5_title">A diagramok olvasása: példák</string>
+    <string name="info_graph_ok_title">Normális profil — stabil keret</string>
+    <string name="info_graph_ok_desc">Az R_eq_median egy lapos alapvonal körül ingadozik több ezer kilométeren át. A pontok a zöld-narancs sávon belül maradnak emelkedő tendencia nélkül. Így néz ki egy egészséges, stabil csomag.</string>
+    <string name="info_graph_ko_title">Abnormális profil — kifejezett eltolódás</string>
+    <string name="info_graph_ko_desc">Az R_eq_median egyenletesen nő ~0,12 Ω-ról 0,40 Ω fölé 27 000 km-en, átlépi a figyelmeztetési sávot és végül a Veszély küszöbét. Az utolsó szakaszok meredeken kilőnek. Ez gyorsuló romlás — az emelkedés üteme ugyanannyit számít mint az abszolút érték.</string>
+    <string name="info_graph_legend_green">Zöld vonal: −1σ sáv (az átlag alatt)</string>
+    <string name="info_graph_legend_orange">Narancs vonal: +1σ küszöb (korai figyelmeztetés)</string>
+    <string name="info_graph_legend_red">Piros szaggatott vonal: Veszély küszöb (µ + 2σ vagy abszolút)</string>
+    <string name="files_open_with">Megnyitás ezzel…</string>
+    <string name="darknessbot_toggle_label">DarknessBot-fájlok (.dbb) bevonása</string>
+    <string name="darknessbot_warning_title">DarknessBot-adatok — korlátozott pontosság</string>
+    <string name="darknessbot_warning_body">A DarknessBot nem különbözteti meg a fázisáramot az akkumulátor áramától. Ha a kereked fázisáramot ad (különösen Gotway/Begode), az R_eq és R_batt számítások fizikailag helytelenek lesznek.\n\nCsak felfedezéshez engedélyezd — ne használd az akkumulátor tényleges állapotának diagnosztizálására.</string>
+    <string name="darknessbot_warning_confirm">Engedélyezés mindenképp</string>
+    <string name="darknessbot_warning_cancel">Mégse</string>
+    <string name="import_archive_button">Archívum importálása</string>
+    <string name="import_confirm_title">Archívum importálása</string>
+    <string name="import_confirm_file">Fájl: %1$s</string>
+    <string name="import_confirm_wheel_mac">Keret MAC: %1$s</string>
+    <string name="import_confirm_file_count">Fájlok az archívumban: %1$d</string>
+    <string name="import_confirm_no_manifest">Ez az archívum nem tartalmaz érvényes manifestet. Nem az EUC SoH készítette.</string>
+    <string name="import_confirm_warning">Csak az EUC SoH által készített archívumokat importáld (fájlnév formátum: WheelName_SoH_YYYYMMDD_HHMMSS.zip). Az archívum sértetlenségét a kicsomagolás előtt ellenőrizzük.</string>
+    <string name="import_confirm_extract">Kicsomagolás</string>
+    <string name="import_reading_manifest">Archívum olvasása…</string>
+    <string name="import_success_title">Az importálás sikerült</string>
+    <string name="import_success_body">Importált keret: %1$s</string>
+    <string name="import_error_title">Az importálás sikertelen</string>
+    <string name="import_error_manifest_missing">Ez az archívum nem tartalmaz manifestet. Nem az EUC SoH készítette, vagy az archívum sérült.</string>
+    <string name="import_error_hmac_invalid">Az archívum aláírása érvénytelen. Az archívumot az EUC SoH-on kívül módosíthatták.</string>
+    <string name="import_error_file_corrupted">Egy vagy több fájl az archívumban sérült. A SHA-256 ellenőrzőösszeg nem egyezik.</string>
+    <string name="info_s6_title">Hogyan számítjuk a mutatókat</string>
+    <string name="info_s6_req_title">R_eq — egyenértékű terhelés helyettesítője</string>
+    <string name="info_req_proxy_note">Az R_eq nem olyan ellenállás, amelyet multiméterrel mérhetnél. Abból következik, mennyivel süllyed a csomagfeszültség miközben a keret áramot vesz fel, ezért egyetlen számba tömöríti a cellákat, a teljesítménytranzisztorokat, a vezetékezést és a csatlakozókat — és a hőmérséklettel, a töltési állapottal és azzal is változik, mennyire keményen vezettél. A cikk, amelyre ez az alkalmazás épül, Equivalent Load Proxy (ELP) néven említi pontosan emiatt. Kezeld úgy, mint egy indexet, amelyet a saját történetedhez képest követsz, nem mint abszolút ellenállást ohmban.</string>
+    <string name="info_s6_req_body">Ohm törvénye: feszültségesés = áram × ellenállás. Amikor a keret áramot vesz fel, a csomagfeszültség a nyugalomban lenne érték alá süllyed. Min nagyobb a süllyedés ugyanazon áram mellett, annál nagyobb az ellenállás.\n\nMinden menetnél az alkalmazás &gt; 20 km/h sebességű, jelentős áramfelvételű mintákat választ:\n\nR_eq = (V_idle − V_measured) / |I_battery|\n\nAz V_idle a helyi nyugalomi feszültség (a menet során rövid, kis áramú pillanatokból rekonstruálva). Az R_eq_median a menet összes mintánkénti értékének mediánja.</string>
+    <string name="info_s6_vidle_title">V_idle — helyi terhelés nélküli feszültség</string>
+    <string name="info_s6_vidle_body">Egy akkumulátor nyugalomi feszültsége változik ahogy kisül (töltési állapot hatása). Egyetlen feszültség használata a menet elejéről hibákat vinne be hosszú szakaszoknál.\n\nAz alkalmazás megtalálja a rövid pillanatokat ahol az áram közel van a nullához (|I| &lt; 3 A legalább 5 s-ig, nincs hirtelen feszültségkilengés) ésazokon keresztül interpolál egy sima görbét. Ez minden menetpillanatra ad egy helyi nyugalomi feszültséget, természetesen követve az SoC-t anélkül, hogy explicit SoC-mérés lenne.</string>
+    <string name="info_s6_mosfet_title">R_mosfet és R_batt — az ellenállás szétválasztása</string>
+    <string name="info_s6_mosfet_body">Az R_eq_median mindig kiszámításra kerül. Ezután Arrhenius-szal 25°C-ra normalizáljuk, megkapva az reqMedian25C-t — ez a teljes áramkör egyenértékű terhelésének hőmérséklet-korrigált helyettesítője (cellák + MOSFET-ek + vezetékezés).\n\nAz R_batt (az akkumulátor ellenállása a többitől elszigetelve) csak MOSFET-paraméterek konfigurálása esetén számítódik:\nR_mosfet(T) = R_ds(on)_25°C × (1 + α × (T − 25)) + R_wiring\nR_batt = max(0, R_eq_median − R_mosfet(T_board))\nR_batt_median_25C = az R_batt Arrhenius-korrekciója\n\nMOSFET-konfiguráció nélkül az R_batt és az R_batt_median_25C nem jelenik meg. A kód nem feltételezi hogy R_eq ≈ R_batt — egyszerűen nem próbálja szétválasztani őket.</string>
+    <string name="info_s6_arrhenius_title">Hőmérséklet-korrekció 25°C-ra</string>
+    <string name="info_s6_arrhenius_body">Egy hideg akkumulátor magasabb belső ellenállást mér mint egy meleg — ideális állapotban is. Hogy a menetek összehasonlíthatók legyenek az évszakok között, az R_batt-ot 25°C referencia-hőmérsékletre korrigáljuk.\n\nA korrekció az Arrhenius-egyenletet használja (egy standard kémiai modell arról, hogyan változnak a sebességek — és az ellenállás — a hőmérséklettel):\n\nR_25°C = R_measured / exp((Ea/R_gas) × (1/T_meas − 1/298.15))\n\nAz Ea (aktiválási energia) alapértelmezés szerint 20 kJ/mol, tipikus Li-ion esetén. Ha a naplóid legalább 5 °C hőmérséklet-változást fednek le, az alkalmazás automatikusan kalibrálhatja az Ea-t a saját vezetési történetedből.</string>
+    <string name="info_s6_i2int_title">I_phase2_Int — hő dózis</string>
+    <string name="info_s6_i2int_body">Ez a mutató a fázisáram négyzetét integrálja a menet ideje alatt:\n\nI²_int = (∫ I_phase² dt) / T_ride\n\nAz integrált trapézszabállyal számítjuk, ha elérhetők a valódi időbélyegek, vagy 0,1 s tartalék lépéssel. Az áram négyzetre emelése arányossá teszi a Joule-hővel — az áram megkétszerezése négyszerezzi a hőt. Normalizálás a menet ideje szerint a menet szintjén összehasonlíthatóvá teszi a hosszú nyugodt és rövid agresszív vezetést.\n\nA diagram mutatja mind a menetenkénti dózist (bal tengely), mind az 1. menettől N-ig összesített összeget (jobb tengely, szürke szaggatott vonal).\n\nAz I_phase2_Int csak akkor érhető el, ha a naplózód elmenti a fázisáramot (EUC World vagy WheelLog az adott oszlop engedélyezésével).</string>
+    <string name="info_expand_label">Műszaki részletek</string>
+    <string name="info_collapse_label">Részletek elrejtése</string>
+    <string name="info_s3_tech">R_pack_nominal = S × r_cell / P\n\nS = sorba kapcsolt cellák száma (a maximális csomagfeszültségből levezetve)\nP = párhuzamos cellaágak száma (állítható, alapértelmezés 1)\nr_cell = egy új cella jellegzetes belső DC-ellenállása a megállapított kémiához\n\nA P értéket a MOSFET-konfiguráció párbeszédablakban állítod be. Nem befolyásolja az ellenállás számítását — csak az R_nominal riasztási küszöb szorzóját.</string>
+    <string name="info_m3_tech">R_mosfet_hot = R_ds(on)_25°C × (1 + α × (T_board − 25)) + R_wiring\n\nR_ds(on)_25°C = bekapcsolt állapotú ellenállás a MOSFET-adatlapról (a beállításokban adható meg)\nα = lineáris hőmérsékleti együttható (alapértelmezés 0,007 /°C szilícium MOSFET-eknél)\nR_wiring = a vezetékezés ellenállásának becslése (állítható)\n\nMivel az R_ds(on)_25°C egy állandó, az R_mosfet_hot nem követi a tranzisztorok öregedését. A valódi romlás az R_eq_median emelkedéseként jelenik meg, miközben az R_mosfet_hot lapos marad.</string>
+    <string name="info_s6_mosfet_tech">Az R_eq_median mindig kiszámításra kerül. Arrhenius-szal 25°C-ra normalizáljuk, megkapva az R_eq_median_25C-t.\n\nHa a MOSFET-paraméterek konfigurálva vannak:\n  R_mosfet(T) = R_ds(on)_25°C × (1 + α × (T − 25)) + R_wiring\n  R_batt = max(0, R_eq_median − R_mosfet(T_board))\n  R_batt_median_25C = az R_batt Arrhenius-korrekciója\n\nMOSFET-konfiguráció nélkül az R_batt és az R_batt_median_25C nem számítódik — a kód nem feltételezi hogy R_eq ≈ R_batt.</string>
+    <string name="info_s6_i2int_tech">I²_int = (∫ I_phase² dt) / T_ride\n\nAz integrált trapézszabállyal számítjuk, ha elérhetők a valódi időbélyegek, vagy 0,1 s tartalék lépéssel. Az áram négyzetre emelése a mutatót arányossá teszi a Joule-hővel (P = R·I²). Normalizálás a menet ideje szerint a menet szintjén összehasonlíthatóvá teszi a hosszú nyugodt meneteket a rövid agresszívekekkel.\n\nA diagram mutatja mind a menetenkénti dózist (bal tengely), mind az 1. menettől N-ig összesített összeget (jobb tengely, szürke szaggatott vonal).</string>
+    <string name="import_warn_title">EUC SoH-archívum importálása</string>
+    <string name="import_warn_body">Csak az EUC SoH által exportált archívumok importálhatók. Az archívumot a kicsomagolás előtt ellenőrizzük — bármely archívum, amely nem megy át az ellenőrzésen, elutasításra kerül.</string>
+    <string name="import_warn_filename_example">WheelName_SoH_YYYYMMDD_HHMMSS.zip</string>
+    <string name="import_warn_continue">Archívum kiválasztása</string>
+    <string name="import_extracting_title">Archívum kicsomagolása…</string>
+    <string name="onboarding_next">Tovább</string>
+    <string name="onboarding_prev">Vissza</string>
+    <string name="onboarding_finish">Befejezés</string>
+    <string name="onboarding_skip">Kihagyás</string>
+    <string name="onboarding_welcome_title">Üdvözöl az EUC SoH Analyzer</string>
+    <string name="onboarding_welcome_body">Ez az alkalmazás elemzi az EUC-vezetési naplóidat, hogy idővel nyomon kövesse az akkumulátor és a teljesítményelektronika állapotát.\nNézzük gyorsan végig a fő funkciókat.</string>
+    <string name="onboarding_scan_title">Naplóid beolvasása</string>
+    <string name="onboarding_scan_body">Nyomd meg a Frissítés gombot a WheelLog, EUC World és DarknessBot naplófájlok kereséséhez az eszközön.\nAz észlelt keretek az alábbi listában jelennek meg.</string>
+    <string name="onboarding_info_title">Olvasd el az információs részt</string>
+    <string name="onboarding_info_body">Olvasd el az információs részt, hogy megértsd hogyan működik az alkalmazás és mit számít pontosan.</string>
+    <string name="onboarding_darknessbot_title">DarknessBot-kapcsoló</string>
+    <string name="onboarding_darknessbot_body">Ezzel a kapcsolóval vonhatod be a DarknessBot-fájlokat (.dbb) az elemzésbe.\nMegjegyzés: a DarknessBot-adatok pontossága bizonyos keretgyártóknál korlátozott.</string>
+    <string name="onboarding_import_title">EUC SoH-archívum importálása</string>
+    <string name="onboarding_import_body">Válassz egy EUC SoH-archívumot, hogy adatokat importálj a telefonra és hozzárendeld egy keret történetét az elemzéshez</string>
+    <string name="onboarding_analyze_title">Egy keret elemzése</string>
+    <string name="onboarding_analyze_body">Válassz egy keretet a listából, majd nyomd meg az Elemzés gombot az SoH-elemzés indításához. Az eredmények a feldolgozás befejezésekor jelennek meg.</string>
+    <string name="onboarding_export_title">Eredményeid exportálása</string>
+    <string name="onboarding_export_body">Az elemzés után az eredményeket PDF, CSV vagy teljes ZIP-archívum formájában exportálhatod az eredményképernyőről.</string>
+    <string name="onboarding_results_welcome_title">Eredmények áttekintése</string>
+    <string name="onboarding_results_welcome_body">Ez a képernyő mutatja a kiválasztott keret SoH-mutatóit.\nRészletes adatokat, diagramokat nézhetsz és riportokat exportálhatsz.</string>
+    <string name="onboarding_results_files_title">Fájl részletek</string>
+    <string name="onboarding_results_files_body">Nyomd meg a fájl gombot az elemzéshez használt vagy elutasított naplófájlok megtekintéséhez.</string>
+    <string name="onboarding_results_charts_title">Diagramok</string>
+    <string name="onboarding_results_charts_body">Nyomd meg a Diagramok gombot a Gauss-, Trend-, CUSUM- és Töréspont-diagramok megtekintéséhez a keret mutatóiról.</string>
+    <string name="onboarding_results_export_pdf_title">PDF exportálása</string>
+    <string name="onboarding_results_export_pdf_body">Nyomd meg a PDF ikont egy PDF exportálásához részletes elemzési eredményekkel, beleértve az adatokat és az összes diagramképet.</string>
+    <string name="onboarding_results_export_csv_title">CSV exportálása</string>
+    <string name="onboarding_results_export_csv_body">Nyomd meg a CSV ikont egy CSV exportálásához az elemzés összefoglalójával.</string>
+    <string name="onboarding_results_export_archive_title">Archívum exportálása</string>
+    <string name="onboarding_results_export_archive_body">Nyomd meg az archívum ikont egy ZIP exportálásához PDF-riporttal, CSV-adatokkal és az összes diagramképpel.</string>
+    <string name="onboarding_results_export_share_title">Eredmények megosztása</string>
+    <string name="onboarding_results_export_share_body">Ha generáltál egy fájlt (csv, pdf vagy zip), a Megosztás gombbal oszthatod meg. A Megosztás gomb csak a legutóbb generált fájlt osztja meg</string>
+    <string name="onboarding_help_cd">Üdvözlő útmutató megjelenítése</string>
+    <string name="import_error_unsupported_version">Ezt az archívumot az alkalmazás újabb verziója írta. Frissítse az EUC SoH-t a megnyitásához.</string>
+    <string name="import_error_unexpected_entry">Az archívum olyan fájlt tartalmaz, amelyet a jegyzék nem deklarál. Előfordulhat, hogy meghamisították.</string>
+    <string name="unknown_wheel">ismeretlen kerék</string>
 </resources>

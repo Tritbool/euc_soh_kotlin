@@ -113,4 +113,150 @@
     <string name="mosfet_current_nparallel">Paralèl: %1$dP</string>
     <string name="analyzing_phase">Analisi en cors</string>
     <string name="calibrating_phase">Calibratge en cors</string>
+    <string name="analyze_button_mock">Analizar</string>
+    <string name="info_title">A prepaus d\'EUC SoH</string>
+    <string name="offline_claim">La privacitat d\'en primièr</string>
+    <string name="offline_claim_exlain">EUC SoH se concentra sul calcul d\'estatisticas a partir de l\'analisi dels registres locals EUC. Tot se passa e demòra sus vòstre aparelh.</string>
+    <string name="offline_claim_text" formatted="false">EUC SoH fonciona a 100% fòra linha</string>
+    <string name="offline_claim_b1">Cap de colleccion de donadas</string>
+    <string name="offline_claim_b2">Cap d\'escambi ret</string>
+    <string name="offline_claim_b3">Cap de logicial fèrme</string>
+    <string name="offline_claim_b4">Cap de tèrça part</string>
+    <string name="info_s1_title">Çò que fa aqueste esplech — e çò que fa pas</string>
+    <string name="info_s1_does">EUC SoH legís los registres CSV produches per WheelLog o EUC World e seguís lo compòrtament de vòstre blòt de batariás pendent de milièrs de quilomètres. Sa question principala : es vengut mai malaisit de far passar lo corrent dins lo blòt ? Coma una pila AA vièlha qu\'aficha totjorn 1,5 V mas pòt mai alucar una LED luminosa, un blòt EUC que vièlha pèrd sa capacitat de balhar lo corrent pro — la tension càmbia mai jos carga, la calor monta. EUC SoH mesura aquesta deriva trajecte aprèp trajecte e vos avisa quand depassa de sòls significatius.</string>
+    <string name="info_s1_does_not_title">Çò que fa PAS :</string>
+    <string name="info_s1_limit1">Predich pas una durada de vida exacta.</string>
+    <string name="info_s1_limit2">Remplaça pas los ensages manuals (oscilloscòpi, cicle de carga/descarga contrarotlat, o un esplech de diagnostic BMS — sistèma de gestion de batariá).</string>
+    <string name="info_s1_limit3">Comparatz pas vòstra roda a las d\'autres pilòts — cada roda es sa pròpia referéncia.</string>
+    <string name="info_s1_limit4">Los indicadors son relatius, pas absoluts : un R_eq naut significa pas que la batariá es dolenta en se — sonque qu\'a derivat de sa pròpia basa passada. E R_eq es un quita-vertat, pas una resisténcia mesurada : es deduch de la mesura ont la tension del blòt càmbia jos carga, doncas legissètz-lo coma un índex de la facilitat amb que lo circuit de poissança entièr es de far passar lo corrent, pas coma d\'òms que poiriatz verificar amb un multimètre.</string>
+    <string name="info_s2_title">Cossí actuar a partir dels resultats</string>
+    <string name="info_s2_intro">Las alarmas comparan cada trajecte nòu a l\'istòria de la meteissa roda. L\'aplicacion calcula una mejana e una dispersion tipica de totes los trajectes passats, e marca cossí luènh los darrièrs valors s\'aluènhan d\'aquela basa :</string>
+    <string name="info_s2_alarm_danger_label">Dangièr — clarament anormal</string>
+    <string name="info_s2_alarm_danger_desc">La valor es fòrça fòra de la gama normala per aquesta roda. Redusissètz la conducha agressiva (acceleracions fòrtas, conducha amb una batariá flaca), verificatz los connectors, e enfachatz-vos d\'una inspeccion professionala abans de quin long viatge que siá.</string>
+    <string name="info_s2_alarm_orange_label">Avís — deriva lèu</string>
+    <string name="info_s2_alarm_orange_desc">La valor deriva luènh de sa basa. Res d\'urgent, mas val la pena de i far atencion. Verificatz mai sovent.</string>
+    <string name="info_s2_alarm_green_label">Normal — dins la gama esperada</string>
+    <string name="info_s2_alarm_green_desc">Metricas dins la gama esperada per l\'istòria d\'aquesta roda.</string>
+    <string name="info_s2_action">Quand una alarma de dangièr se declencha sus R_eq o R_batt : evitatz de conduire amb una batariá gaireben voida, evitatz la conducha dura sostenguda (còstas fòrtas, carga pesuga). Utilizatz las graficas de tendància e CUSUM (un algoritme estatistic que detecta quand una deriva lenta ven significativa) per trobar quand a començat la degradacion.</string>
+    <string name="info_s3_title">Cossí l\'aplicacion sap a qué sembla una resisténcia « normala »</string>
+    <string name="info_s3_intro">Per saber se vòstra resisténcia mesurada es d\'alarmar, l\'aplicacion a besonh d\'una referéncia : qué mesurariá un blòt nòu e san del meteis tipe ? L\'estima automaticament a partir de la tension maximala vista dins vòstres registres — cap de besonh de picar lo modèl de celula manualament. Una tension de blòt mai nauta significa mai de celulas en sèria, e doncas una resisténcia totala mai nauta.\n\nD\'aquela tension maximala, l\'aplicacion deduch lo nombre de celulas en sèria e cerca una resisténcia intèrna tipica per de celulas nòvas d\'aquela quimia (format 18650 o 21700) dins de fuèlhas de caracteristicas publicas.</string>
+    <string name="info_s3_formula">R_pack_nominal = S × r_cell / P\n\nont S = nombre de celulas en sèria, P = nombre de celulas en parallèl (configurable, per defaut 1)</string>
+    <string name="info_s3_detail">Aquesta valor de referéncia actua coma un ret de seguretat absolut : endacòm que vòstra roda a totjorn mesurat naut (doncas la basa estatistica es ja desplaçada), una alarma se declencha se R_eq depassa un multiple configurable de la valor esperada d\'un blòt nòu (per defaut 1,8×). Aquò atrapa las rodas que èran ja degradadas quand avètz començat de registrar.</string>
+    <string name="info_m1_name">R_eq_median (mΩ)</string>
+    <string name="info_m1_desc">Lo nombre principal de santat — un índex quita-vertat, pas una resisténcia que poiriatz mesurar amb un multimètre. Seguís cossí lo circuit de poissança complet resista al flux del corrent pendent un trajecte — coma una friccion dins un tub. Mai naut = mai de resisténcia = mai de tension perduda jos carga = mens de marge de seguretat.\n\nCalculat coma la mediana de totes los escantilhons de velocitat nauta e carga nauta d\'un trajecte.</string>
+    <string name="info_m1_interp">R_eq_median es lo declencheur d\'alarma principal. Captura la degradacion quina que siá l\'origen — celulas, transistors de poissança (MOSFETs), o cablejat — mas vos ditz pas qué a falhit.\n\nPer atribuir la deriva : SAG e R_batt que montan apuntan cap a las celulas ; temp_board_max que monta amb un SAG estable punta cap als MOSFETs. Las autras metricas explican çò que R_eq_median resumís.</string>
+    <string name="info_m2_name">R_batt_median_25C (mΩ)</string>
+    <string name="info_m2_desc">La resisténcia de las celulas sonque — amb la contribucion dels transistors de poissança (MOSFETs) e del cablejat levada. Corregida de la temperatura a 25°C per que los trajectes d\'ivèrn e d\'estiu sián comparables.\n\nDisponible sonque se avètz picat los paramètres MOSFET dins los paramètres. Sens aquò, R_eq_median_25C es mostrat a la plaça — inclutz lo circuit complet.</string>
+    <string name="info_m2_interp">Augmentacion lenta sus de centanas de trajectes = envielhiment normal de las celulas. Bot de subte = possible pana de celula, connector dolent, o pana del BMS (sistèma de gestion de batariá). Flat pendent que R_eq monta = las celulas van plan, regardatz los MOSFETs o lo cablejat.</string>
+    <string name="info_m3_name">R_mosfet_hot (mΩ)</string>
+    <string name="info_m3_desc">Resisténcia estimada dels transistors de poissança (MOSFETs) a lor temperatura de foncionament. Calculada a partir de la resisténcia a la connexion de la fuèlha de caracteristicas qu\'avètz picada, escalada per çò que la resisténcia aumenta amb la calor. Es un modèl fix — se actualiza pas quand los transistors envielhissan.</string>
+    <string name="info_m3_interp">Perque R_ds(on)_25°C es una constanta fixa dins lo modèl, R_mosfet_hot seguís pas dirèctament l\'envielhiment dels MOSFETs. Çò que captura es la variacion termica a l\'entorn d\'aquela basa fixa.\n\nLa degradacion reala dels MOSFETs (resisténcia d\'estat conductor aumentada per usura de l\'oxid, fatiga dels fils de ligam, etc.) apareisserà dins R_eq_median que monta amb lo temps — pas dins R_mosfet_hot sol.\n\nLa signatura diagnostica d\'una pana de MOSFET es : R_eq_median en tendància ascendenta + temp_board_max en augmentacion a de condicions de poissança comparablas + SAG que demòra relativament estable (celulas encara sanas). Se SAG e R_batt montan tanben, la degradacion es mai espandida.</string>
+    <string name="info_m4_name">sag_95p / sag_max (V)</string>
+    <string name="info_m4_desc">Çò que la tension càmbia jos carga fòrta. Coma quichar una botelha d\'aiga dura : un blòt que vièlha a de trabalhar mai per far passar lo meteis corrent, e la tension s\'esfondra mai. Mesurat coma l\'escart entre la tension de repaus e la tension actuala pendent los moments de demanda nauta.</string>
+    <string name="info_m4_interp">Un sag naut redusís l\'escart entre la tension actuala e lo sòl de copadura del micrologicial. Fòrça periculós a batariá flaca o amb un temps freg — lo micrologicial pòt copar lo corrent de manièra inespèrada pendent una acceleracion fòrta.</string>
+    <string name="info_m5_name">v_min_strong (V)</string>
+    <string name="info_m5_desc">La tension mai bassa que lo blòt a atenguda pendent un moment de carga fòrta. Mai s\'apropa de vòstre sòl de copadura de micrologicial, mens de marge avètz abans una copadura de corrent subte.</string>
+    <string name="info_m5_interp">En diminucion amb lo temps = marge de seguretat que se resèrra. Una valor que passa jol sòl de copadura de vòstre micrologicial significa que una copadura de corrent subte es possibla pendent una acceleracion fòrta.</string>
+    <string name="info_m6_name">temp_board_max (°C)</string>
+    <string name="info_m6_desc">La mai nauta temperatura que la placa del controller a atenguda pendent un trajecte. Utilizada coma quita-vertat de la temperatura dins los transistors de poissança, que foncionan mai cauds que la superfícia de la placa mas pòdon pas èsser mesurats dirèctament dempuèi los registres.</string>
+    <string name="info_m6_interp">Una tendància ascendenta a una intensitat de conducha similara significa que la calor se acumula mai lèu qu\'abans — un signe d\'una conductibilitat termica degradada (èsta termica secada, transistors que envielhissan). De temperaturas nautas sostengudas acceleran la pana.</string>
+    <string name="info_m7_name">i_95p / i_max (A)</string>
+    <string name="info_m7_desc">Çò que lo blòt es botat electricament. Un corrent naut = una contrarietat nauta tant per las celulas coma pels transistors de poissança.</string>
+    <string name="info_m7_interp">D\'alarmas sus aquestas metricas indican de sessions de conducha d\'excepcionalament agressivas (acceleracion nauta, terren fòrt). De corrents nauts acceleran tant la degradacion de la batariá coma dels MOSFETs.</string>
+    <string name="info_footer">EUC SoH es un logicial de recèrca a font dobèrta. Los resultats son indicatius sonque. Priorizatz totjorn la seguretat e consultatz un tecnician qualificat per las decisions d\'entretenença.</string>
+    <string name="info_m8_name">I_phase2_Int (A²·s/km)</string>
+    <string name="info_m8_desc">Una mesura de la carga termica totala mesa a travèrs l\'estage de poissança per trajecte. Doblar lo corrent quadruplica la calor (efèch corrent²) — doncas una session corta e agressiva pòt portar mai de pes termic qu\'una longa e calma. Normalizada per quilomètre per una comparason justa entre trajectes.</string>
+    <string name="info_m8_interp">Cada punt es un trajecte. Un bòt significa que la session èra electricament intensa. La linha pontuada (axe drech) acumula la dosa termica totala del trajecte 1 a uèi — utilizatz-la per avalorar l\'istòria globala de contrarietat de vòstra roda.\n\nDisponible sonque quand vòstra aplicacion de registres enregistra lo corrent de fasa (EUC World o WheelLog amb aquela colomna activada).</string>
+    <string name="info_s5_title">Lectura de las graficas : exemples</string>
+    <string name="info_graph_ok_title">Perfil normal — roda establa</string>
+    <string name="info_graph_ok_desc">R_eq_median flutua a l\'entorn d\'una basa plana sus de milièrs de quilomètres. Los punts demòran dins la banda vèrda-taronja sens tendància ascendenta. Es aquò que sembla un blòt san e estable.</string>
+    <string name="info_graph_ko_title">Perfil anormal — deriva clara</string>
+    <string name="info_graph_ko_desc">R_eq_median monta regularament de ~0,12 Ω a mai de 0,40 Ω sus 27 000 km, travèrsa la banda d\'avís e eventualament lo sòl de Dangièr. Las darrièras sessions fan de bòts fòrts. Es una degradacion accelerada — la velocitat de pujada impòrta tan coma la valor absoluda.</string>
+    <string name="info_graph_legend_green">Linha vèrda : banda −1σ (jol mejana)</string>
+    <string name="info_graph_legend_orange">Linha taronja : sòl +1σ (avís lèu)</string>
+    <string name="info_graph_legend_red">Linha pontuada roja : sòl de Dangièr (µ + 2σ o absolut)</string>
+    <string name="darknessbot_toggle_label">Inclure los fichièrs DarknessBot (.dbb)</string>
+    <string name="darknessbot_warning_title">Donadas DarknessBot — precision limitada</string>
+    <string name="darknessbot_warning_body">DarknessBot destria pas lo corrent de fasa del corrent de batariá. Se vòstra roda expausa lo corrent de fasa (Gotway/Begode en particular), los calculs R_eq e R_batt seran fisicament incorrèctes.\n\nActivatz sonque per l\'exploracion — utilizatz pas per diagnosticar l\'estat de santat real de la batariá.</string>
+    <string name="darknessbot_warning_confirm">Activar totun</string>
+    <string name="darknessbot_warning_cancel">Anullar</string>
+    <string name="import_archive_button">Importar una archiva</string>
+    <string name="import_confirm_title">Importar una archiva</string>
+    <string name="import_confirm_file">Fichièr : %1$s</string>
+    <string name="import_confirm_wheel_mac">MAC de la roda : %1$s</string>
+    <string name="import_confirm_file_count">Fichièrs dins l\'archiva : %1$d</string>
+    <string name="import_confirm_no_manifest">Aquesta archiva conten pas un manifest valid. Es pas estada creada per EUC SoH.</string>
+    <string name="import_confirm_warning">Importatz sonque las archivas creadas per EUC SoH (format de nom de fichièr : WheelName_SoH_YYYYMMDD_HHMMSS.zip). L\'integritat de l\'archiva serà verificada abans l\'extraccion.</string>
+    <string name="import_confirm_extract">Traire</string>
+    <string name="import_reading_manifest">Lectura de l\'archiva…</string>
+    <string name="import_success_title">Importacion réussida</string>
+    <string name="import_success_body">Ròda importada : %1$s</string>
+    <string name="import_error_title">Importacion fallida</string>
+    <string name="import_error_manifest_missing">Aquesta archiva conten pas de manifest. Es pas estada creada per EUC SoH o l\'archiva es corrompuda.</string>
+    <string name="import_error_hmac_invalid">La signatura de l\'archiva es invalida. L\'archiva pòt èsser estada modificada fòra d\'EUC SoH.</string>
+    <string name="import_error_file_corrupted">Un o mai fichièrs dins l\'archiva son corromputs. La suma de contraròtle SHA-256 correspond pas.</string>
+    <string name="import_error_unsupported_version">Aquesta archiva es estada escrita per una version mai recenta de l\'aplicacion. Actualizatz EUC SoH per la dobrir.</string>
+    <string name="import_error_unexpected_entry">L\'archiva conten un fichièr que son manifest declàra pas. Pòt èsser estada falsificada.</string>
+    <string name="info_s6_req_title">R_eq — quita-vertat de carga equivalenta</string>
+    <string name="info_req_proxy_note">R_eq es pas una resisténcia que poiriatz mesurar amb un multimètre. Es deducha de la mesura ont la tension del blòt càmbia pendent que la roda tira lo corrent, doncas amassa las celulas, los transistors de poissança, lo cablejat e los connectors dins un nombre unic — e se mòu tanben amb la temperatura, l\'estat de carga e la fòrça amb que avètz conduit. L\'article sus que aquesta aplicacion se basa l\'apèla lo Equivalent Load Proxy (ELP) per exactament aquesta rason. Tractatz-lo coma un índex que seguissètz contra vòstra pròpia istòria, pas coma una resisténcia absoluda en òms.</string>
+    <string name="info_s6_req_body">Lei d\'Òm : caduda de tension = corrent × resisténcia. Quand la roda tira lo corrent, la tension del blòt càmbia jol que seriá a repaus. Mai la caduda es granda per lo meteis corrent, mai la resisténcia es nauta.\n\nPer cada trajecte, l\'aplic causís los escantilhons a una velocitat &gt; 20 km/h amb un corrent significatiu :\n\nR_eq = (V_idle − V_mesurada) / |I_batariá|\n\nV_idle es la tension de repaus locala (reconstrucha a partir de moments brèus de corrent feble pendent lo trajecte). R_eq_median es la mediana de totes los valors per escantillon del trajecte.</string>
+    <string name="info_s6_vidle_title">V_idle — tension locala a vacu</string>
+    <string name="info_s6_vidle_body">La tension de repaus d\'una batariá càmbia a mesura que se descàrrega (efèch d\'estat de carga). Utilizar una tension unica de la debuta d\'un trajecte introduiriá d\'errors sus de sessions longas.\n\nL\'aplicacion tròba de moments brèus ont lo corrent es pròche de zèro (|I| &lt; 3 A pendent almens 5 s, sens variacion de tension sobte) e interpòla una corba lisa a travèrs d\'els. Aquò balha una tension de repaus locala per cada moment del trajecte, en seguissent l\'escantillon naturalament sens una mesura SoC explicita.</string>
+    <string name="info_s6_mosfet_title">R_mosfet e R_batt — devesir la resisténcia</string>
+    <string name="info_s6_mosfet_body">R_eq_median es totjorn calculat. Es puèi normalizat a 25°C via Arrhenius per balhar reqMedian25C — es lo quita-vertat de carga equivalenta corregit de la temperatura del circuit complet (celulas + MOSFETs + cablejat).\n\nR_batt (la resisténcia de la batariá isolada de la rèsta) es calculada sonque quand los paramètres MOSFET son configurats :\nR_mosfet(T) = R_ds(on)_25°C × (1 + α × (T − 25)) + R_cablejat\nR_batt = max(0, R_eq_median − R_mosfet(T_placa))\nR_batt_median_25C = correccion Arrhenius de R_batt\n\nSens configuracion MOSFET, R_batt e R_batt_median_25C son pas mostrats. Lo còdi supausa pas R_eq ≈ R_batt — ensaja simplament pas la devesença.</string>
+    <string name="info_s6_arrhenius_title">Correccion de la temperatura a 25°C</string>
+    <string name="info_s6_arrhenius_body">Una batariá freg aficha una resisténcia intèrna mai nauta qu\'una cauda — endacòm que siá en perfècha santat. Per rendre los trajectes comparables entre las sasons, R_batt es corregit a una temperatura de referéncia de 25°C.\n\nLa correccion utiliza l\'equacion d\'Arrhenius (un modèl de quimia estandard per saber cossí los ritmes — e la resisténcia — càmbian amb la temperatura) :\n\nR_25°C = R_mesurada / exp((Ea/R_gas) × (1/T_mes − 1/298,15))\n\nEa (energia d\'activacion) es per defaut de 20 kJ/mol, tipic per Li-ion. Se vòstres registres cobrís almens 5°C de variacion de temperatura, l\'aplicacion pòt calibrar Ea automaticament a partir de vòstra pròpia istòria de conducha.</string>
+    <string name="info_s6_i2int_title">I_phase2_Int — dosa termica</string>
+    <string name="info_s6_i2int_body">Aquesta metrica integra lo quatrat del corrent de fasa sus la durada del trajecte :\n\nI²_int = (∫ I_fasa² dt) / T_trajecte\n\nL\'integràla es calculada amb la règola del trapeçi en utilizant los estampilhatges reals quand son disponibles, o un recors de 0,1 s. Quadrar lo corrent lo rend proporcional a l\'escalfament Joule — doblar lo corrent quadruplica la calor. Normalizar per la durada del trajecte fa que un trajecte long e calm e un trajecte cort e agressiu son comparables per trajecte.\n\nLa grafica aficha tant la dosa per trajecte (axe esquèr) coma una suma cumulativa del trajecte 1 a N (axe drech, linha grisa pontuada).\n\nI_phase2_Int es disponible sonque quand vòastre registrador enregistra lo corrent de fasa (EUC World o WheelLog amb aquela colomna activada).</string>
+    <string name="info_expand_label">Detalhs tecnicos</string>
+    <string name="info_collapse_label">Amagar los detalhs</string>
+    <string name="info_s3_tech">R_pack_nominal = S × r_cell / P\n\nS = nombre de celulas en sèria (deduch de la tension maximala del blòt)\nP = nombre de cadenas de celulas en parallèl (configurable, per defaut 1)\nr_cell = resisténcia intèrna DC tipica per una celula nòva de la quimia detectada\n\nLa valor P pòt èsser definida dins la bóstia de configuracion MOSFET. Afecta pas lo calcul de la resisténcia — sonque lo multiplicador del sòl d\'alarma R_nominal.</string>
+    <string name="info_m3_tech">R_mosfet_hot = R_ds(on)_25°C × (1 + α × (T_placa − 25)) + R_cablejat\n\nR_ds(on)_25°C = resisténcia d\'estat conductor de la fuèlha de caracteristicas MOSFET (picada dins los paramètres)\nα = coeficient termic linear (per defaut 0,007 /°C per MOSFETs Si)\nR_cablejat = estimacion de la resisténcia del cablejat (configurable)\n\nPerque R_ds(on)_25°C es una constanta fixa, R_mosfet_hot seguís pas l\'envielhiment dels transistors. La degradacion reala apareis coma R_eq_median que monta pendent que R_mosfet_hot demòra flat.</string>
+    <string name="info_s6_mosfet_tech">R_eq_median es totjorn calculat. Es normalizat a 25°C via Arrhenius per balhar R_eq_median_25C.\n\nQuand los paramètres MOSFET son configurats :\n  R_mosfet(T) = R_ds(on)_25°C × (1 + α × (T − 25)) + R_cablejat\n  R_batt = max(0, R_eq_median − R_mosfet(T_placa))\n  R_batt_median_25C = correccion Arrhenius de R_batt\n\nSens configuracion MOSFET, R_batt e R_batt_median_25C son pas calculats — lo còdi supausa pas R_eq ≈ R_batt.</string>
+    <string name="info_s6_i2int_tech">I²_int = (∫ I_fasa² dt) / T_trajecte\n\nL\'integràla es calculada amb la règola del trapeçi en utilizant los estampilhatges reals quand son disponibles, o un recors de 0,1 s. Quadrar lo corrent rend la metrica proporcionala a l\'escalfament Joule (P = R·I²). Normalizar per la durada del trajecte rend los trajectes longs e calmes e los corts e agressius comparables per trajecte.\n\nLa grafica mòstra tant la dosa per trajecte (axe esquèr) coma una suma cumulativa del trajecte 1 a N (axe drech, linha grisa pontuada).</string>
+    <string name="import_warn_title">Importar una archiva EUC SoH</string>
+    <string name="import_warn_body">Sonque las archivas exportadas per EUC SoH pòdon èsser importadas. L\'archiva serà verificada abans l\'extraccion — quina archiva que falhe la verificacion serà refusada.</string>
+    <string name="import_warn_filename_example">WheelName_SoH_YYYYMMDD_HHMMSS.zip</string>
+    <string name="import_warn_continue">Causir una archiva</string>
+    <string name="import_extracting_title">Extraccion de l\'archiva…</string>
+    <string name="onboarding_next">Seguent</string>
+    <string name="onboarding_prev">Precedent</string>
+    <string name="onboarding_finish">Acabar</string>
+    <string name="onboarding_skip">Passar</string>
+    <string name="onboarding_welcome_title">Benvenguda dins EUC SoH Analyzer</string>
+    <string name="onboarding_welcome_body">Aquesta aplicacion analiza vòstres registres de conducha EUC per seguís la santat de la batariá e de l\'electronica de poissança amb lo temps.\nFem un torn rapid de las foncionalitats principalas.</string>
+    <string name="onboarding_scan_title">Numerizar vòstres registres</string>
+    <string name="onboarding_scan_body">Tocatz Actualizar per cercar de fichièrs de registre WheelLog, EUC World e DarknessBot sus vòstre aparelh.\nLas rodas detectadas apareisseràn dins la lista çaijós.</string>
+    <string name="onboarding_info_title">Legir la seccion d\'informacion</string>
+    <string name="onboarding_info_body">Legissètz la seccion d\'informacion per comprene cossí fonciona l\'aplicacion, e çò que calcula en detalh.</string>
+    <string name="onboarding_darknessbot_title">Bascule DarknessBot</string>
+    <string name="onboarding_darknessbot_body">Activatz aqueste interruptor per inclure los fichièrs DarknessBot (.dbb) dins l\'analisi.\nNota : las donadas DarknessBot an una precision limitada per cèrtas marcas de rodas.</string>
+    <string name="onboarding_import_title">Importar una archiva EUC SoH</string>
+    <string name="onboarding_import_body">Causissètz una archiva EUC SoH per importar de donadas dins vòstre telefòn e inclure l\'istòria de la roda dins l\'analisi</string>
+    <string name="onboarding_analyze_title">Analizar una roda</string>
+    <string name="onboarding_analyze_body">Causissètz una roda de la lista, puèi tocatz lo boton Analizar per començar l\'analisi SoH. Los resultats apareisseràn un còp lo tractament acabat.</string>
+    <string name="onboarding_export_title">Exportar vòstres resultats</string>
+    <string name="onboarding_export_body">Aprèp l\'analisi, podètz exportar los resultats en PDF, CSV o una archiva ZIP completa dempuèi l\'ecran de resultats.</string>
+    <string name="onboarding_results_welcome_title">Vueca d\'ensemble dels resultats</string>
+    <string name="onboarding_results_welcome_body">Aqueste ecran aficha las metricas SoH per la roda seleccionada.\nPodètz veire las donadas detalhadas, las graficas e exportar de rapòrtes.</string>
+    <string name="onboarding_results_files_title">Detalhs dels fichièrs</string>
+    <string name="onboarding_results_files_body">Tocatz lo boton de fichièrs per veire los fichièrs de registre utilizats / refusats per l\'analisi.</string>
+    <string name="onboarding_results_charts_title">Graficas</string>
+    <string name="onboarding_results_charts_body">Tocatz lo boton Graficas per veire las graficas Gaussianas, Tendància, CUSUM e Inflexion per las metricas de vòstra roda.</string>
+    <string name="onboarding_results_export_pdf_title">Exportar PDF</string>
+    <string name="onboarding_results_export_pdf_body">Tocatz l\'icòna PDF per exportar un PDF que conten los resultats de l\'analisi en detalh, incluent las donadas e totas las imatges de graficas.</string>
+    <string name="onboarding_results_export_csv_title">Exportar CSV</string>
+    <string name="onboarding_results_export_csv_body">Tocatz l\'icòna CSV per exportar un CSV amb lo resumit de l\'analisi.</string>
+    <string name="onboarding_results_export_archive_title">Exportar l\'archiva</string>
+    <string name="onboarding_results_export_archive_body">Tocatz l\'icòna d\'archiva per exportar un ZIP que conten lo rapòrt PDF, las donadas CSV e totas las imatges de graficas.</string>
+    <string name="onboarding_results_export_share_title">Partejar los resultats</string>
+    <string name="onboarding_results_export_share_body">Un còp qu\'avètz generat un fichièr (csv, pdf o zip), lo podètz partejar amb lo boton de partejatge. Lo boton de partejatge parteja sonque lo darrièr fichièr generat</string>
+    <string name="onboarding_help_cd">Mostrar la guida d\'inicializacion</string>
+    <string name="info_s3_example_title">Exemple</string>
+    <string name="info_s3_example">Una roda de 100V a tipicament de celulas 24S. Amb r_cell = 80 mΩ (21700 nòva) e P = 1 : R_nominal = 24 × 0,080 / 1 = 1,92 Ω. Un R_eq_median mesurat de 3,5 Ω seriá ~1,8× lo nominal, en declenchant l\'alarma absoluda.</string>
+    <string name="info_s3_note">La valor P pòt èsser definida dins la bóstia de configuracion MOSFET (camp \"N celulas en parallèl\"). Afecta pas lo calcul de la resisténcia — sonque lo sòl d\'alarma R_nominal.</string>
+    <string name="info_s4_title">Metricas clau e cossí las legir</string>
+    <string name="unknown_wheel">roda desconeguda</string>
+    <string name="info_s6_title">Cossí las metricas son calculadas</string>
+    <string name="files_open_with">Dobrir amb…</string>
 </resources>

@@ -113,4 +113,152 @@
     <string name="mosfet_current_nparallel">並列: %1$dP</string>
     <string name="analyzing_phase">解析中</string>
     <string name="calibrating_phase">キャリブレーション中</string>
+
+    <!-- Translations of the info screen, onboarding and import texts -->
+    <string name="analyze_button_mock">分析</string>
+    <string name="info_title">EUC SoH について</string>
+    <string name="offline_claim">プライバシー第一</string>
+    <string name="offline_claim_exlain">EUC SoH は EUC ログのローカル解析による統計の計算に特化しています。すべての処理はデバイス上で行われ、デバイス内に留まります。</string>
+    <string name="offline_claim_text" formatted="false">EUC SoH は 100% オフラインで動作</string>
+    <string name="offline_claim_b1">データ収集なし</string>
+    <string name="offline_claim_b2">ネットワーク通信なし</string>
+    <string name="offline_claim_b3">クローズドソースのソフトウェアなし </string>
+    <string name="offline_claim_b4">サードパーティなし</string>
+    <string name="info_s1_title">このツールがすること — しないこと</string>
+    <string name="info_s1_does">EUC SoH は WheelLog や EUC World が生成した CSV ログを読み込み、バッテリーパックが数千キロにわたってどのように振る舞うかを追跡します。主な問いは、パックが電流を通しにくくなってきているか、ということです。古い単三電池がまだ 1.5 V と表示されても明るい LED を点けられないのと同じように、老化した EUC バッテリーパックは電流をきれいに出力する能力を失っていきます — 負荷時の電圧降下が大きくなり、発熱が増えます。EUC SoH はこのドリフトをライドごとに測定し、意味のある閾値を超えたときに警告します。</string>
+    <string name="info_s1_does_not_title">次のことは行いません：</string>
+    <string name="info_s1_limit1">正確な残余寿命を予測はしません。</string>
+    <string name="info_s1_limit2">実測による検査（オシロスコープ、管理された充放電サイクル、BMS — バッテリー管理システム — の診断ツール）に取って代わるものではありません。</string>
+    <string name="info_s1_limit3">あなたのホイールを他のライダーのホイールと比較はしません — すべてのホイールがそれぞれの基準です。</string>
+    <string name="info_s1_limit4">指標は相対的なものであり絶対的なものではありません。高い R_eq はバッテリーそれ自体が悪いことを意味するのではなく、自分自身の過去のベースラインから乖離したことを意味するにすぎません。また R_eq は代理値であって実測抵抗ではありません。負荷時にパック電圧がどれだけ低下するかから推定されるため、テスターで確認できるオーム値ではなく、パワー回路全体を電流がいかに流しにくくなっているかを示す指数として読んでください。</string>
+    <string name="info_s2_title">結果に基づく対応</string>
+    <string name="info_s2_intro">アラームはそれぞれの新しいライドを、同じホイールの履歴と比較します。アプリは過去のすべてのライドから平均値と典型的なばらつきを計算し、直近の値がそのベースラインからどれほど離れているかを示します：</string>
+    <string name="info_s2_alarm_danger_label">危険 — 明らかに異常</string>
+    <string name="info_s2_alarm_danger_desc">値はこのホイールの正常範囲からはるかに外れています。攻撃的な走行（急加速、バッテリー残量が少ない状態での走行）を控え、コネクタを確認し、長距離の走行の前に専門点検を検討してください。</string>
+    <string name="info_s2_alarm_orange_label">警告 — 初期のドリフト</string>
+    <string name="info_s2_alarm_orange_desc">値がベースラインから離れつつあります。緊急ではありませんが注視する価値があります。より頻繁に確認してください。</string>
+    <string name="info_s2_alarm_green_label">正常 — 想定範囲内</string>
+    <string name="info_s2_alarm_green_desc">このホイールの履歴における想定範囲内の指標です。</string>
+    <string name="info_s2_action">R_eq または R_batt で危険アラームが鳴った場合：ほぼ空のバッテリーでの走行を避け、継続的な負荷の大きい走行（急な坂、重い荷重）を避けてください。トレンドと CUSUM のグラフ（緩やかなドリフトが有意になった時点を見つける統計アルゴリズム）を使って、劣化が始まった時期を特定してください。</string>
+    <string name="info_s3_title">アプリは「正常」な抵抗がどんなものかどうやって知っているのか</string>
+    <string name="info_s3_intro">測定した抵抗が警報対象かどうかを判断するため、アプリは基準を必要とします。同じタイプの健全な新品パックなら何を測定するでしょうか。アプリはログに見られた最大電圧からこれを自動で見積もります — セルモデルを手入力する必要はありません。パック電圧が高いことは直列セル数が多いことを意味し、それは総抵抗が高いことを意味します。\n\nアプリはその最大電圧から直列セル数を導き、その化学方式（18650 または 21700 フォーマット）の新品セルの典型的な内部抵抗を公開データシートから引き当てます。</string>
+    <string name="info_s3_formula">R_pack_nominal = S × r_cell / P\n\nここで S = 直列セル数、P = 並列本数（設定可能、既定は 1）</string>
+    <string name="info_s3_detail">この基準値は絶対的な安全網として機能します。あなたのホイールが常に高い値を測定していた場合（つまり統計的なベースライン自体が既にずれている場合）でも、R_eq が新品パックの期待値の設定可能な倍数（既定は 1.8×）を超えるとアラームが鳴ります。これにより、記録を開始した時点で既に劣化していたホイールを捉えます。</string>
+    <string name="info_s3_example_title">例</string>
+    <string name="info_s3_example">100V のホイールは通常 24S のセルを持ちます。r_cell = 80 mΩ（新品の 21700）、P = 1 の場合、R_nominal = 24 × 0.080 / 1 = 1.92 Ω です。測定された R_eq_median が 3.5 Ω なら公称値の約 1.8 倍となり、絶対アラームが発動します。</string>
+    <string name="info_s3_note">P の値は MOSFET 設定ダイアログ（「N 並列セル」フィールド）で設定します。これは抵抗の計算には影響せず、R_nominal アラームの閾値にのみ影響します。</string>
+    <string name="info_s4_title">主要な指標とその読み方</string>
+    <string name="info_m1_name">R_eq_median (mΩ)</string>
+    <string name="info_m1_desc">健康状態を示す主数値 — テスターで測定できる抵抗ではなく代理指数です。ライド中にパワー回路全体が電流の流れをどれだけ妨げているかを追跡します — 管内の摩擦のようなものです。高いほど = 抵抗が大きい = 負荷時に失われる電圧が多い = 安全余裕が小さい。\n\nライド中の高速・高負荷の全サンプルの中央値として計算されます。</string>
+    <string name="info_m1_interp">R_eq_median は主要なアラームの引き金です。原因がセルでもパワー トランジスタ（MOSFET）でも配線でも、劣化を捉えますが、何が故障しているかまでは分かりません。\n\nドリフトの原因を切り分けるには：SAG と R_batt の上昇はセルを示し、SAG が安定したまま temp_board_max が上昇する場合は MOSFET を示します。他の指標は R_eq_median が要約している内容を説明するものです。</string>
+    <string name="info_m2_name">R_batt_median_25C (mΩ)</string>
+    <string name="info_m2_desc">セルのみの抵抗 — パワートランジスタ（MOSFET）と配線の寄与を差し引いたもの。冬と夏のライドを比較できるように 25°C に温度補正しています。\n\n設定で MOSFET パラメータを入力した場合のみ利用できます。それ以外の場合は R_eq_median_25C が表示されます — こちらは回路全体を含みます。</string>
+    <string name="info_m2_interp">数百ライドにわたる緩やかな増加 = 正常なセルの老化。急なジャンプ = セルの故障、不良コネクタ、BMS（バッテリー管理システム）の故障の可能性。R_eq が上昇しているのに平坦 = セルは正常で、MOSFET か配線を疑ってください。</string>
+    <string name="info_m3_name">R_mosfet_hot (mΩ)</string>
+    <string name="info_m3_desc">動作温度におけるパワートランジスタ（MOSFET）の推定抵抗。入力したデータシートのオン抵抗を、発熱によって抵抗がどれだけ増加するかでスケーリングして計算します。これは固定モデルであり、トランジスタが老化しても更新されません。</string>
+    <string name="info_m3_interp">R_ds(on)_25°C はモデル内で固定定数であるため、R_mosfet_hot は MOSFET の老化を直接追跡しません。これが捉えるのは、その固定ベースラインのまわりの熱変動です。\n\n実際の MOSFET 劣化（酸化膜の摩耗やボンディングの疲労などによるオン抵抗の増大）は、R_mosfet_hot 単体ではなく、R_eq_median の経時的な上昇として現れます。\n\nMOSFET 故障の診断サインは、R_eq_median の上昇 + 同等な電力条件における temp_board_max の上昇 + SAG は比較的安定に保たれる（セルはまだ健全）です。SAG と R_batt も上昇する場合は、劣化はより広範です。</string>
+    <string name="info_m4_name">sag_95p / sag_max (V)</string>
+    <string name="info_m4_desc">強い負荷時に電圧がどれだけ低下するか。硬い水のボトルを握りつぶすようなものです。老化したパックは同じ電流を流すためにより強く働かなければならず、電圧はより大きく崩れます。アイドル時の電圧と、要求が高い瞬間の実測電圧の差として測定されます。</string>
+    <string name="info_m4_interp">大きな sag は実測電圧とファームウェアのカットオフ閾値の間の余裕を縮めます。バッテリー残量が少ないときや寒冷時特に危険で、急加速中にファームウェアが予期せず電源を断ち切る可能性があります。</string>
+    <string name="info_m5_name">v_min_strong (V)</string>
+    <string name="info_m5_desc">強い負荷の瞬間にパックが到達した最低電圧。この値がファームウェアのカットオフ電圧に近づくほど、急な電源断に至るまでの余裕は小さくなります。</string>
+    <string name="info_m5_interp">経時的に低下 = 安全余裕が失われつつある。値がファームウェアのカットオフ閾値を下回ると、急加速中に突然電源が断たれる可能性があります。</string>
+    <string name="info_m6_name">temp_board_max (°C)</string>
+    <string name="info_m6_desc">ライド中にコントローラ基板が到達した最高温度。パワートランジスタ内部の温度の代理として使われます。トランジスタは基板表面より高温で動作しますが、ログから直接測定することはできません。</string>
+    <string name="info_m6_interp">同程度の走行強度で上昇傾向が見られる場合、熱が以前より速く蓄積していることを意味します — 熱伝導の劣化（サーマルペーストの乾燥、トランジスタの老化）の兆候です。高い温度が持続すると故障は早まります。</string>
+    <string name="info_m7_name">i_95p / i_max (A)</string>
+    <string name="info_m7_desc">電気的にパックがどれだけ強く追い込まれているか。大電流 = セルにもパワートランジスタにも大きなストレスがかかります。</string>
+    <string name="info_m7_interp">これらの指標のアラームは、通常より攻撃的な走行セッション（大きな加速、急な地形）を示します。大電流はバッテリーと MOSFET の両方の劣化を早めます。</string>
+    <string name="info_footer">EUC SoH はオープンソースの研究用ソフトウェアです。結果は参考値にすぎません。常に安全を最優先し、保守に関する判断は資格のある技術者に相談してください。</string>
+    <string name="info_m8_name">I_phase2_Int (A²·s/km)</string>
+    <string name="info_m8_desc">ライドごとにパワーステージを流れた総熱負荷の指標です。電流を 2 倍にすると熱は 4 倍になります（電流² の効果）— そのため短い攻撃的なセッションは、長く穏やかなセッションより熱的な負荷が大きくなることがあります。ライド間で公平に比較できるようキロメートル単位で正規化しています。</string>
+    <string name="info_m8_interp">各点は 1 ライドを表します。スパイクは、そのセッションが電気的に過酷だったことを意味します。破線（右軸）はライド 1 から今日までの累計熱線量を積み上げたもので — ホイール全体のストレス履歴を評価するのに使ってください。\n\nログアプリが位相電流を記録している場合のみ利用できます（EUC World、または該当列を有効にした WheelLog）。</string>
+    <string name="info_s5_title">グラフの読み方：例</string>
+    <string name="info_graph_ok_title">正常なプロファイル — 安定したホイール</string>
+    <string name="info_graph_ok_desc">R_eq_median は数千キロにわたって平坦なベースラインのまわりで変動します。点が緑と橙の帯の中に留まり、上昇傾向はありません。これが健全で安定したパックの姿です。</string>
+    <string name="info_graph_ko_title">異常なプロファイル — 明確なドリフト</string>
+    <string name="info_graph_ko_desc">R_eq_median が約 0.12 Ω から 27,000 km で 0.40 Ω を超えるまで着実に上昇し、警告帯を越え、最終的に危険閾値を越えます。直近のセッションは急激に跳ね上がっています。これは加速している劣化で — 上昇の割合は絶対値と同じくらい重要です。</string>
+    <string name="info_graph_legend_green">緑の線：−1σ 帯（平均未満）</string>
+    <string name="info_graph_legend_orange">橙の線：+1σ 閾値（早期警告）</string>
+    <string name="info_graph_legend_red">赤の破線：危険閾値（µ + 2σ または絶対値）</string>
+    <string name="files_open_with">開く…</string>
+    <string name="darknessbot_toggle_label">DarknessBot ファイル（.dbb）を含める</string>
+    <string name="darknessbot_warning_title">DarknessBot データ — 精度が限定的</string>
+    <string name="darknessbot_warning_body">DarknessBot は位相電流とバッテリー電流を区別しません。あなたのホイールが位相電流を公開している場合（特に Gotway/Begode）、R_eq と R_batt の計算は物理的に誤ったものになります。\n\n探索目的でのみ有効にしてください — バッテリーの実際の健康状態の診断には使わないでください。</string>
+    <string name="darknessbot_warning_confirm">それでも有効にする</string>
+    <string name="darknessbot_warning_cancel">キャンセル</string>
+    <string name="import_archive_button">アーカイブを読み込む</string>
+    <string name="import_confirm_title">アーカイブを読み込む</string>
+    <string name="import_confirm_file">ファイル：%1$s</string>
+    <string name="import_confirm_wheel_mac">ホイール MAC：%1$s</string>
+    <string name="import_confirm_file_count">アーカイブ内のファイル数：%1$d</string>
+    <string name="import_confirm_no_manifest">このアーカイブには有効なマニフェストが含まれていません。EUC SoH で作成されたものではありません。</string>
+    <string name="import_confirm_warning">EUC SoH が作成したアーカイブのみを読み込んでください（ファイル名形式：WheelName_SoH_YYYYMMDD_HHMMSS.zip）。展開前にアーカイブの完全性を検証します。</string>
+    <string name="import_confirm_extract">展開</string>
+    <string name="import_reading_manifest">アーカイブを読み込んでいます…</string>
+    <string name="import_success_title">読み込み成功</string>
+    <string name="import_success_body">読み込んだホイール：%1$s</string>
+    <string name="import_error_title">読み込み失敗</string>
+    <string name="import_error_manifest_missing">このアーカイブにはマニフェストが含まれていません。EUC SoH で作成されたものではありませんか、アーカイブが破損しています。</string>
+    <string name="import_error_hmac_invalid">アーカイブの署名が無効です。EUC SoH の外でアーカイブが変更された可能性があります。</string>
+    <string name="import_error_file_corrupted">アーカイブ内の 1 つ以上のファイルが破損しています。SHA-256 チェックサムが一致しません。</string>
+    <string name="info_s6_title">指標の計算方法</string>
+    <string name="info_s6_req_title">R_eq — 等価負荷の代理値</string>
+    <string name="info_req_proxy_note">R_eq はテスターで測定できるような抵抗ではありません。ホイールが電流を吸い込んでいる間にパック電圧がどれだけ低下するかから推定されるため、セル・パワートランジスタ・配線・コネクタを単一の数値にまとめ込みます — そして温度、充電状態、走りの激しさに応じて変動もします。このアプリの根拠となった論文がまさにこの理由から Equivalent Load Proxy (ELP) と呼んでいるものです。オーム単位の絶対抵抗としてではなく、自分自身の履歴に対して追跡する指数として扱ってください。</string>
+    <string name="info_s6_req_body">オームの法則：電圧降下 = 電流 × 抵抗。ホイールが電流を吸い込むと、パック電圧はアイドル時よりも低下します。同じ電流で低下が大きいほど抵抗は高くなります。\n\nアプリは各ライドについて、速度が &gt; 20 km/h かつ意味のある電流流があるサンプルを選びます：\n\nR_eq = (V_idle − V_measured) / |I_battery|\n\nV_idle は局所的なアイドル電圧です（ライド中の短い低電流の瞬間から再構成）。R_eq_median はライド中の全サンプル値の中央値です。</string>
+    <string name="info_s6_vidle_title">V_idle — 局所的な無負荷電圧</string>
+    <string name="info_s6_vidle_body">バッテリーのアイドル電圧は放電に伴って変化します（充電状態の影響）。ライド開始時の単一の電圧を使うと、長いセッションで誤差が生じます。\n\nアプリは電流がゼロに近い短い瞬間（|I| &lt; 3 A が少なくとも 5 s、急な電圧変動なし）を見つけ、それらを結ぶ滑らかな曲線を補間します。これによりライドのあらゆる瞬間に対する局所的なアイドル電圧が得られ、明示的な SoC 測定なしに SoC を自然に追跡できます。</string>
+    <string name="info_s6_mosfet_title">R_mosfet と R_batt — 抵抗の分離</string>
+    <string name="info_s6_mosfet_body">R_eq_median は常に計算されます。その後 Arrhenius により 25°C に正規化され、reqMedian25C が得られます — これは回路全体（セル + MOSFET + 配線）の等価負荷の温度補正値です。\n\nR_batt（他から切り離したバッテリーの抵抗）は MOSFET パラメータを設定した場合のみ計算されます：\nR_mosfet(T) = R_ds(on)_25°C × (1 + α × (T − 25)) + R_wiring\nR_batt = max(0, R_eq_median − R_mosfet(T_board))\nR_batt_median_25C = R_batt の Arrhenius 補正\n\nMOSFET の設定がない場合、R_batt と R_batt_median_25C は表示されません。コードは R_eq ≈ R_batt と仮定しません — 単に分離を試みないだけです。</string>
+    <string name="info_s6_arrhenius_title">25°C への温度補正</string>
+    <string name="info_s6_arrhenius_body">冷えたバッテリーは温かいバッテリーより内部抵抗が高く測定されます — 完璧な状態であってもです。季節をまたいでライドを比較できるように、R_batt を基準温度 25°C に補正します。\n\n補正は Arrhenius の式（速度 — および抵抗 — が温度とともにどう変わるかを示す標準的な化学モデル）を使います：\n\nR_25°C = R_measured / exp((Ea/R_gas) × (1/T_meas − 1/298.15))\n\nEa（活性化エネルギー）の既定値は 20 kJ/mol で、Li-ion では一般的な値です。ログが少なくとも 5 °C の温度変化を含んでいる場合、アプリはあなたの走行履歴から Ea を自動校正できます。</string>
+    <string name="info_s6_i2int_title">I_phase2_Int — 熱線量</string>
+    <string name="info_s6_i2int_body">この指標は位相電流の二乗をライド時間にわたって積分します：\n\nI²_int = (∫ I_phase² dt) / T_ride\n\n積分は台形則で計算し、実際のタイムスタンプが利用できればそれを使い、なければ 0.1 s の代替ステップを使います。電流を二乗することでジュール熱に比例します — 電流を 2 倍にすると熱は 4 倍になります。ライド時間で正規化することで、長い穏やかなライドと短い攻撃的なライドをライド単位で比較できるようにしています。\n\nグラフはライドごとの線量（左軸）と、ライド 1 から N までの累計（右軸、灰色の破線）の両方を表示します。\n\nI_phase2_Int はロガーが位相電流を保存している場合のみ利用できます（EUC World、または該当列を有効にした WheelLog）。</string>
+    <string name="info_expand_label">技術的な詳細</string>
+    <string name="info_collapse_label">詳細を隠す</string>
+    <string name="info_s3_tech">R_pack_nominal = S × r_cell / P\n\nS = 直列セル数（パックの最大電圧から導出）\nP = セルの並列本数（設定可能、既定は 1）\nr_cell = 特定された化学方式の新品セルの典型的な内部 DC 抵抗\n\nP の値は MOSFET 設定ダイアログで設定します。抵抗の計算には影響せず、R_nominal アラーム閾値の倍数のみに影響します。</string>
+    <string name="info_m3_tech">R_mosfet_hot = R_ds(on)_25°C × (1 + α × (T_board − 25)) + R_wiring\n\nR_ds(on)_25°C = MOSFET データシートのオン抵抗（設定で入力）\nα = 線形温度係数（シリコン MOSFET の既定は 0.007 /°C）\nR_wiring = 配線抵抗の見積もり（設定可能）\n\nR_ds(on)_25°C は定数であるため、R_mosfet_hot はトランジスタの老化を追跡しません。実際の劣化は R_mosfet_hot が平坦なまま R_eq_median が上昇するとして現れます。</string>
+    <string name="info_s6_mosfet_tech">R_eq_median は常に計算されます。Arrhenius により 25°C に正規化され、R_eq_median_25C が得られます。\n\nMOSFET パラメータが設定されている場合：\n  R_mosfet(T) = R_ds(on)_25°C × (1 + α × (T − 25)) + R_wiring\n  R_batt = max(0, R_eq_median − R_mosfet(T_board))\n  R_batt_median_25C = R_batt の Arrhenius 補正\n\nMOSFET の設定がない場合、R_batt と R_batt_median_25C は計算されません — コードは R_eq ≈ R_batt と仮定しません。</string>
+    <string name="info_s6_i2int_tech">I²_int = (∫ I_phase² dt) / T_ride\n\n積分は台形則で計算し、実際のタイムスタンプが利用できればそれを使い、なければ 0.1 s の代替ステップを使います。電流を二乗することで指標はジュール熱に比例します（P = R·I²）。ライド時間で正規化することで、長い穏やかなライドと短い攻撃的なライドをライド単位で比較できるようにしています。\n\nグラフはライドごとの線量（左軸）と、ライド 1 から N までの累計（右軸、灰色の破線）の両方を表示します。</string>
+    <string name="import_warn_title">EUC SoH アーカイブを読み込む</string>
+    <string name="import_warn_body">読み込めるのは EUC SoH がエクスポートしたアーカイブのみです。展開前にアーカイブを検証し、検証を通過しなかったアーカイブは拒否されます。</string>
+    <string name="import_warn_filename_example">WheelName_SoH_YYYYMMDD_HHMMSS.zip</string>
+    <string name="import_warn_continue">アーカイブを選択</string>
+    <string name="import_extracting_title">アーカイブを展開しています…</string>
+    <string name="onboarding_next">次へ</string>
+    <string name="onboarding_prev">前へ</string>
+    <string name="onboarding_finish">完了</string>
+    <string name="onboarding_skip">スキップ</string>
+    <string name="onboarding_welcome_title">EUC SoH Analyzer へようこそ</string>
+    <string name="onboarding_welcome_body">このアプリはあなたの EUC ライドログを解析し、バッテリーとパワーエレクトロニクスの状態を経時的に追跡します。\n主な機能をさっと見ていきましょう。</string>
+    <string name="onboarding_scan_title">ログをスキャンする</string>
+    <string name="onboarding_scan_body">「更新」をタップすると、デバイス上の WheelLog、EUC World、DarknessBot のログファイルを検索します。\n検出されたホイールが下のリストに表示されます。</string>
+    <string name="onboarding_info_title">情報セクションを読む</string>
+    <string name="onboarding_info_body">情報セクションを読んで、アプリの仕組みと、実際に何を計算しているのかを理解してください。</string>
+    <string name="onboarding_darknessbot_title">DarknessBot スイッチ</string>
+    <string name="onboarding_darknessbot_body">このスイッチを有効にすると DarknessBot ファイル（.dbb）が解析に含まれます。\n注意：DarknessBot のデータは一部のホイールブランドでは精度が限られます。</string>
+    <string name="onboarding_import_title">EUC SoH アーカイブを読み込む</string>
+    <string name="onboarding_import_body">EUC SoH アーカイブを選択してスマートフォンにデータを読み込み、ホイールの履歴を解析に追加します</string>
+    <string name="onboarding_analyze_title">ホイールを解析する</string>
+    <string name="onboarding_analyze_body">リストからホイールを選び、「分析」ボタンをタップすると SoH 解析が始まります。処理が終わると結果が表示されます。</string>
+    <string name="onboarding_export_title">結果をエクスポートする</string>
+    <string name="onboarding_export_body">解析後、結果画面から PDF、CSV、完全な ZIP アーカイブとして結果をエクスポートできます。</string>
+    <string name="onboarding_results_welcome_title">結果の概要</string>
+    <string name="onboarding_results_welcome_body">この画面は選択したホイールの SoH 指標を表示します。\n詳細データやグラフを表示したり、レポートをエクスポートできます。</string>
+    <string name="onboarding_results_files_title">ファイルの詳細</string>
+    <string name="onboarding_results_files_body">ファイルボタンをタップすると、解析に使用された、または除外されたログファイルを確認できます。</string>
+    <string name="onboarding_results_charts_title">グラフ</string>
+    <string name="onboarding_results_charts_body">「グラフ」ボタンをタップすると、あなたのホイールの指標についてガウス、トレンド、CUSUM、変曲点のグラフが表示されます。</string>
+    <string name="onboarding_results_export_pdf_title">PDF をエクスポート</string>
+    <string name="onboarding_results_export_pdf_body">PDF アイコンをタップすると、データとすべてのグラフ画像を含む詳細な解析結果の PDF をエクスポートできます。</string>
+    <string name="onboarding_results_export_csv_title">CSV をエクスポート</string>
+    <string name="onboarding_results_export_csv_body">CSV アイコンをタップすると、解析の要約を含む CSV をエクスポートできます。</string>
+    <string name="onboarding_results_export_archive_title">アーカイブをエクスポート</string>
+    <string name="onboarding_results_export_archive_body">アーカイブ アイコンをタップすると、PDF レポート、CSV データ、すべてのグラフ画像を含む ZIP をエクスポートできます。</string>
+    <string name="onboarding_results_export_share_title">結果を共有</string>
+    <string name="onboarding_results_export_share_body">ファイル（csv、pdf、zip）を生成したら、「共有」ボタンで共有できます。「共有」ボタンは最後に生成したファイルのみを共有します</string>
+    <string name="onboarding_help_cd">ようこそガイドを表示</string>
+    <string name="import_error_unsupported_version">このアーカイブはアプリの新しいバージョンによって作成されました。開くには EUC SoH を更新してください。</string>
+    <string name="import_error_unexpected_entry">アーカイブにマニフェストで宣言されていないファイルが含まれています。改ざんされている可能性があります。</string>
+    <string name="unknown_wheel">不明なホイール</string>
 </resources>

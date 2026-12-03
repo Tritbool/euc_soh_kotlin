@@ -113,4 +113,152 @@
     <string name="mosfet_current_nparallel">Paralelně: %1$dP</string>
     <string name="analyzing_phase">Analýza</string>
     <string name="calibrating_phase">Kalibrace</string>
+
+    <!-- Translations of the info screen, onboarding and import texts -->
+    <string name="analyze_button_mock">Analyzovat</string>
+    <string name="info_title">O EUC SoH</string>
+    <string name="offline_claim">Soukromí na prvním místě</string>
+    <string name="offline_claim_exlain">EUC SoH se soustředí na výpočet statistik z lokálního parsování logů EUC. Vše se děje a zůstává ve vašem zařízení.</string>
+    <string name="offline_claim_text" formatted="false">EUC SoH funguje 100% offline</string>
+    <string name="offline_claim_b1">Žádný sběr dat</string>
+    <string name="offline_claim_b2">Žádná síťová výměna</string>
+    <string name="offline_claim_b3">Žádný uzavřený software </string>
+    <string name="offline_claim_b4">Žádné třetí strany</string>
+    <string name="info_s1_title">Co tento nástroj dělá — a co nedělá</string>
+    <string name="info_s1_does">EUC SoH čte CSV logy vytvořené aplikacemi WheelLog nebo EUC World a sleduje, jak se vaše bateriová sada chová během tisíců kilometrů. Hlavní otázka zní: je pro sadu stále těžší protlačit proud? Jako stará baterie AA, která stále ukazuje 1,5 V, ale už nerozsvítí jasnou LED, i stárnoucí sada EUC ztrácí schopnost čistě odevzdávat proud — napětí více klesá pod zátěží, roste teplo. EUC SoH tento posun měří jízdu od jízdy a varuje vás, když překročí významné prahy.</string>
+    <string name="info_s1_does_not_title">Co NEDĚLÁ:</string>
+    <string name="info_s1_limit1">Nepředpovídá přesnou zbývající životnost.</string>
+    <string name="info_s1_limit2">Nenahrazuje praktická měření (osciloskop, řízený nabíjecí/vybíjecí cyklus nebo diagnostický nástroj BMS — řídicího systému baterie).</string>
+    <string name="info_s1_limit3">Nesrovnává vaše kolo s koly jiných jezdců — každé kolo je svým vlastním referenčním bodem.</string>
+    <string name="info_s1_limit4">Ukazatele jsou relativní, ne absolutní: vysoké R_eq neznamená, že je baterie sama o sobě špatná — jen že se posunula od svého vlastního minulého výchozího stavu. A R_eq je proxy, ne naměřený odpor: odvozuje se z toho, jak moc napětí sady klesne pod zátěží, takže ho čtěte jako index toho, jak těžké je protlačit proud celým výkonovým obvodem, ne jako ohmy, které byste změřili multimetrem.</string>
+    <string name="info_s2_title">Jak podle výsledků jednat</string>
+    <string name="info_s2_intro">Alarmy porovnávají každou novou jízdu s historií téhož kola. Aplikace vypočítá průměr a typický rozptyl ze všech předchozích jízd a označí, jak daleko jsou nejnovější hodnoty od tohoto výchozího stavu:</string>
+    <string name="info_s2_alarm_danger_label">Nebezpečí — zjevně abnormální</string>
+    <string name="info_s2_alarm_danger_desc">Hodnota je daleko mimo normální rozsah tohoto kola. Omezte agresivní jízdu (prudké zrychlení, jízda s nízkou baterií), zkontrolujte konektory a zvažte odbornou prohlídku před delší cestou.</string>
+    <string name="info_s2_alarm_orange_label">Varování — raný posun</string>
+    <string name="info_s2_alarm_orange_desc">Hodnota se vzdaluje od svého výchozího stavu. Nic naléhavého, ale stojí za to mít ji pod dohledem. Kontrolujte častěji.</string>
+    <string name="info_s2_alarm_green_label">Normální — v očekávaném rozsahu</string>
+    <string name="info_s2_alarm_green_desc">Metriky v očekávaném rozsahu pro historii tohoto kola.</string>
+    <string name="info_s2_action">Když se spustí nebezpečný alarm na R_eq nebo R_batt: vyhněte se jízdě téměř s prázdnou baterií a vyhněte se dlouhodobé tvrdé zátěži (prudké kopce, těžké břemeno). Pomocí grafů trendu a CUSUM (statistický algoritmus, který pozná, když se pomalý posun stane významným) zjistěte, kdy degradace začala.</string>
+    <string name="info_s3_title">Odkud aplikace ví, jak vypadá „normální“ odpor</string>
+    <string name="info_s3_intro">Aby aplikace poznala, zda je naměřený odpor alarmující, potřebuje referenci: co by naměřila zdravá nová sada stejného typu? Odhaduje ji automaticky z maximálního napětí viděného ve vašich logech — není třeba ručně zadávat model článku. Vyšší napětí sady znamená více článků v sérii, a tedy vyšší celkový odpor.\n\nZ tohoto maximálního napětí aplikace odvodí počet článků v sérii a vyhledá typický vnitřní odpor nových článků dané chemie (formát 18650 nebo 21700) z veřejných datasheetů.</string>
+    <string name="info_s3_formula">R_pack_nominal = S × r_cell / P\n\nkde S = počet článků v sérii, P = počet paralelních větví (nastavitelné, výchozí 1)</string>
+    <string name="info_s3_detail">Tato referenční hodnota slouží jako absolutní pojistka: i když vaše kolo vždy naměřilo vysoko (takže statistický výchozí stav je již posunutý), spustí se alarm, pokud R_eq překoná nastavitelný násobek očekávané hodnoty nové sady (výchozí 1,8×). To zachytí kola, která byla již zhoršená, když jste začali logovat.</string>
+    <string name="info_s3_example_title">Příklad</string>
+    <string name="info_s3_example">Kolo 100 V má obvykle články 24S. Při r_cell = 80 mΩ (čerstvé 21700) a P = 1: R_nominal = 24 × 0,080 / 1 = 1,92 Ω. Naměřené R_eq_median 3,5 Ω by bylo ~1,8× nominálu, což spustí absolutní alarm.</string>
+    <string name="info_s3_note">Hodnotu P nastavíte v dialogu konfigurace MOSFET (pole „N paralelních článků“). Neovlivňuje výpočet odporu — jen práh alarmu R_nominal.</string>
+    <string name="info_s4_title">Klíčové metriky a jak je číst</string>
+    <string name="info_m1_name">R_eq_median (mΩ)</string>
+    <string name="info_m1_desc">Hlavní číslo zdraví — proxy index, ne odpor, který byste změřili multimetrem. Sleduje, jak moc celý výkonový obvod klade odpor toku proudu během jízdy — jako tření v trubici. Výše = více odporu = více ztraceného napětí pod zátěží = menší bezpečnostní rezerva.\n\nVypočítáno jako medián všech vzorků s vysokou rychlostí a vysokou zátěží v jízdě.</string>
+    <string name="info_m1_interp">R_eq_median je hlavní spouštěč alarmů. Zachycuje degradaci bez ohledu na původ — články, výkonové tranzistory (MOSFETy), nebo vedení — ale neříká, co je vadné.\n\nPro určení původce posunu: rostoucí SAG a R_batt ukazují na články; rostoucí temp_board_max při stabilním SAG ukazuje na MOSFETy. Ostatní metriky vysvětlují to, co R_eq_median shrnuje.</string>
+    <string name="info_m2_name">R_batt_median_25C (mΩ)</string>
+    <string name="info_m2_desc">Odpor pouze článků — s odečteným příspěvkem výkonových tranzistorů (MOSFETů) a vedení. Teplotně korigováno na 25°C, aby zimní a letní jízdy byly srovnatelné.\n\nDostupné pouze pokud jste v nastavení zadali parametry MOSFET. Bez nich se zobrazuje R_eq_median_25C — ten zahrnuje celý obvod.</string>
+    <string name="info_m2_interp">Pomalý nárůst během stovek jízd = normální stárnutí článků. Náhlý skok = možná porucha článku, špatný konektor nebo závada BMS (řídicího systému baterie). Rovné, zatímco R_eq roste = články jsou v pořádku, dívejte se na MOSFETy nebo vedení.</string>
+    <string name="info_m3_name">R_mosfet_hot (mΩ)</string>
+    <string name="info_m3_desc">Odhadovaný odpor výkonových tranzistorů (MOSFETů) při jejich provozní teplotě. Vypočítán z odporu v sepnutém stavu z datasheetu, který jste zadali, škálovaný podle toho, jak moc odpor roste s teplem. To je pevný model — neaktualizuje se, jak tranzistory stárnou.</string>
+    <string name="info_m3_interp">Protože R_ds(on)_25°C je v modelu pevná konstanta, R_mosfet_hot přímo nesleduje stárnutí MOSFETů. Co zachycuje, jsou tepelné variace kolem tohoto pevného výchozího stavu.\n\nSkutečná degradace MOSFETů (zvýšený odpor v sepnutém stavu kvůli opotřebení oxidu, únavě drátových vývodů atd.) se projeví rostoucím R_eq_median v čase — ne samotným R_mosfet_hot.\n\nDiagnostický podpis poruchy MOSFET: R_eq_median roste + temp_board_max roste při srovnatelných podmínkách výkonu + SAG zůstává relativně stabilní (články jsou stále zdravé). Pokud rostou i SAG a R_batt, degradace je širší.</string>
+    <string name="info_m4_name">sag_95p / sag_max (V)</string>
+    <string name="info_m4_desc">Jak moc klesne napětí pod tvrdou zátěží. Jako stlačování pevné lahve s vodou: stárnoucí sada musí víc pracovat, aby protlačila stejný proud, a napětí více zkolabuje. Měřeno jako rozdíl mezi klidovým napětím a skutečným napětím v okamžicích vysoké spotřeby.</string>
+    <string name="info_m4_interp">Velký sag zmenšuje vzdálenost mezi skutečným napětím a prahem pro odpojení v firmwaru. Zejména nebezpečné při nízké baterii nebo v chladném počasí — firmware může nečekaně odpojit napájení při prudkém zrychlení.</string>
+    <string name="info_m5_name">v_min_strong (V)</string>
+    <string name="info_m5_desc">Nejnižší napětí, na které sada klesla v okamžiku tvrdé zátěže. Čím blíže je to k odpojovacímu napětí vašeho firmwaru, tím menší máte rezervu před náhlým odpojením napájení.</string>
+    <string name="info_m5_interp">Klesající v čase = bezpečnostní rezerva se zmenšuje. Hodnota pod prahem pro odpojení vašeho firmwaru znamená, že náhlé odpojení napájení je možné při prudkém zrychlení.</string>
+    <string name="info_m6_name">temp_board_max (°C)</string>
+    <string name="info_m6_desc">Nejvyšší teplota, na kterou se během jízdy zahřála deska kontroleru. Používá se jako proxy pro teplotu uvnitř výkonových tranzistorů, které pracují tepleji než povrch desky, ale nelze je z logů měřit přímo.</string>
+    <string name="info_m6_interp">Růstový trend při podobné intenzitě jízdy znamená, že teplo narůstá rychleji než dřív — známka zhoršené tepelné vodivosti (zaschlá teplovodivá pasta, stárnoucí tranzistory). Vysoké trvalé teploty urychlují poruchu.</string>
+    <string name="info_m7_name">i_95p / i_max (A)</string>
+    <string name="info_m7_desc">Jak tvrdě je sada elektricky namáhána. Vysoký proud = vysoké namáhání jak článků, tak výkonových tranzistorů.</string>
+    <string name="info_m7_interp">Alarmy na těchto metrikách ukazují na nezvykle agresivní jízdy (vysoké zrychlení, členitý terén). Vysoké proudy urychlují degradaci baterie i MOSFETů.</string>
+    <string name="info_footer">EUC SoH je open-source výzkumný software. Výsledky jsou pouze orientační. Vždy upřednostňujte bezpečnost a u rozhodnutí o údržbě se poraďte s kvalifikovaným technikiem.</string>
+    <string name="info_m8_name">I_phase2_Int (A²·s/km)</string>
+    <string name="info_m8_desc">Míra celkového tepelného namáhání protaženého výkonovým stupněm za jízdu. Zdvojnásobení proudu zčtyřnásobí teplo (efekt proud²) — takže krátká agresivní jízda může nést větší tepelnou zátěž než dlouhá klidná. Normalizováno na kilometr pro férové srovnání jízd.</string>
+    <string name="info_m8_interp">Každý bod je jedna jízda. Pik znamená, že tato jízda byla elektricky intenzivní. Čárkovaná čára (pravá osa) kumuluje celkovou tepelnou dávku od jízdy 1 do dneška — použijte ji k posouzení celkové historie namáhání vašeho kola.\n\nDostupné pouze když vaše logovací aplikace zaznamenává fázový proud (EUC World nebo WheelLog s povoleným tímto sloupcem).</string>
+    <string name="info_s5_title">Čtení grafů: příklady</string>
+    <string name="info_graph_ok_title">Normální profil — stabilní kolo</string>
+    <string name="info_graph_ok_desc">R_eq_median kolísá kolem rovného výchozího stavu během tisíců kilometrů. Body zůstávají uvnitř zeleno-oranžového pásma bez růstového trendu. Tak vypadá zdravá, stabilní sada.</string>
+    <string name="info_graph_ko_title">Nenormální profil — výrazný posun</string>
+    <string name="info_graph_ko_desc">R_eq_median stabilně roste z ~0,12 Ω na více než 0,40 Ω během 27 000 km, překračuje varovné pásmo a nakonec práh Nebezpečí. Poslední jízdy ostře vyskakují. To je zrychlující se degradace — rychlost stoupání má stejný význam jako absolutní hodnota.</string>
+    <string name="info_graph_legend_green">Zelená čára: pásmo −1σ (pod průměrem)</string>
+    <string name="info_graph_legend_orange">Oranžová čára: práh +1σ (rané varování)</string>
+    <string name="info_graph_legend_red">Červená čárkovaná čára: práh Nebezpečí (µ + 2σ nebo absolutní)</string>
+    <string name="files_open_with">Otevřít pomocí…</string>
+    <string name="darknessbot_toggle_label">Zahrnout soubory DarknessBot (.dbb)</string>
+    <string name="darknessbot_warning_title">Data DarknessBot — omezená přesnost</string>
+    <string name="darknessbot_warning_body">DarknessBot nerozlišuje fázový proud od proudu baterie. Pokud vaše kolo poskytuje fázový proud (zejména Gotway/Begode), výpočty R_eq a R_batt budou fyzicky nesprávné.\n\nPovolte pouze pro průzkum — nepoužívejte k diagnostice skutečného stavu baterie.</string>
+    <string name="darknessbot_warning_confirm">Přesto povolit</string>
+    <string name="darknessbot_warning_cancel">Zrušit</string>
+    <string name="import_archive_button">Importovat archiv</string>
+    <string name="import_confirm_title">Importovat archiv</string>
+    <string name="import_confirm_file">Soubor: %1$s</string>
+    <string name="import_confirm_wheel_mac">MAC kola: %1$s</string>
+    <string name="import_confirm_file_count">Souborů v archivu: %1$d</string>
+    <string name="import_confirm_no_manifest">Tento archiv neobsahuje platný manifest. Nebyl vytvořen aplikací EUC SoH.</string>
+    <string name="import_confirm_warning">Importujte pouze archivy vytvořené aplikací EUC SoH (formát názvu souboru: WheelName_SoH_YYYYMMDD_HHMMSS.zip). Integrita archivu bude před rozbalením ověřena.</string>
+    <string name="import_confirm_extract">Rozbalit</string>
+    <string name="import_reading_manifest">Čtení archivu…</string>
+    <string name="import_success_title">Import proběhl úspěšně</string>
+    <string name="import_success_body">Importované kolo: %1$s</string>
+    <string name="import_error_title">Import se nezdařil</string>
+    <string name="import_error_manifest_missing">Tento archiv neobsahuje manifest. Nebyl vytvořen aplikací EUC SoH nebo je archiv poškozený.</string>
+    <string name="import_error_hmac_invalid">Podpis archivu je neplatný. Archiv mohl být upraven mimo EUC SoH.</string>
+    <string name="import_error_file_corrupted">Jeden nebo více souborů v archivu je poškozeno. Kontrolní součet SHA-256 nesouhlasí.</string>
+    <string name="info_s6_title">Jak se metriky vypočítávají</string>
+    <string name="info_s6_req_title">R_eq — proxy ekvivalentní zátěže</string>
+    <string name="info_req_proxy_note">R_eq není odpor, který byste změřili multimetrem. Odvozuje se z toho, jak moc napětí sady klesne, zatímco kolo odebírá proud, takže slučuje články, výkonové tranzistory, vedení a konektory do jednoho čísla — a také se mění s teplotou, stavem nabití a tím, jak tvrdě jste jeli. Článek, na němž tato aplikace stojí, to proto nazývá Equivalent Load Proxy (ELP). Berte to jako index, který sledujete vůči vlastní historii, ne jako absolutní odpor v ohmech.</string>
+    <string name="info_s6_req_body">Ohmův zákon: úbytek napětí = proud × odpor. Když kolo odebírá proud, napětí sady klesne pod hodnotu, kterou by mělo v klidu. Čím větší pokles při stejném proudu, tím vyšší odpor.\n\nPro každou jízdu aplikace vybere vzorky při rychlosti &gt; 20 km/h s významným odběrem proudu:\n\nR_eq = (V_idle − V_measured) / |I_battery|\n\nV_idle je lokální klidové napětí (rekonstruované z krátkých okamžiků nízkého proudu během jízdy). R_eq_median je medián všech hodnot po vzorcích v jízdě.</string>
+    <string name="info_s6_vidle_title">V_idle — lokální napětí naprázdno</string>
+    <string name="info_s6_vidle_body">Klidové napětí baterie se mění, jak se vybíjí (efekt stavu nabití). Použití jedné napětí ze začátku jízdy by u dlouhých jízd zavádělo chyby.\n\nAplikace najde krátké okamžiky, kdy je proud blízký nule (|I| &lt; 3 A alespoň 5 s, bez prudkého zvratu napětí) a interpoluje přes ně hladkou křivku. To dává lokální klidové napětí pro každý okamžik jízdy a přirozeně sleduje SoC bez přímého měření SoC.</string>
+    <string name="info_s6_mosfet_title">R_mosfet a R_batt — rozdělení odporu</string>
+    <string name="info_s6_mosfet_body">R_eq_median se počítá vždy. Pak se normalizuje na 25°C pomocí Arrhenia a dává reqMedian25C — teplotně korigované proxy ekvivalentní zátěže celého obvodu (články + MOSFETy + vedení).\n\nR_batt (odpor baterie izolovaný od zbytku) se počítá pouze při nakonfigurovaných parametrech MOSFET:\nR_mosfet(T) = R_ds(on)_25°C × (1 + α × (T − 25)) + R_wiring\nR_batt = max(0, R_eq_median − R_mosfet(T_board))\nR_batt_median_25C = Arrheniova korekce R_batt\n\nBez konfigurace MOSFET se R_batt a R_batt_median_25C nezobrazují. Kód nepředpokládá R_eq ≈ R_batt — jednoduše se o rozdělení nepokouší.</string>
+    <string name="info_s6_arrhenius_title">Teplotní korekce na 25°C</string>
+    <string name="info_s6_arrhenius_body">Studená baterie má naměřený vyšší vnitřní odpor než teplá — i v ideálním stavu. Aby byly jízdy srovnatelné mezi ročními obdobími, koriguje se R_batt na referenční teplotu 25°C.\n\nKorekce používá Arrheniovu rovnici (standardní chemický model toho, jak rychlosti — a odpor — rostou s teplotou):\n\nR_25°C = R_measured / exp((Ea/R_gas) × (1/T_meas − 1/298.15))\n\nEa (aktivační energie) je výchozí 20 kJ/mol, typické pro Li-ion. Pokud vaše logy pokrývají alespoň 5 °C změny teploty, aplikace může Ea skalibrovat automaticky z vlastní historie jízd.</string>
+    <string name="info_s6_i2int_title">I_phase2_Int — tepelná dávka</string>
+    <string name="info_s6_i2int_body">Tato metrika integruje druhou mocninu fázového proudu přes dobu trvání jízdy:\n\nI²_int = (∫ I_phase² dt) / T_ride\n\nIntegrál se počítá lichoběžníkovým pravidlem s použitím skutečných časových značek, když jsou dostupné, nebo záložním krokem 0,1 s. Umocnění proudu na druhou činí metriku úměrnou Jouleovu zahřívání — zdvojnásobení proudu zčtyřnásobí teplo. Normalizace časem jízdy činí na úrovni jízdy srovnatelnými dlouhou klidnou a krátkou agresivní jízdu.\n\nGraf zobrazuje jak dávku na jízdu (levá osa), tak kumulativní součet od jízdy 1 do N (pravá osa, šedá čárkovaná čára).\n\nI_phase2_Int je dostupné pouze když váš záznamník ukládá fázový proud (EUC World nebo WheelLog s povoleným tímto sloupcem).</string>
+    <string name="info_expand_label">Technické podrobnosti</string>
+    <string name="info_collapse_label">Skrýt podrobnosti</string>
+    <string name="info_s3_tech">R_pack_nominal = S × r_cell / P\n\nS = počet článků v sérii (odvozeno z maximálního napětí sady)\nP = počet paralelních větví článků (nastavitelné, výchozí 1)\nr_cell = typický vnitřní odpor DC nového článku zjištěné chemie\n\nHodnotu P nastavíte v dialogu konfigurace MOSFET. Neovlivňuje výpočet odporu — jen násobek prahu alarmu R_nominal.</string>
+    <string name="info_m3_tech">R_mosfet_hot = R_ds(on)_25°C × (1 + α × (T_board − 25)) + R_wiring\n\nR_ds(on)_25°C = odpor v sepnutém stavu z datasheetu MOSFET (zadává se v nastavení)\nα = lineární teplotní koeficient (výchozí 0,007 /°C pro křemíkové MOSFET)\nR_wiring = odhad odporu vedení (nastavitelné)\n\nProtože R_ds(on)_25°C je konstanta, R_mosfet_hot nesleduje stárnutí tranzistorů. Skutečná degradace se projeví jako rostoucí R_eq_median, zatímco R_mosfet_hot zůstává rovné.</string>
+    <string name="info_s6_mosfet_tech">R_eq_median se počítá vždy. Normalizuje se na 25°C pomocí Arrhenia a dává R_eq_median_25C.\n\nKdyž jsou parametry MOSFET nakonfigurovány:\n  R_mosfet(T) = R_ds(on)_25°C × (1 + α × (T − 25)) + R_wiring\n  R_batt = max(0, R_eq_median − R_mosfet(T_board))\n  R_batt_median_25C = Arrheniova korekce R_batt\n\nBez konfigurace MOSFET se R_batt a R_batt_median_25C nepočítají — kód nepředpokládá R_eq ≈ R_batt.</string>
+    <string name="info_s6_i2int_tech">I²_int = (∫ I_phase² dt) / T_ride\n\nIntegrál se počítá lichoběžníkovým pravidlem s použitím skutečných časových značek, když jsou dostupné, nebo záložním krokem 0,1 s. Umocnění proudu na druhou činí metriku úměrnou Jouleovu zahřívání (P = R·I²). Normalizace časem jízdy činí na úrovni jízdy srovnatelnými dlouhé klidné jízdy s krátkými agresivními.\n\nGraf zobrazuje jak dávku na jízdu (levá osa), tak kumulativní součet od jízdy 1 do N (pravá osa, šedá čárkovaná čára).</string>
+    <string name="import_warn_title">Import archivu EUC SoH</string>
+    <string name="import_warn_body">Importovat lze pouze archivy exportované aplikací EUC SoH. Archiv bude před rozbalením ověřen — jakýkoli archiv, který ověřením neprojde, bude zamítnut.</string>
+    <string name="import_warn_filename_example">WheelName_SoH_YYYYMMDD_HHMMSS.zip</string>
+    <string name="import_warn_continue">Vybrat archiv</string>
+    <string name="import_extracting_title">Rozbalování archivu…</string>
+    <string name="onboarding_next">Další</string>
+    <string name="onboarding_prev">Zpět</string>
+    <string name="onboarding_finish">Dokončit</string>
+    <string name="onboarding_skip">Přeskočit</string>
+    <string name="onboarding_welcome_title">Vítejte v EUC SoH Analyzer</string>
+    <string name="onboarding_welcome_body">Tato aplikace analyzuje vaše logy jízd EUC a sleduje časem stav baterie a výkonové elektroniky.\nUdělejme si rychlý přehled hlavních funkcí.</string>
+    <string name="onboarding_scan_title">Naskenujte své logy</string>
+    <string name="onboarding_scan_body">Klepnutím na Obnovit vyhledáte soubory logů WheelLog, EUC World a DarknessBot v zařízení.\nZjištěná kola se objeví v seznamu níže.</string>
+    <string name="onboarding_info_title">Přečtěte si informační sekci</string>
+    <string name="onboarding_info_body">Přečtěte si informační sekci, abyste pochopili, jak aplikace funguje a co přesně počítá.</string>
+    <string name="onboarding_darknessbot_title">Přepínač DarknessBot</string>
+    <string name="onboarding_darknessbot_body">Tímto přepínačem zahrnete do analýzy soubory DarknessBot (.dbb).\nPoznámka: data DarknessBot mají u některých značek kol omezenou přesnost.</string>
+    <string name="onboarding_import_title">Import archivu EUC SoH</string>
+    <string name="onboarding_import_body">Vyberte archiv EUC SoH, abyste na telefon naimportovali data a připojili historii kola k analýze</string>
+    <string name="onboarding_analyze_title">Analyzujte kolo</string>
+    <string name="onboarding_analyze_body">Vyberte kolo ze seznamu a poté klepnutím na tlačítko Analyzovat zahájíte analýzu SoH. Výsledky se objeví po dokončení zpracování.</string>
+    <string name="onboarding_export_title">Exportujte své výsledky</string>
+    <string name="onboarding_export_body">Po analýze můžete výsledky exportovat jako PDF, CSV nebo kompletní archiv ZIP z obrazovky výsledků.</string>
+    <string name="onboarding_results_welcome_title">Přehled výsledků</string>
+    <string name="onboarding_results_welcome_body">Tato obrazovka zobrazuje metriky SoH vybraného kola.\nMůžete zobrazit podrobná data, grafy a exportovat reporty.</string>
+    <string name="onboarding_results_files_title">Podrobnosti souborů</string>
+    <string name="onboarding_results_files_body">Klepnutím na tlačítko souborů zobrazíte logovací soubory použité nebo zamítnuté pro analýzu.</string>
+    <string name="onboarding_results_charts_title">Grafy</string>
+    <string name="onboarding_results_charts_body">Klepnutím na tlačítko Grafy zobrazíte grafy Gaussova rozdělení, Trendu, CUSUM a Zlomu pro metriky vašeho kola.</string>
+    <string name="onboarding_results_export_pdf_title">Export PDF</string>
+    <string name="onboarding_results_export_pdf_body">Klepnutím na ikonu PDF exportujete PDF s podrobnými výsledky analýzy včetně dat a všech obrázků grafů.</string>
+    <string name="onboarding_results_export_csv_title">Export CSV</string>
+    <string name="onboarding_results_export_csv_body">Klepnutím na ikonu CSV exportujete CSV se souhrnem analýzy.</string>
+    <string name="onboarding_results_export_archive_title">Export archivu</string>
+    <string name="onboarding_results_export_archive_body">Klepnutím na ikonu archivu exportujete ZIP s reportem PDF, daty CSV a všemi obrázky grafů.</string>
+    <string name="onboarding_results_export_share_title">Sdílet výsledky</string>
+    <string name="onboarding_results_export_share_body">Až vygenerujete soubor (csv, pdf nebo zip), můžete ho sdílet tlačítkem Sdílet. Tlačítko Sdílet sdílí pouze naposledy vygenerovaný soubor</string>
+    <string name="onboarding_help_cd">Zobrazit uvítacího průvodce</string>
+    <string name="import_error_unsupported_version">Tento archiv zapsala novější verze aplikace. Pro otevření aktualizujte EUC SoH.</string>
+    <string name="import_error_unexpected_entry">Archiv obsahuje soubor, který jeho manifest nedeklaruje. Mohl být poznamenán.</string>
+    <string name="unknown_wheel">neznámé kolo</string>
 </resources>

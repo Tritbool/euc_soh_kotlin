@@ -134,4 +134,150 @@
     <string name="mosfet_current_nparallel">Co-shìnte: %1$dP</string>
     <string name="analyzing_phase">A\' dèanamh mion-sgrùdadh</string>
     <string name="calibrating_phase">A\' calibradh</string>
+    <string name="analyze_button_mock">Dèan anailis</string>
+    <string name="info_title">Mu dheidhinn EUC SoH</string>
+    <string name="offline_claim">Prìobhaideachd an toiseach</string>
+    <string name="offline_claim_exlain">Tha EUC SoH ag amas air staitistig a dhèanamh bho bhith a\' tuairmseadh logaichean ionadail EUC. Tha a h-uile càil a\' tachairt agus a\' fuireach air an inneal agad.</string>
+    <string name="offline_claim_text" formatted="false">Tha EUC SoH ag obair 100% gun cheangal</string>
+    <string name="offline_claim_b1">Gun chruinneachadh dàta</string>
+    <string name="offline_claim_b2">Gun iomlaid lìonraidh</string>
+    <string name="offline_claim_b3">Gun bhathar-bog dùinte</string>
+    <string name="offline_claim_b4">Gun treas phàrtaidh</string>
+    <string name="info_s1_title">Na nì an t-inneal seo — agus na nach nì</string>
+    <string name="info_s1_does">Leughaidh EUC SoH na logaichean CSV a nì WheelLog no EUC World agus cumaidh e sùil air giùlan a\' phacaid bhataraidh agad thar mhìltean de chilemeatairean. A phrìomh cheist: a bheil e a\' fàs nas duilghe sruth a phutadh tron phacaid? Mar bhataraidh AA seann a sheallas 1.5 V fhathast ach nach urrainn LED soilleir a lasadh tuilleadh, tha pacaid EUC a\' fàs sean a\' call a comais sruth a lìbhrigeadh gu glan — tuitidh am bholtaids barrachd fo luchd, thèid an teas suas. Tomhaisidh EUC SoH an t-sìoladh sin turas an dèidh turas agus bheir e rabhadh dhut nuair a thèid e thar stairsneach brìoghmhor.</string>
+    <string name="info_s1_does_not_title">Na NACH nì:</string>
+    <string name="info_s1_limit1">Cha ro-innse e beatha-chùrsa mionaideach.</string>
+    <string name="info_s1_limit2">Cha chuir e an àde deuchainnean làimhe (osailloscop, cuairtean cosgais/discharge smachdaichte, no inneal breithneachaidh BMS — siostam riaghlaidh a\' bhataraidh).</string>
+    <string name="info_s1_limit3">Cha choimeas e do chuibhle ri draibhearan eile — is e gach cuibhle an iomradh fhèin.</string>
+    <string name="info_s1_limit4">Tha na comharran dàimheach, chan e absaloideach: chan eil R_eq àrd a\' ciallachadh gu bheil am bataraidh dona leis fhèin — ach gu bheil e air sìoladh bhon bhun-loidhne aige fhèin. Agus is e proxy a th\'ann an R_eq, chan e strì thomhaiste: thèid a dhìonadh bho cho fada sa thuiteas bholtaids a\' phacaid fo luchd, mar sin leugh e mar chlàr-amais de cho cruaidh \'s a tha an cuairt chumhachd gu lèir ri sruth a phutadh troimhe, chan e mar ohms a chuireadh tu dheuchainn le multimeter.</string>
+    <string name="info_s2_title">Ciamar a gnìomhaicheas tu air na toraidhean</string>
+    <string name="info_s2_intro">Nì na h-alarmeasan coimeas e gach turas ùr ri eachdraidh na cuibhle sin. Nì an aplacaid cuibheasach agus sgaoileadh àbhaisteach bho gach turas a dh\'fhalbh, agus comharraichidh e cho fada \'s a tha na luachan mu dheireadh bhon bhun-loidhne sin:</string>
+    <string name="info_s2_alarm_danger_label">Cunnart — gu soilleir neo-àbhaisteach</string>
+    <string name="info_s2_alarm_danger_desc">Tha an luach fada taobh a-muigh an raoin àbhaisteach don chuibhle seo. Lùghdaich dràibheadh ionnsaigheach ( luathachadh cruaidh, dràibheadh le bataraidh ìosal), thoir sùil air na ceangladairean, agus beachdaich air sgrùdadh proifeasanta mus dèan thu turas fada sam bith.</string>
+    <string name="info_s2_alarm_orange_label">Rabhadh — sìoladh tràth</string>
+    <string name="info_s2_alarm_orange_desc">Tha an luach a\' sìoladh air falbh bhon bhun-loidhne aige. Chan eil dad èiginneach, ach tha e fhiach sùil a chumail air. Thoir sùil nas trice.</string>
+    <string name="info_s2_alarm_green_label">Àbhaisteach — taobh a-staigh an raoin ris an robh dùil</string>
+    <string name="info_s2_alarm_green_desc">Tomhasan taobh a-staigh an raoin ris an robh dùil airson eachdraidh na cuibhle seo.</string>
+    <string name="info_s2_action">Nuair a bhuaileas alarm cunnairt air R_eq no R_batt: seachain dràibheadh le bataraidh cha mhòr falamh, seachain dràibheadh cruaidh leantainneach (cnocan géar, luchd trom). Cleachd na clàran-gluasad is CUSUM (algorithms staitistigeil a lorgas cuin a bhios sìoladh slaodach cudromach) gus cuin a thòisich an crìonadh a lorg.</string>
+    <string name="info_s3_title">Ciamar a tha an aplacaid eòlach air coltas strì « àbhaisteach »</string>
+    <string name="info_s3_intro">Gus faighinn a-mach a bheil an strì a thomhais thuagalaram, feumaidh an aplacaid iomradh: dè an tomhas a nì pacaid ùr fallain den aon sheòrsa? Nì e tuairmse air gu fèin-obrachail bhon bholtaids as àirde a chunnaic thu anns na logaichean agad — chan fheum am modail cealla a chur a-steach le làimh. Tha bholtaids pacaid nas àirde a\' ciallachadh barrachd cheallan ann an sreath, a\' ciallachadh strì iomlan nas àirde.\n\nBhon bholtaids as àirde sin, nì an aplacaid dìonadh air àireamh nan ceallan ann an sreath agus lorgaidh e strì a-staigh àbhaisteach airson ceallan ùra den cheimigeachd sin (cruth 18650 no 21700) bho dhuilleagan-dàta poblach.</string>
+    <string name="info_s3_formula">R_pack_nominal = S × r_cell / P\n\nfar a bheil S = àireamh nan ceallan ann an sreath, P = àireamh nan ceallan ann an co-shìnte (so-riaghlaichte, 1 mar bhun-tomhas)</string>
+    <string name="info_s3_detail">Gnìomhaichidh an luach iomraidh seo mar lìon sàbhailteachd absaloideach: ged a bhiodh do chuibhle an-còmhnaidh a\' tomhas àrd (mar sin tha am bun-loidhne staitistigeil air a ghluasad mu thràth), buailidh alarm ma thèid R_eq thar iomadachaidh so-riaghlaichte de luach ris an robh dùil airson pacaid ùr (1.8× mar bhun-tomhas). Bidh seo a\' glacadh chuibhlichean a bha air an crìonadh mu thràth nuair a thòisich thu a\' clàradh.</string>
+    <string name="info_s3_example_title">Eisimpleir</string>
+    <string name="info_s3_example">Tha ceallan 24S aig cuibhle 100V mar as trice. Le r_cell = 80 mΩ (21700 ùr) agus P = 1: R_nominal = 24 × 0.080 / 1 = 1.92 Ω. Bhiodh R_eq_median tomhaiste de 3.5 Ω ~1.8× an t-ainmneach, a\' buailleadh an alarm absaloideach.</string>
+    <string name="info_s3_note">Gabhaidh an luach P a shuidheachadh anns an uinneag rèiteachaidh MOSFET (raon \"N ceallan ann an co-shìnte\). Cha b\'e buaidh a thoirt air àireamhachadh na strì — stairsneach alarm R_nominal a-mhàin.</string>
+    <string name="info_s4_title">Prìomh thomhasan agus ciamar an leughar iad</string>
+    <string name="info_m1_name">R_eq_median (mΩ)</string>
+    <string name="info_m1_desc">Am prìomh àireamh slàinte — clàr-amais proxy, chan e strì a thomhasadh tu le multimeter. Leantainnidh e cho cruaidh \'s a tha an cuairt chumhachd gu lèir a\' cur an aghaidh sruth rè turas — mar suathadh ann an tiùb. Àrdachadh = barrachd strì = barrachd bholtaids air a chall fo luchd = nas lugha de oir sàbhailteachd.\n\nAir a àireamhachadh mar mheadhan gach sampall astar àrd is luchd àrd ann an turas.</string>
+    <string name="info_m1_interp">Is e R_eq_median am prìomh bhuaireadh alarm. Glacaidh e an crìonadh ge b\'e dè an t-adhbhar — ceallan, tar-churrairean cumhachd (MOSFETan), no uèiring — ach cha dh\'innis e dhut dè tha a\' fàilligeadh.\n\nGus an sìoladh a chur ri chèile: tha SAG agus R_batt ag èirigh a\' comharrachadh nan ceallan; tha temp_board_max ag èirigh le SAG seasmhach a\' comharrachadh nam MOSFETan. Mìnichidh na tomhasan eile na geàrr-chunntasas R_eq_median.</string>
+    <string name="info_m2_name">R_batt_median_25C (mΩ)</string>
+    <string name="info_m2_desc">Strì nan ceallan a-mhàin — le tabhartas nan tar-churrairean cumhachd (MOSFETan) agus na h-uèiring air a toirt air falbh. Air a cheartachadh bhon teòthachd gu 25°C gus an tèid turasan a\' gheamhraidh is an t-samhraidh a choimeas.\n\nRi fhaighinn a-mhàin ma chuir thu na paramadairean MOSFET a-steach anns na roghainnean. Às an aonais, thèid R_eq_median_25C a shealltainn na àite — tha an cuairt iomlan ann.</string>
+    <string name="info_m2_interp">Èiginn slaodach thar cheudan de thursan = seannachadh àbhaisteach nan ceallan. Leum obann = fàilligeadh cealla comasach, ceangladair dona, no fàilligeadh BMS (siostam riaghlaidh a\' bhataraidh). Rèidh fhad \'s a tha R_eq ag èirigh = tha na ceallan gu math, seall air na MOSFETan no an uèiring.</string>
+    <string name="info_m3_name">R_mosfet_hot (mΩ)</string>
+    <string name="info_m3_desc">Strì tuairmseach nan tar-churrairean cumhachd (MOSFETan) aig an teòthachd obrachaidh aca. Air a àireamhachadh bhon strì staid-air den duilleag-dàta a chuir thu a-steach, air a sgèileadh le cho mòr \'s a thèid an strì suas leis an teas. Modail stèidhichte a th\'ann — cha ùraich e mar a thèid na tar-churrairean am feabhas.</string>
+    <string name="info_m3_interp">Leis gur e cunbhalach stèidhichte a th\'ann an R_ds(on)_25°C sa mhodail, cha leantainn R_mosfet_hot seannachadh nam MOSFET gu dìreach. Is e an caochladh teirmeach timcheall a\' bhun-loidhne stèidhichte sin a ghlacas e.\n\nThig fìor chrìonadh MOSFET (strì staid-air air a mheudachadh air sgàth caitheamh ogsaid, sgìos nan snàithlean ceangail, msaa) am follais ann an R_eq_median ag èirigh thar ùine — chan ann ann an R_mosfet_hot leis fhèin.\n\nIs e soidhne breithneachaidh fàilligeadh MOSFET: R_eq_median a\' gluasad suas + temp_board_max a\' dol am meud aig suidheachaidhean cumhachd coimeasach + SAG a\' fuireach gu coimeasach seasmhach (ceallan fallain fhathast). Ma thèid SAG agus R_batt suas cuideachd, tha an crìonadh nas farsainn.</string>
+    <string name="info_m4_name">sag_95p / sag_max (V)</string>
+    <string name="info_m4_desc">Co mòr \'s a thuiteas am bholtaids fo luchd cruaidh. Mar a bhith a\' brùthh botail uisge cruaidh: feumaidh pacaid a tha a\' fàs sean barrachd obrach a dhèanamh gus an aon sruth a phutadh, agus tuitidh am bholtaids barrachd. Air a thomhas mar an beàrn eadar am bholtaids fois agus am bholtaids gnàthach rè mionaidean iarrtais àrd.</string>
+    <string name="info_m4_interp">Lùghdaichidh sag àrd a\' bheàrn eadar am bholtaids gnàthach agus stairsneach gearraidh an firmware. Cunnartach gu h-àraidh le bataraidh ìosal no ann an aimsir fhuar — dh\'fhaoidte gun gearr an firmware an cumhachd gu h-obann rè luathachadh cruaidh.</string>
+    <string name="info_m5_name">v_min_strong (V)</string>
+    <string name="info_m5_desc">Am bholtaids as ìsle a ràinig am pacaid rè mionaid luchd cruaidh. Is fhaisge \'s a thèid e air stairsneach gearraidh an firmware agad, is lugha an t-àite saor a th\'agad mus tig gearradh cumhachd obann.</string>
+    <string name="info_m5_interp">A\' dol sìos thar ùine = àite saor sàbhailteachd a\' crìonadh. Tha luach a thuiteas fo stairsneach gearraidh an firmware agad a\' ciallachadh gu bheil gearradh cumhachd obann comasach fo luathachadh cruaidh.</string>
+    <string name="info_m6_name">temp_board_max (°C)</string>
+    <string name="info_m6_desc">An teòthachd as àirde a ràinig bòrd a\' chumhachdaire rè turas. Air a chleachdadh mar proxy airson teòthachd taobh a-staigh nan tar-churrairean cumhachd, a ruith nas teotha na uachdar a\' bhùird ach nach urrainn a thomhas gu dìreach bho na logaichean.</string>
+    <string name="info_m6_interp">Tha gluasad suas aig dian dràibhidh coltach a\' ciallachadh gu bheil teas a\' togail nas luaithe na bha e roimhe — comharra air seoltachd teirmeach air a chrìonadh (paste teirmeach tiormaichte, tar-churrairean a\' fàs sean). Bidh teòthachd àrd leantainneach a\' luathachadh fàilligeadh.</string>
+    <string name="info_m7_name">i_95p / i_max (A)</string>
+    <string name="info_m7_desc">Co cruaidh \'s a tha am pacaid air a phutadh gu dealain. Sruth àrd = cuideam àrd air na ceallan agus air na tar-churrairean cumhachd.</string>
+    <string name="info_m7_interp">Tha alarmean air na tomhasan seo a\' comharrachadh seiseanan dràibhidh ionnsaigheach gu h-àraidh (luathachadh àrd, talamh géar). Luathaichidh sruthan àrd crìonadh a\' bhataraidh agus nam MOSFETan.</string>
+    <string name="info_footer">Is e bathar-bog rannsachaidh fosgailte a th\'ann an EUC SoH. Chan eil na toraidhean nan comharran a-mhàin. Thoir prìomhachas don t-sàbhailteachd an-còmhnaidh agus bruidhinn ri teicneòraiche teisteanasach airson co-dhùnaidhean cumail suas.</string>
+    <string name="info_m8_name">I_phase2_Int (A²·s/km)</string>
+    <string name="info_m8_desc">Tomhas air an luchd teirmeach iomlan a chaidh tro ìre na cumhachd gach turas. Nì dùblachadh an t-sruth ceithir-fillte den teas (buaidh sruth²) — mar sin dh\'fhaoidte gun giùlain seisean goirid ionnsaigheach barrachd cuideam teirmeach na fear fada socair. Air a normalachadh gach cilemeadar airson coimeas cothromach eadar thursan.</string>
+    <string name="info_m8_interp">Is e aon turas gach puing. Tha spìoc a\' ciallachadh gun robh an seisean sin gu làidir dealain. Cruinnichidh an loidhne briste (aisil deas) an dòs teirmeach iomlan bhon chiad turas gu an-diugh — cleachd e gus eachdraidh cuideam iomlan do chuibhle a mheas.\n\nRi fhaighinn a-mhàin nuair a chlàraicheas an aplacaid-loga agad sruth ìre (EUC World no WheelLog leis a\' cholbh sin comasachichte).</string>
+    <string name="info_s5_title">A\' leughadh nan clàran: eisimpleirean</string>
+    <string name="info_graph_ok_title">Pròifil àbhaisteach — cuibhle sheasmhach</string>
+    <string name="info_graph_ok_desc">Tha R_eq_median a\' luaineachadh timcheall bun-loidhne rèidh thar mhìltean de chilemeatairean. Fanaidh na puingean taobh a-staigh an stiall uaine-orainj gun ghluasad suas. Seo coltas pacaid fallain seasmhach.</string>
+    <string name="info_graph_ko_title">Pròifil neo-àbhaisteach — sìoladh soilleir</string>
+    <string name="info_graph_ko_desc">Tha R_eq_median ag èirigh gu cunbhalach bho ~0.12 Ω gu os cionn 0.40 Ω thar 27 000 km, a\' dol thar an stiall rabhaidh agus mu dheireadh stairsneach a\' Chunnairt. Spìcean geur aig na seiseanan mu dheireadh. Crìonadh luathaichte a tha seo — tha ìre na h-èiginn cho cudromach ris an luach absaloideach.</string>
+    <string name="info_graph_legend_green">Loidhne uaine: stiall −1σ (fo chuibheasach)</string>
+    <string name="info_graph_legend_orange">Loidhne orainj: stairsneach +1σ (rabhadh tràth)</string>
+    <string name="info_graph_legend_red">Loidhne bhriste dhearg: stairsneach a\' Chunnairt (µ + 2σ no absaloideach)</string>
+    <string name="files_open_with">Fosgail le…</string>
+    <string name="darknessbot_toggle_label">Gabh a-steach faidhlichean DarknessBot (.dbb)</string>
+    <string name="darknessbot_warning_title">Dàta DarknessBot — cruinneas cuingealaichte</string>
+    <string name="darknessbot_warning_body">Nì DarknessBot eadar-dhealachadh eadar sruth ìre agus sruth bhataraidh. Ma nochdas do chuibhle sruth ìre (Gotway/Begode gu h-àraidh), bidh àireamhachadh R_eq agus R_bath gu fiosaigeach ceàrr.\n\nCuir air airson rannsachadh a-mhàin — na cleachd e gus staid slàinte fìor a\' bhataraidh a bhreithneachadh.</string>
+    <string name="darknessbot_warning_confirm">Cuir air co-dhiù</string>
+    <string name="darknessbot_warning_cancel">Sguir dheth</string>
+    <string name="import_archive_button">Ion-phortaich cartlann</string>
+    <string name="import_confirm_title">Ion-phortaich cartlann</string>
+    <string name="import_confirm_file">Faidhle: %1$s</string>
+    <string name="import_confirm_wheel_mac">MAC na cuibhle: %1$s</string>
+    <string name="import_confirm_file_count">Faidhlichean sa chartlann: %1$d</string>
+    <string name="import_confirm_no_manifest">Chan eil manifest dligheach anns a\' chartlann seo. Cha deach a cruthachadh le EUC SoH.</string>
+    <string name="import_confirm_warning">Ion-phortaich cartlainn a chruthaich EUC SoH a-mhàin (cruth ainm faidhle: WheelName_SoH_YYYYMMDD_HHMMSS.zip). Thèid slànachd na cartlainn a dhearbhadh mus tèid a tarraing a-mach.</string>
+    <string name="import_confirm_extract">Tarraing a-mach</string>
+    <string name="info_s6_req_title">R_eq — proxy luchd co-ionann</string>
+    <string name="info_req_proxy_note">Chan e strì a th\'ann an R_eq a thomhasadh tu le multimeter. Thèid a dhìonadh bho cho fada \'s a thuiteas bholtaids a\' phacaid fhad \'s a tha a\' chuibhle a\' tarraing sruth, mar sin cruinnichidh e na ceallan, na tar-churrairean cumhachd, an uèiring agus na ceangladairean ann an aon àireamh — agus gluaisidh e leis an teòthachd, staid na cosgais agus cho cruaidh \'s a shiubhail thu. Canaidh am pàipear air a bheil an aplacaid seo stèidhichte an Equivalent Load Proxy (ELP) ris airson an adhbhair seo dìreach. Làimhsich e mar chlàr-amas a chumas tu sùil air an aghaidh eachdraidh fhèin, chan e mar strì absaloideach ann an ohms.</string>
+    <string name="info_s6_req_body">Lagh Ohm: tuitidh bholtaids = sruth × strì. Nuair a tharraingeas a\' chuibhle sruth, tuitidh bholtaids a\' phacaid fo na bhiodh aig fois. Is motha an tuitidh airson an aon sruth, is àirde an strì.\n\nAirson gach turas, taghaidh an aplacaid sampallan aig astar &gt; 20 km/h le tarraing sruth brìoghmhor:\n\nR_eq = (V_idle − V_tomhaiste) / |I_bataraidh|\n\nIs e V_idle am bholtaids fois ionadail (air ath-thogail bho mhionaidean goirid sruth ìosal rè a\' turais). Is e R_eq_median meadhan gach luach gach sampall thar a\' turais.</string>
+    <string name="info_s6_vidle_title">V_idle — bholtaids ionadail gun luchd</string>
+    <string name="info_s6_vidle_body">Atharraichidh bholtaids fois bataraidh mar a thèid e a-mach (buaidh Staid na Cosgais). Bhith a\' cleachdadh aon bholtaids bho thoiseach turais a\' toirt a-steach mearachdan thar sheiseanan fada.\n\nLorgaidh an aplacaid mionaidean goirid far a bheil an sruth faisg air neoni (|I| &lt; 3 A airson co-dhiù 5 s, gun luaineachadh bholtaids obann) agus nì e eadar-dhealachadh lùb rèidh troimhe. Bheir seo bholtaids fois ionadail airson gach mionaid den turas, a\' leantainn SoC gu nàdarra gun tomhas SoC so-sgeulach.</string>
+    <string name="info_s6_mosfet_title">R_mosfet agus R_batt — a\' roinn na strì</string>
+    <string name="info_s6_arrhenius_title">Ceartachadh teòthachd gu 25°C</string>
+    <string name="info_s6_arrhenius_body">Tomhaisidh bataraidh fuar strì a-staigh nas àirde na fear teth — ged a bhiodh e foirne fallain. Gus na turasan a dhèanamh coimeasach thar ràithean, thèid R_batt a cheartachadh gu teòthachd iomraidh de 25°C.\n\nCleachdaidh an ceartachadh co-aontar Arrhenius (modail ceimigeachd stannardach airson mar a dh\'atharraicheas ìrean — agus an strì — leis an teòthachd):\n\nR_25°C = R_tomhaiste / exp((Ea/R_gas) × (1/T_vol − 1/298.15))\n\nTha Ea (lùth gnìomhachaidh) 20 kJ/mol mar bhun-tomhas, àbhaisteach airson Li-ion. Ma sgaoileas na logaichean agad co-dhiù 5°C de chaochladh teòthachd, urrainnidh don aplacaid Ea a cho-chàilearadh gu fèin-obrachail bho eachdraidh dràibhidh fhèin.</string>
+    <string name="info_s6_i2int_title">I_phase2_Int — dòs teirmeach</string>
+    <string name="info_s6_i2int_body">Nì an tomhas seo amalachadh ceàrnag an t-sruth ìre thar ùine a\' turais:\n\nI²_int = (∫ I_ìre² dt) / T_turas\n\nNìtear t-integral le riaghailt an trapezoid a\' cleachdadh nan stampaichean fìor nuair a tha iad ri fhaighinn, no tuiteam 0.1 s. Le bhith a\' ceàrnagadh an t-sruth tha e co-rèireach ri teasachadh Joule — nì dùblachadh an t-sruth ceithir-fillte den teas. Le bhith a\' normalachadh le ùine a\' turais tha turas fada socair agus turas goirid ionnsaigheach coimeasach gach turas.\n\nSeallaidh an clàr an dòs gach turas (aisil chlì) agus suim chruinnichte bhon chiad turas gu N (aisil dheas, loidhne liath briste).\n\nTha I_phase2_Int ri fhaighinn a-mhàin nuair a chlàraicheas do chlàraichear sruth ìre (EUC World no WheelLog leis a\' cholbh sin comasachichte).</string>
+    <string name="info_expand_label">Mion-fhiosrachadh teicnigeach</string>
+    <string name="info_collapse_label">Falaich am mion-fhiosrachadh</string>
+    <string name="info_s6_mosfet_tech">Nìtear R_eq_median an-còmhnaidh. Thèid a normalachadh gu 25°C tro Arrhenius gus R_eq_median_25C a thoirt seachad.\n\nNuair a tha na paramadairean MOSFET air an rèiteachadh:\n  R_mosfet(T) = R_ds(on)_25°C × (1 + α × (T − 25)) + R_uèiring\n  R_batt = max(0, R_eq_median − R_mosfet(T_bòrd))\n  R_batt_median_25C = ceartachadh Arrhenius R_batt\n\nGun rèiteachadh MOSFET, cha nìtear R_batt no R_batt_median_25C — cha gabh an còd ris R_eq ≈ R_batt.</string>
+    <string name="info_s6_i2int_tech">I²_int = (∫ I_ìre² dt) / T_turas\n\nNìtear t-integral le riaghailt an trapezoid a\' cleachdadh nan stampaichean fìor nuair a tha iad ri fhaighinn, no tuiteam 0.1 s. Le bhith a\' ceàrnagadh an t-sruth tha an tomhas co-rèireach ri teasachadh Joule (P = R·I²). Le bhith a\' normalachadh le ùine a\' turais tha turasan fada socair is goirid ionnsaigheach coimeasach gach turas.\n\nSeallaidh an clàr an dòs gach turas (aisil chlì) agus suim chruinnichte bhon chiad turas gu N (aisil dheas, loidhne liath briste).</string>
+    <string name="import_warn_title">Ion-phortaich cartlann EUC SoH</string>
+    <string name="import_warn_body">Chan urrainnear cartlainn a chaidh an às-phortadh le EUC SoH a ion-phortadh a-mhàin. Thèid a\' chartlann a dhearbhadh mus tèid a tarraing a-mach — thèid cartlann sam bith a dh\'fhàallas an dearbhadh a dhiùltadh.</string>
+    <string name="import_warn_filename_example">WheelName_SoH_YYYYMMDD_HHMMSS.zip</string>
+    <string name="import_warn_continue">Tagh cartlann</string>
+    <string name="import_extracting_title">A\' tarraing na cartlainn a-mach…</string>
+    <string name="onboarding_next">Air adhart</string>
+    <string name="onboarding_prev">Roimhe</string>
+    <string name="onboarding_finish">Crìochnaich</string>
+    <string name="onboarding_skip">Leum thairis</string>
+    <string name="onboarding_welcome_title">Fàilte gu EUC SoH Analyzer</string>
+    <string name="onboarding_welcome_body">Nì an aplacaid seo anailis air na logaichean siubhail EUC agad gus slàinte a\' bhataraidh agus dealan-chumhachd a leantainn thar ùine.\nGabhamaid cuairt ghoirid de na prìomh ghnìomhan.</string>
+    <string name="onboarding_scan_title">Sganaich na logaichean agad</string>
+    <string name="onboarding_scan_body">Briog air Ùraich gus logaichean WheelLog, EUC World agus DarknessBot a lorg air an inneal agad.\nNochdaidh na cuibhlichean a lorgar san liosta gu h-ìosal.</string>
+    <string name="onboarding_info_title">Leugh an earrann fiosrachaidh</string>
+    <string name="onboarding_info_body">Leugh an earrann fiosrachaidh gus tuigsinn ciamar a tha an aplacaid ag obair, agus dè an mion-fhiosrachadh a nì i.</string>
+    <string name="onboarding_darknessbot_title">Togail DarknessBot</string>
+    <string name="onboarding_darknessbot_body">Cuir an suidsear seo air gus faidhlichean DarknessBot (.dbb) a ghabhail a-steach san anailis.\nNota: tha cruinneas cuingealaichte aig dàta DarknessBot airson cuid de bhrandan cuibhle.</string>
+    <string name="onboarding_import_title">Ion-phortaich cartlann EUC SoH</string>
+    <string name="onboarding_import_body">Tagh cartlann EUC SoH gus dàta a ion-phortadh chun a\' fòn agad agus eachdraidh na cuibhle a ghabhail a-steach san anailis</string>
+    <string name="onboarding_analyze_title">Dèan anailis air cuibhle</string>
+    <string name="onboarding_analyze_body">Tagh cuibhle bhon liosta, an uair sin briog air a\' phutan Dèan anailis gus anailis SoH a thòiseachadh. Nochdaidh na toraidhean nuair a bhios an giullachd deiseil.</string>
+    <string name="onboarding_export_title">Às-phortaich na toraidhean agad</string>
+    <string name="onboarding_results_files_title">Mion-fhiosrachadh nam faidhlichean</string>
+    <string name="onboarding_results_files_body">Briog air a\' phutan faidhlichean gus na logaichean a thathar a\' cleachdadh / air an diùltadh airson na h-anailis a shealltainn.</string>
+    <string name="onboarding_results_charts_title">Clàran</string>
+    <string name="onboarding_results_charts_body">Briog air a\' phutan Clàran gus clàran Gaussian, Gluasad, CUSUM agus Inflexion a shealltainn airson tomhasan do chuibhle.</string>
+    <string name="onboarding_results_export_pdf_title">Às-phortaich PDF</string>
+    <string name="onboarding_results_export_pdf_body">Briog air an ìomhaigh PDF gus PDF a às-phortadh a bheir toraidhean na h-anailis ann am mion-fhiosrachadh, a\' gabhail a-steach an dàta agus gach dealbh-clàir.</string>
+    <string name="onboarding_results_export_csv_title">Às-phortaich CSV</string>
+    <string name="onboarding_results_export_csv_body">Briog air an ìomhaigh CSV gus CSV a às-phortadh le geàrr-chunntas na h-anailis.</string>
+    <string name="onboarding_results_export_archive_title">Às-phortaich a\' chartlann</string>
+    <string name="onboarding_results_export_archive_body">Briog air ìomhaigh na cartlainn gus ZIP a às-phortadh a bheir an aithis PDF, an dàta CSV agus gach dealbh-clàir.</string>
+    <string name="onboarding_results_export_share_title">Co-roinn na toraidhean</string>
+    <string name="onboarding_results_export_share_body">Cho luath \'s a ghineas tu faidhle (csv, pdf no zip), urrainnidh dhut a cho-roinn leis a\' phutan co-roinn. Co-roinnidh am putan co-roinn am faidhle mu dheireadh a chaidh a ghineadh a-mhàin</string>
+    <string name="onboarding_help_cd">Seall an stiùireadh toiseachaidh</string>
+    <string name="onboarding_export_body">An dèidh na h-anailis, urrainnidh dhut na toraidhean às-phortadh mar PDF, CSV no cartlann ZIP iomlan bho sgrìn nan toraidhean.</string>
+    <string name="onboarding_results_welcome_title">Sealladh coitcheann air na toraidhean</string>
+    <string name="onboarding_results_welcome_body">Seallaidh an sgrìn seo tomhasan SoH na cuibhle a chaidh a thaghadh.\nUrrainnidh dhut an dàta mionaideach, na clàran agus na aithisgean às-phortadh a shealltainn.</string>
+    <string name="info_s3_tech">R_pack_nominal = S × r_cell / P\n\nS = àireamh nan ceallan ann an sreath (air a dhìonadh bho bholtaids as àirde a\' phacaid)\nP = àireamh nan sreangan ceallan ann an co-shìnte (so-riaghlaichte, 1 mar bhun-tomhas)\nr_cell = strì a-staigh DC àbhaisteach airson cealla ùr den cheimigeachd a chaidh a lorg\n\nGabhaidh an luach P a shuidheachadh anns an uinneag rèiteachaidh MOSFET. Cha b\'e buaidh a thoirt air àireamhachadh na strì — an t-iomadachaidh stairsneach alarm R_nominal a-mhàin.</string>
+    <string name="info_m3_tech">R_mosfet_hot = R_ds(on)_25°C × (1 + α × (T_bòrd − 25)) + R_uèiring\n\nR_ds(on)_25°C = strì staid-air bho dhuilleag-dàta a\' MOSFET (air a cur a-steach anns na roghainnean)\nα = co-èifeachd teirmeach sreathach (0.007 /°C mar bhun-tomhas airson MOSFETan Si)\nR_uèiring = tuairmse strì na h-uèiring (so-riaghlaichte)\n\nLeis gur e cunbhalach stèidhichte a th\'ann an R_ds(on)_25°C, cha leantainn R_mosfet_hot seannachadh nan tar-churrairean. Thig fìor chrìonadh am follais mar R_eq_median ag èirigh fhad \'s a tha R_mosfet_hot a\' fuireach rèidh.</string>
+    <string name="info_s6_mosfet_body">Nìtear R_eq_median an-còmhnaidh. Thèid a normalachadh gu 25°C tro Arrhenius gus reqMedian25C a thoirt seachad — seo proxy luchd co-ionann a\' chuairt iomlain (ceallan + MOSFETan + uèiring) air a cheartachadh bhon teòthachd.\n\nNìtear R_batt (strì a\' bhataraidh air a dealachadh bhon chòrr) a-mhàin nuair a tha na paramadairean MOSFET air an rèiteachadh:\nR_mosfet(T) = R_ds(on)_25°C × (1 + α × (T − 25)) + R_uèiring\nR_batt = max(0, R_eq_median − R_mosfet(T_bòrd))\nR_batt_median_25C = ceartachadh Arrhenius R_batt\n\nGun rèiteachadh MOSFET, cha tèid R_batt no R_batt_median_25C a shealltainn. Cha gabh an còd ris R_eq ≈ R_batt — cha feuch an roinnidh e idir.</string>
+    <string name="import_reading_manifest">A\' leughadh na cartlainn…</string>
+    <string name="import_success_title">Ion-phortadh soirbheachail</string>
+    <string name="import_success_body">Cuibhle air a h-ion-phortadh: %1$s</string>
+    <string name="import_error_title">Dh\'fhàillig an t-ion-phortadh</string>
+    <string name="import_error_manifest_missing">Chan eil manifest anns a\' chartlann seo. Cha deach a cruthachadh le EUC SoH no tha a\' chartlann air a mhilleadh.</string>
+    <string name="import_error_hmac_invalid">Tha soidhnear na cartlainn neo-dhligheach. Dh\'fhaoidte gun deach a\' chartlann atharrachadh taobh a-muigh EUC SoH.</string>
+    <string name="import_error_file_corrupted">Tha aon no barrachd fhaidhlichean sa chartlann air am milleadh. Chan eil an t-suim-sheirbheis SHA-256 a\' maidseadh.</string>
+    <string name="import_error_unsupported_version">Sgrìobh dreach nas ùire den aplacaid a\' chartlann seo. Ùraich EUC SoH gus a fosgladh.</string>
+    <string name="import_error_unexpected_entry">Tha faidhle anns a\' chartlann nach do chlàraich a manifest. Dh\'fhaoidte gun deach a chur an sàs gu mì-dhligheach.</string>
+    <string name="unknown_wheel">cuibhle nach aithne</string>
+    <string name="info_s6_title">Ciamar a nìtear na tomhasan</string>
 </resources>

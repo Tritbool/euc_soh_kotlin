@@ -22,41 +22,42 @@ import android.content.Context
 import android.net.Uri
 import android.util.Log
 import io.github.eucsoh.Constants.DARKNESS_BOT
-import io.github.eucsoh.Constants.EUC_WORLD
-import io.github.eucsoh.Constants.TUXWHEEL
-import io.github.eucsoh.Constants.WHEELLOG
+import io.github.eucsoh.SohAnalyzer
+import io.github.eucsoh.android.BuildConfig
+import io.github.eucsoh.contract.ArchiveEntryNames
+import io.github.eucsoh.contract.ArchiveFileEntry
+import io.github.eucsoh.contract.ArchiveManifest
+import io.github.eucsoh.contract.ArchiveManifestCodec
+import io.github.eucsoh.contract.newContentDigest
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import java.io.File
 import java.io.FileOutputStream
-import java.io.OutputStream
-import java.security.DigestOutputStream
-import java.security.MessageDigest
+import java.io.InputStream
 import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale
 import java.util.zip.ZipEntry
 import java.util.zip.ZipOutputStream
-import io.github.eucsoh.SohAnalyzer
-import io.github.eucsoh.android.BuildConfig
-import io.github.eucsoh.android.data.model.WheelDataSource
 
 /**
- * Exports a ZIP archive with structure:
- *   Archive/
- *   ├── soh.pdf
- *   ├── EUC World/
- *   │   └── file.csv
- *   └── WheelLog/
- *       └── 11_22_33_44_55_66/
- *           └── file.csv
+ * Writes an archive: a ZIP holding the report, the source CSVs and a signed manifest.
+ *
+ * This is the Android half of the archive contract. Everything about *what the archive
+ * means* — entry names, digests, the manifest, its signature — is delegated to
+ * `io.github.eucsoh.contract`; what stays here is the Android-only part: opening [Uri]
+ * and [File] streams, choosing where the ZIP lands, and holding the key.
+ *
+ * Files are copied into the ZIP and hashed in the same pass, so peak memory is one
+ * buffer regardless of how much data an export carries.
  */
 class SohArchiveExportService(private val context: Context) {
 
     companion object {
         private val TAG = "SohArchiveExportService"
-
+        private const val COPY_BUFFER_SIZE = 8 * 1024
     }
+
     private val repackService = DarknessBotRepackService(context)
 
     suspend fun exportArchive(
@@ -67,7 +68,6 @@ class SohArchiveExportService(private val context: Context) {
         csvFile: File?,
         darknessBotEnabled: Boolean = false
     ): File = withContext(Dispatchers.IO) {
-
         val timestamp = SimpleDateFormat("yyyyMMdd_HHmmss", Locale.US).format(Date())
         val outputDir = File(
             context.getExternalFilesDir(null),
@@ -75,72 +75,37 @@ class SohArchiveExportService(private val context: Context) {
         ).also { it.mkdirs() }
 
         val zipFile = File(outputDir, "${wheelName}_SoH_${timestamp}.zip")
-        val macFolder = macAddress.replace(":", "_")
 
-        // Collect SHA256 hashes for each file written to the ZIP
         val fileEntries = mutableListOf<ArchiveFileEntry>()
 
         ZipOutputStream(FileOutputStream(zipFile)).use { zos ->
+            zos.addWithHash(pdfFile, ArchiveEntryNames.reportPdf(wheelName, macAddress))
+                ?.let { fileEntries += it }
 
-            // 1. soh.pdf
-            val pdfEntryName = "soh-${wheelName}-${macAddress}.pdf"
-            fileEntries += zos.addFileWithHash(pdfFile, pdfEntryName)
-            // soh.csv si fourni
             csvFile?.let {
-                val csvEntryName = "soh_stats-${wheelName}-${macAddress}.csv"
-                fileEntries += zos.addFileWithHash(it, csvEntryName)
+                zos.addWithHash(it, ArchiveEntryNames.statsCsv(wheelName, macAddress))
+                    ?.let { entry -> fileEntries += entry }
             }
 
-
-            // 2. CSV files groupés par source
             fileReports
-                .filter { it.accepted && it.source != DARKNESS_BOT}
+                .filter { it.accepted && it.source != DARKNESS_BOT }
                 .forEach { report ->
-                    val entryPath = when {
-                        report.source == EUC_WORLD -> "EUC World/${report.fileName}"
-                        report.source == TUXWHEEL -> "TuxWheel/$macFolder/${report.fileName}"
-                        report.source == WHEELLOG  -> "WheelLog/$macFolder/${report.fileName}"
-                        else                         -> "Other/${report.fileName}"
-                    }
+                    val entryName = ArchiveEntryNames.sourceCsv(report.source, macAddress, report.fileName)
                     try {
-                        val inputStream = when {
-                            report.path.startsWith("content://") -> {
-                                try {
-                                    context.contentResolver.openInputStream(Uri.parse(report.path))
-                                } catch (e: SecurityException) {
-                                    Log.w(TAG, "No permission for ${report.path}: ${e.message}")
-                                    null
-                                }
-                            }
-                            report.path.startsWith("file://") ->
-                                java.io.File(Uri.parse(report.path).path!!).inputStream()
-                            else ->
-                                java.io.File(report.path).takeIf { it.canRead() }?.inputStream()
-                        }
-
-
-                        inputStream?.use { input ->
-                            val digest = MessageDigest.getInstance("SHA-256")
-                            zos.putNextEntry(ZipEntry(entryPath))
-                            val digestOut = DigestOutputStream(zos as OutputStream, digest)
-                            input.copyTo(digestOut)
-                            digestOut.flush()
-                            zos.closeEntry()
-                            val sha256 = digest.digest().joinToString("") { "%02x".format(it) }
-                            fileEntries += ArchiveFileEntry(name = entryPath, sha256 = sha256)
-                        }
+                        openReportStream(report)?.use { input ->
+                            fileEntries += zos.addWithHash(input, entryName)
+                        } ?: Log.w(TAG, "Skipped ${report.fileName}: not readable")
                     } catch (e: Exception) {
-                        Log.w("SohArchiveExport", "Skipping ${report.fileName}: ${e.message}")
+                        Log.w(TAG, "Skipping ${report.fileName}: ${e.message}")
                     }
                 }
 
-            // 3. .dbb repack (only when DarknessBot data was used)
             if (darknessBotEnabled) {
                 try {
                     val dbbTempDir = File(context.cacheDir, "dbb_repack_tmp").also { it.mkdirs() }
                     val dbbFile = repackService.repack(dbbTempDir, macAddress)
                     if (dbbFile != null) {
-                        fileEntries += zos.addFileWithHash(dbbFile, dbbFile.name)
+                        zos.addWithHash(dbbFile, dbbFile.name)?.let { fileEntries += it }
                         Log.d(TAG, "Added .dbb to archive: ${dbbFile.name}")
                     }
                 } catch (e: Exception) {
@@ -148,35 +113,70 @@ class SohArchiveExportService(private val context: Context) {
                 }
             }
 
-            // 4. Build manifest, compute HMAC, write manifest.json as last entry
-            val manifest = ArchiveManifest(
-                appVersionCode = BuildConfig.VERSION_CODE,
-                wheelMac = macAddress,
-                files = fileEntries
-            ).let { m -> m.copy(hmac = m.computeHmac(ArchiveHmacKey.SECRET)) }
+            // Entries are sorted before signing so exporting the same data twice
+            // produces the same manifest; the signature covers list order.
+            val manifest = ArchiveManifestCodec.sign(
+                ArchiveManifest(
+                    app = ArchiveManifest.APP_EUC_SOH,
+                    appVersionCode = BuildConfig.VERSION_CODE,
+                    wheelMac = macAddress,
+                    files = fileEntries
+                ).withEntriesSortedByName(),
+                ArchiveHmacKey.SECRET
+            )
 
-            val manifestBytes = manifest.toJson().toByteArray(Charsets.UTF_8)
-            zos.putNextEntry(ZipEntry("manifest.json"))
-            zos.write(manifestBytes)
+            // Last entry, and never listed in its own file list: a document cannot
+            // contain the hash of itself.
+            zos.putNextEntry(ZipEntry(ArchiveEntryNames.MANIFEST))
+            zos.write(ArchiveManifestCodec.toJson(manifest).encodeToByteArray())
             zos.closeEntry()
-            Log.d(TAG, "Manifest written: ${fileEntries.size} file entries, hmac=${manifest.hmac.take(16)}...")
-
+            Log.d(TAG, "Manifest written: ${manifest.files.size} entries, hmac=${manifest.hmac.take(16)}...")
         }
 
         zipFile
     }
 
     /**
-     * Adds a file to the ZIP and returns its SHA256 hash for the manifest.
+     * Opens whatever the report points at: a SAF row, a `file://` URI or a plain path.
+     * Returns null when the app no longer holds permission for it.
      */
-    private fun ZipOutputStream.addFileWithHash(file: File, entryName: String): ArchiveFileEntry {
-        val digest = MessageDigest.getInstance("SHA-256")
+    private fun openReportStream(report: SohAnalyzer.FileReport): InputStream? = when {
+        report.path.startsWith("content://") -> try {
+            context.contentResolver.openInputStream(Uri.parse(report.path))
+        } catch (e: SecurityException) {
+            Log.w(TAG, "No permission for ${report.path}: ${e.message}")
+            null
+        }
+
+        report.path.startsWith("file://") -> File(Uri.parse(report.path).path!!).inputStream()
+        else -> File(report.path).takeIf { it.canRead() }?.inputStream()
+    }
+
+    /** Copies [file] in as [entryName], returning its manifest entry, or null if unreadable. */
+    private fun ZipOutputStream.addWithHash(file: File, entryName: String): ArchiveFileEntry? = try {
+        file.inputStream().use { addWithHash(it, entryName) }
+    } catch (e: Exception) {
+        Log.w(TAG, "Skipping $entryName: ${e.message}")
+        null
+    }
+
+    /**
+     * Copies [source] into the ZIP as [entryName], hashing while it writes.
+     *
+     * The digest is fed from the same bytes handed to the ZIP, so what the manifest
+     * records is exactly what the entry holds.
+     */
+    private fun ZipOutputStream.addWithHash(source: InputStream, entryName: String): ArchiveFileEntry {
+        val digest = newContentDigest()
         putNextEntry(ZipEntry(entryName))
-        val digestOut = DigestOutputStream(this as OutputStream, digest)
-        file.inputStream().use { it.copyTo(digestOut) }
-        digestOut.flush()
+        val buffer = ByteArray(COPY_BUFFER_SIZE)
+        while (true) {
+            val read = source.read(buffer)
+            if (read < 0) break
+            write(buffer, 0, read)
+            digest.update(buffer, 0, read)
+        }
         closeEntry()
-        val sha256 = digest.digest().joinToString("") { "%02x".format(it) }
-        return ArchiveFileEntry(name = entryName, sha256 = sha256)
+        return ArchiveFileEntry(name = entryName, sha256 = digest.hexDigest())
     }
 }

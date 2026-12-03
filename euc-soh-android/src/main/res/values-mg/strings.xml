@@ -134,4 +134,150 @@
     <string name="mosfet_current_nparallel">Parallel: %1$dP</string>
     <string name="analyzing_phase">Analyzing</string>
     <string name="calibrating_phase">Calibrating</string>
+    <string name="analyze_button_mock">Manazava</string>
+    <string name="info_title">Momba an\'i EUC SoH</string>
+    <string name="offline_claim">Ny tsy fampitahirana voalohany</string>
+    <string name="offline_claim_exlain">Mifantoka amin\'ny famakiana ny statistika avy amin\'ny famakiana ny rakitra EUC any an-toerana i EUC SoH. Ny rehetra dia miseho ary mitoetra eo amin\'ny fitaovanao.</string>
+    <string name="offline_claim_text" formatted="false">Miasa 100% tsy misy aterineto i EUC SoH</string>
+    <string name="offline_claim_b1">Tsy misy fanangonana angona</string>
+    <string name="offline_claim_b2">Tsy misy fifanakalozana aterineto</string>
+    <string name="offline_claim_b3">Tsy misy rindrambaiko mihidy</string>
+    <string name="offline_claim_b4">Tsy misy ampahany fahatelo</string>
+    <string name="info_s1_title">Ny ataon\'ity fitaovana ity — sy ny tsy ataony</string>
+    <string name="info_s1_does">Mamaky ny rakitra CSV nataon\'i WheelLog na EUC World i EUC SoH ary manaraka ny fihaton\'ny paketr\'ny baterynao mandritra ny anarivony kilometatra. Ny fanontaniany lehibe: saingy lasa sarotra kokoa ny mamela ny kuràna hamaky ny pakete? Toy ny batery AA efa antitra izay manome 1.5 V ihany fa tsy mahazava LED mamiratra intsony, ny pakete EUC mandeha antitra dia very ny fahaizany manome ny kuràna tsara — mianjera bebe kokoa ny voltaika eo ambany entana, miakatra ny hafanana. Mametra ny fiovan\'izany i EUC SoH dingana manaraka dingana ary mampitony rehefa mahatratra ny marika tena ilaina izy.</string>
+    <string name="info_s1_does_not_title">Ny TSA ataony:</string>
+    <string name="info_s1_limit1">Tsy manambany ny fiainany marina izy.</string>
+    <string name="info_s1_limit2">Tsy manolo ny fitsapana an-tanana (oscilloscope, fihozongozona feno/empty controlena, na fitaovana diagnosis BMS — rafitra fitantanana ny batery).</string>
+    <string name="info_s1_limit3">Tsy mampitahy ny kodiana miny amin\'ny olona hafa — ny kodiana tsirairay no fotony tenany.</string>
+    <string name="info_s1_limit4">Mifandraika ny marika, fa tsy tokana: ny R_eq ambony dia tsy midika fa ratsy ny batery irery — fa io io no niova avy amin\'ny fotony tenany ihany. Ary fototra mahitsy ny R_eq, fa tsy rezistansa voametraka: avy amin\'ny elanelan\'ny nianjaran\'ny voltaiky ny pakete eo ambany entana no faminaniana azy, koa vakio izy ho toy ny isa mampiseho ny fahasarotana mamela ny kuràna hamaky ny herin\'ny herinaratra manontolo, fa tsy ho ohm azonao hamarinina amin\'ny multimeter.</string>
+    <string name="info_s2_title">Ahoana ny fihetsika amin\'ny vokany</string>
+    <string name="info_s2_intro">Mampitahy ny dingana vaovao tsirairay amin\'ny tantaran\'izay kodiana io ny alarmy. Manisa ny salanisa sy ny fiparitahan\'ny mahazatra avy amin\'ny dingana rehetra lasa ny fampiharana, ary manamarika ny elanelan\'ny sanda farany amin\'izay fototra:</string>
+    <string name="info_s2_alarm_danger_label">Loza — tsy mahazatra mazava</string>
+    <string name="info_s2_alarm_danger_desc">Lavitra dia lavitra amin\'ny sehatra mahazatra ho an\'izay kodiana io ny sanda. Ampiheno ny fitondra mandrisika (haingana mahery, fitondra amin\'ny batery kely), zahio ny connecteur, ary mieritrereta ny fanadihadiana matihanina alohan\'ny dia lava na inona na inona.</string>
+    <string name="info_s2_alarm_orange_label">Tandremo — fiovan\'ny voalohany</string>
+    <string name="info_s2_alarm_orange_desc">Miala amin\'ny fotony ny sanda. Tsy misy maika, fa mendrika hanaraka azy. Zahio matetika kokoa.</string>
+    <string name="info_s2_alarm_green_label">Mahazatra — ao anaty sehatra natao ho</string>
+    <string name="info_s2_alarm_green_desc">Ny fomba fanao ao anaty sehatra natao ho an\'ny tantaran\'izay kodiana io.</string>
+    <string name="info_s2_action">Rehefa mandeha ny alarmy loza amin\'ny R_eq na R_batt: aloha ny fitondra amin\'ny batery efa kenitra, aloha ny fitondra mahery mandeha (hantsy mahery, entana mavesatra). Ampasao ny grafika trend sy CUSUM (algorithme statistika izay mahita ny fotoana lasa tena ilaina ny fiovan\'ny kelikely) hitondrana ny nifotohana ny fahalovana.</string>
+    <string name="info_s3_title">Ahoana no fahalalan\'ny fampiharana ny endrik\'ny rezistansa « mahazatra »</string>
+    <string name="info_s3_intro">Hamantarana raha mety hampitony ny rezistansanao, mila fototra ny fampiharana: inona no hametraky ny pakete vaovao salama amin\'ny karazany mitovy? Mamino izany ho azy izy avy amin\'ny voltaika ambony indrindra hita tao amin\'ny rakitrao — tsy mila manoratra ny modely sela amin-tanana. Ny voltaiky ny pakete avo kokoa dia midika sela maromaro kokoa andaniny, izay midika rezistansa feno avo kokoa.\n\nAvy amin\'izay voltaika ambony izay, manisa ny isan\'ny sela andaniny ny fampiharana ary mitady rezistansa anatiny mahazatra ho an\'ny sela vaovao amin\'izay simika (endrika 18650 na 21700) avy amin\'ny takelaka angona azo atao.</string>
+    <string name="info_s3_formula">R_pack_nominal = S × r_cell / P\n\nahany S = isan\'ny sela andaniny, P = isan\'ny sela ampitahina (azo ovaina, 1 ho default)</string>
+    <string name="info_s3_detail">Miasa ho toy ny tambajotra famelomana tokana ny sanda fototra ity: na dia nanome ambony foana aza ny kodiana (ko efa niasa ny fototra statistika), dia mandeha ny alarmy raha mahatratra mpitombo azo ovaina ny R_eq amin\'ny sanda natao ho an\'ny pakete vaovao (1,8× ho default). Izany dia mahazo ny kodiana efa nihoatra vao vao nanomboka nanoratra ianao.</string>
+    <string name="info_s3_example_title">Ohatra</string>
+    <string name="info_s3_example">Manana sela 24S ny kodiana 100V matetika. Raha r_cell = 80 mΩ (21700 vaovao) sy P = 1: R_nominal = 24 × 0.080 / 1 = 1.92 Ω. Ny R_eq_median voametraka 3.5 Ω dia ho ~1.8× ny nominal, mandeha ny alarmy tokana.</string>
+    <string name="info_s3_note">Azo apetaka amin\'ny box configuration MOSFET ny sanda P (faritra \"N sela ampitahina\"). Tsy misy fiantraikany amin\'ny famakiana ny rezistansa — ny mpitombo ny mariky ny alarmy R_nominal ihany.</string>
+    <string name="info_s4_title">Fomba fanao lehibe sy ahoana no famakiana azy</string>
+    <string name="info_m1_name">R_eq_median (mΩ)</string>
+    <string name="info_m1_desc">Ny isa salama lehibe — isa fototra, fa tsy rezistansa azonao hametraka amin\'ny multimeter. Manaraka ny fahery nataon\'ny herin\'ny herinaratra manontolo mba hanohitra ny fitsetran\'ny kuràna mandritra ny dingana — toy ny korontana ao anaty fantsona. Avo kokoa = rezistansa bebe kokoa = voltaika bebe kokoa very eo ambany entana = elanelana famelomana kely kokoa.\n\nNovoay ho toy ny median\'ny ohatra rehetra haingana ambony sy entana ambony ao anaty dingana.</string>
+    <string name="info_m1_interp">Izy no mpandeha alarmy lehibe ny R_eq_median. Maka ny fahalovana na ahoany no iaviany — sela, transistors herinaratra (MOSFET), na tariby — fa tsy lazany aminao izay very.\n\nHametraka ny fiovana: ny SAG sy R_batt miakatra dia manondro ny sela; ny temp_board_max miakatra ary SAG toerana manondro ny MOSFET. Ny fomba fanao hafa dia manazava izay fohifohin\'ny R_eq_median.</string>
+    <string name="info_m2_name">R_batt_median_25C (mΩ)</string>
+    <string name="info_m2_desc">Ny rezistansan\'ny sela ihany — ny attran\'ny transistors herinaratra (MOSFET) sy ny tariby voafeso. Voamarina avy amin\'ny hafanana ka hatramin\'ny 25°C mba ho tahiry ny dingana ririnina sy fahavaratra.\n\nAzo ihany raha nanoratra ny parameatra MOSFET tao amin\'ny settings ianao. Raha tsy izany, dia aseho R_eq_median_25C amin\'ny place — ahitany ny rafitra manontolo.</string>
+    <string name="info_m2_interp">Fiakarana kelikely mandritra ny an-jatony dingana = fahatapahan\'ny sela mahazatra. Tsambohopana tampoka = mety very sela, connecteur ratsy, na very BMS (rafitra fitantanana ny batery). Mitovy raha ny R_eq miakatra = tsara ny sela, jereo ny MOSFET na ny tariby.</string>
+    <string name="info_m3_name">R_mosfet_hot (mΩ)</string>
+    <string name="info_m3_desc">Ny rezistansa heverina amin\'ny transistors herinaratra (MOSFET) amin\'ny hafanan\'ny asany. Voaisa avy amin\'ny rezistansa état-on amin\'ny takelaka angona nataonao, natao ho arakaraka ny fiakaran\'ny rezistansa amin\'ny hafanana. Modely miorina izy — tsy hafa arakaraka ny fahatapahan\'ny transistors.</string>
+    <string name="info_m3_interp">Satria konstanta miorina ny R_ds(on)_25°C ao anaty modely, dia tsy manaraka mivantana ny fahatapahan\'ny MOSFET ny R_mosfet_hot. Izay voky dia ny fiovan\'ny hafanana manodidina izay fototra miorina.\n\nNy fahalovana marina amin\'ny MOSFET (rezistansa état-on niakatra noho ny fialan\'ny oxyde, sasana amin\'ny tariby fampifandraisana, sns) dia haseho amin\'ny R_eq_median miakatra arakaraka ny fotoana — fa tsy amin\'ny R_mosfet_hot irery.\n\nNy sary diagnosis amin\'ny fahatapahan\'ny MOSFET dia: R_eq median mandeha ambony + temp_board_max miakatra amin\'ny toe-javatra herinaratra mitovy + SAG mitoetra toerana (sela mbola salama). Raha ny SAG sy R_batt miakatra koa, dia lehibe kokoa ny fahalovana.</string>
+    <string name="info_m4_name">sag_95p / sag_max (V)</string>
+    <string name="info_m4_desc">Ny fianjarian\'ny voltaika eo ambany entana mahery. Toy ny fanosorana vera rano mafy: ny pakete mandeha antitra dia mila miasa bebe kokoa hamela ny kuràna mitovy, ary mianjera bebe kokoa ny voltaika. Voametraka ho toy ny elanelana eo amin\'ny voltaiky ny fitsaharana sy ny voltaika marina mandritra ny fotoana fitakiana ambony.</string>
+    <string name="info_m4_interp">Manakely ny elanelana eo amin\'ny voltaika marina sy ny mariky ny fanapahana ny firmware ny sag ambony. Loza indrindra amin\'ny batery kely na amin\'ny andro mangatsiaka — mety hapaheriny ny herinaratra ny firmware tampoka mandritra ny haingana mahery.</string>
+    <string name="info_m5_name">v_min_strong (V)</string>
+    <string name="info_m5_desc">Ny voltaika ambany indrindra narahin\'ny pakete nandritra ny fotoana entana mahery. Ny elanelany amin\'ny mariky ny fanapahana ny firmware, no elanelana azonao alohan\'ny fanapahana herinaratra tampoka.</string>
+    <string name="info_m5_interp">Mihena arakaraka ny fotoana = ny elanelana famelomana mihena. Ny sanda mianjera ambany noho ny mariky ny fanapahana ny firmware dia midika fa mety ny fanapahana herinaratra tampoka eo ambany haingana mahery.</string>
+    <string name="info_m6_name">temp_board_max (°C)</string>
+    <string name="info_m6_desc">Ny hafanana ambony indrindra narahin\'ny tabilao\'ny mpifehy nandritra ny dingana. Ampasao ho toy ny fototra amin\'ny hafanana ao anatin\'ny transistors herinaratra, izay miasa mafana kokoa noho ny tampon\'ny tabilao fa tsy azo mametraka mivantana avy amin\'ny rakitra.</string>
+    <string name="info_m6_interp">Ny trend mandeha ambony amin\'ny herin\'ny fitondra mitovy dia midika fa mameno haingana kokoa ny hafanana noho ny taloha — marika amin\'ny fampitahana hafanana efa lo (pate termika maina, transistors mandeha antitra). Ny hafanana ambony mandeha dia manafaingana ny fahatapahan\'ny.</string>
+    <string name="info_m7_name">i_95p / i_max (A)</string>
+    <string name="info_m7_desc">Ny fahery natao ho an\'ny pakete amin\'ny wàll herinaratra. Kuràna ambony = fahery ambony amin\'ny sela sy amin\'ny transistors herinaratra.</string>
+    <string name="info_m7_interp">Manondro ny fotoana fitondra mandrisika tsy mahazatra ny alarmy amin\'ireo fomba fanao ireo (haingana ambony, tany hantsy). Manafaingana ny fahalovan\'ny batery sy ny MOSFET ny kuràna ambony.</string>
+    <string name="info_footer">Rindrambaiko fikarohana open-source i EUC SoH. Ny vokany dia sary ihany. Omeo ny famelomana foana ary konsulta ny matihanina mahay ho an\'ny fanapahan-kevitra fikojokojana.</string>
+    <string name="info_m8_name">I_phase2_Int (A²·s/km)</string>
+    <string name="info_m8_desc">Fametrana ny entana termika feno napetraka amin\'ny dingana herinaratra isan-dingana. Ny fikaokaponana ny kuràna dia mampikarapolo ny hafanana (fiantraikan\'ny kuràna²) — koa ny fotoana fohy mandrisika dia mety hitatitra lanja termika bebe kokoa noho ny lava milamina. Natao ho arakaraka ny kilometatra ho an\'ny fampitahana marina eo amin\'ny dingana.</string>
+    <string name="info_m8_interp">Dingana iray ny poenta tsirairay. Ny spike dia midika fa nandrisika amin\'ny herinaratra izay fotoana. Mameno ny dose termika feno avy amin\'ny dingana 1 ka hatramin\'ny anio ny tsipika voasaraka (ahoavana ankavanana) — ampiasao izany hamakany ny tantaran\'ny fahery manontolo amin\'ny kodiana.\n\nAzo ihany rehefa manoratra ny kuràan\'ny phase ny fampiharana rakitrao (EUC World na WheelLog amin\'izay kolonina voaena).</string>
+    <string name="info_s5_title">Famakiana ny grafika: ohatra</string>
+    <string name="info_graph_ok_title">Endrika mahazatra — kodiana toerana</string>
+    <string name="info_graph_ok_desc">Miolikolika manodidina fototra mitovy ny R_eq_median mandritra ny anarivony kilometatra. Mitoetra ao anaty fehibo maitso-mangoro ny poenta tsy misy trend mandeha ambony. Izany no endrik\'ny pakete salama toerana.</string>
+    <string name="info_graph_ko_title">Endrika tsy mahazatra — fiovana mazava</string>
+    <string name="info_graph_ko_desc">Miakatra tsy tapaka avy ~0.12 Ω ka mihoatra 0.40 Ω mandritra ny 27 000 km ny R_eq_median, mandalo ny fehibo tandremana ary farany ny mariky ny Loza. Spike mahery ny fotoana farany. Fahalovana manafaingana izany — ny hafainganam-pandehan\'ny fiakarana dia tena ilaina tahaka ny sanda tokana.</string>
+    <string name="info_graph_legend_green">Tsipika maitso: fehibo −1σ (ambany noho ny salanisa)</string>
+    <string name="info_graph_legend_orange">Tsipika mangoro: marika +1σ (tandremana voalohany)</string>
+    <string name="info_graph_legend_red">Tsipika mena voasaraka: mariky ny Loza (µ + 2σ na tokana)</string>
+    <string name="files_open_with">Sokafy amin\'ny…</string>
+    <string name="darknessbot_toggle_label">Ampidiro ny rakitra DarknessBot (.dbb)</string>
+    <string name="darknessbot_warning_title">Angona DarknessBot — fahamarinana voafetra</string>
+    <string name="darknessbot_warning_body">Tsy manavaka ny kuràan\'ny phase sy ny kuràan\'ny batery i DarknessBot. Raha mampiseho ny kuràan\'ny phase ny kodiana (Gotway/Begode indrindra), dia diso amin\'ny fizika ny famakiana R_eq sy R_batt.\n\nEnao ho an\'ny fikarohana ihany — aza ampiasao hamantarana ny toe-piainan\'ny batery marina.</string>
+    <string name="darknessbot_warning_confirm">Enao na misy aza</string>
+    <string name="darknessbot_warning_cancel">Aoka</string>
+    <string name="import_archive_button">Import ny archive</string>
+    <string name="import_confirm_title">Import ny archive</string>
+    <string name="import_confirm_file">Rakitra: %1$s</string>
+    <string name="import_confirm_wheel_mac">MAC amin\'ny kodiana: %1$s</string>
+    <string name="import_confirm_file_count">Rakitra ao anaty archive: %1$d</string>
+    <string name="import_confirm_no_manifest">Tsy misy manifest marina ao anaty archive ity. Tsy i EUC SoH no namorona azy.</string>
+    <string name="import_confirm_warning">Import ny archive nataon\'i EUC SoH ihany (endrik\'ny anaran\'ny rakitra: WheelName_SoH_YYYYMMDD_HHMMSS.zip). Hozahina ny fahamarinan\'ny archive alohan\'ny fanesorana.</string>
+    <string name="import_confirm_extract">Esory</string>
+    <string name="info_s6_req_title">R_eq — fototra ho an\'ny entana mitovy</string>
+    <string name="info_req_proxy_note">Tsy rezistansa azonao hametraka amin\'ny multimeter ny R_eq. Avy amin\'ny elanelan\'ny nianjaran\'ny voltaiky ny pakete raha mihidy ny kuràna ny kodiana no faminaniana azy, koa mampivory ny sela, ny transistors herinaratra, ny tariby ary ny connecteur ho isa tokana — ary mihetsika koa amin\'ny hafanana, ny toe-piainan\'ny feno ary ny fahery nataonao. Ny taratasy ilazan\'ny fampiharana ity dia manao azy ho Equivalent Load Proxy (ELP) noho izany antony izany. Ataovy ho toy ny isa arahanao amin\'ny tantaranao manokana, fa tsy ho toy ny rezistansa tokana amin\'ny ohm.</string>
+    <string name="info_s6_req_body">Làlan\'i Ohm: fianjariana ny voltaika = kuràna × rezistansa. Rehefa mihidy kuràna ny kodiana, dia mianjera ambany noho ny raha fitsaharana ny voltaiky ny pakete. Ny lehibe kokoa ny fianjariana ho an\'ny kuràna mitovy, no ambony kokoa ny rezistansa.\n\nHo an\'ny dingana tsirairay, misafidy ny ohatra amin\'ny hafainganam-pandeha &gt; 20 km/h amin\'ny fidiran\'ny kuràna tena ilaina ny fampiharana:\n\nR_eq = (V_idle − V_voametraka) / |I_batery|\n\nNy voltaiky ny fitsaharana any an-toerana ny V_idle (novarina avy amin\'ny fotoana fohin\'ny kuràna ambany nandritra ny dingana). Ny median\'ny sanda rehetra isan-ohatra manerana ny dingana ny R_eq_median.</string>
+    <string name="info_s6_vidle_title">V_idle — voltaika any an-toerana tsy misy entana</string>
+    <string name="info_s6_vidle_body">Miova arakaraka ny fivoahana ny voltaiky ny fitsaharan\'ny batery (fiantraikan\'ny State of Charge). Ny fampiasana voltaika tokana avy amin\'ny fiandohan\'ny dingana dia haterin\'ny diso mandritra ny fotoana lava.\n\nMahita ny fotoana fohy izay saingy zero ny kuràna (|I| &lt; 3 A ho an\'ny 5 s farafahakeliny, tsy misy fiovana tampoka amin\'ny voltaika) ny fampiharana ary manao ny boribory milamina mamaky azy. Manome ny voltaiky ny fitsaharana any an-toerana ho an\'ny fotoana tsirairay amin\'ny dingana izany, manaraka ny SoC ho azy tsy misy fametrahana SoC mazava.</string>
+    <string name="info_s6_mosfet_title">R_mosfet sy R_batt — fizarana ny rezistansa</string>
+    <string name="info_s6_arrhenius_title">Fanamarinana ny hafanana ka hatramin\'ny 25°C</string>
+    <string name="info_s6_arrhenius_body">Manome rezistansa anatiny avo kokoa ny batery mangatsiaka noho ny mafana — na dia ao anaty fahasalamana feno aza. Mba ho tahiry ny dingana eo amin\'ny fizarana taona, dia voamarina ka hatramin\'ny 25°C ny R_batt.\n\nMampiasa ny equation Arrhenius ny fanamarinana (modely simika mahazatra ho an\'ny fomba fiovan\'ny hafainganam-pandeha — sy ny rezistansa — amin\'ny hafanana):\n\nR_25°C = R_voametraka / exp((Ea/R_gas) × (1/T_voameraka − 1/298.15))\n\n20 kJ/mol ho default ny Ea (angona activation), mahazatra ho an\'ny Li-ion. Raha mamokatra 5°C farafahakeliny amin\'ny fiovan\'ny hafanana ny rakitrao, dia afaka manamarina ny Ea ho azy ny fampiharana avy amin\'ny tantaran\'ny fitondranao manokana.</string>
+    <string name="info_s6_i2int_title">I_phase2_Int — dose termika</string>
+    <string name="info_s6_i2int_body">Mamory ny torin\'ny kuràan\'ny phase mandritra ny faharetan\'ny dingana ity fomba fanao ity:\n\nI²_int = (∫ I_phase² dt) / T_dingana\n\nVoaisa amin\'ny lalàn\'ny trapeze ny intégrale amin\'ny fampiasana ny fotoana marina raha azo, na fihenan\'ny 0.1 s. Ny fanaovana torin\'ny kuràna dia mampitovy azy amin\'ny fanafanana Joule — ny fikaokaponana ny kuràna dia mampikarapolo ny hafanana. Ny fanaovana arakaraka ny faharetan\'ny dingana dia mampitahy ny dingana lava milamina sy ny fotoana fohy mandrisina ho an\'ny dingana tsirairay.\n\nMampiseho ny dose isan-dingana (ahoavana ankavia) sy ny isa mameno avy amin\'ny dingana 1 ka hatramin\'ny N (ahoavana ankavanana, tsipika volomboasary voasaraka) ny grafika.\n\nAzo ihany ny I_phase2_Int rehefa manoratra ny kuràan\'ny phase ny mpandrakitrao (EUC World na WheelLog amin\'izay kolonina voaena).</string>
+    <string name="info_expand_label">Antsipiriany teknika</string>
+    <string name="info_collapse_label">Afenony ny antsipiriany</string>
+    <string name="info_s6_mosfet_tech">Voaisa foana ny R_eq_median. Natao ho amin\'ny 25°C amin\'ny Arrhenius mba hanome R_eq_median_25C.\n\nRehefa voafaritra ny parameatra MOSFET:\n  R_mosfet(T) = R_ds(on)_25°C × (1 + α × (T − 25)) + R_tariby\n  R_batt = max(0, R_eq_median − R_mosfet(T_tabilao))\n  R_batt_median_25C = fanamarinana Arrhen\'ny R_batt\n\nTsy misy configuration MOSFET, dia tsy voaisa ny R_batt na R_batt_median_25C — tsy mino R_eq ≈ R_batt ny code.</string>
+    <string name="info_s6_i2int_tech">I²_int = (∫ I_phase² dt) / T_dingana\n\nVoaisa amin\'ny lalàn\'ny trapeze ny intégrale amin\'ny fampiasana ny fotoana marina raha azo, na fihenan\'ny 0.1 s. Ny fanaovana torin\'ny kuràna dia mampitovy ny fomba fanao amin\'ny fanafanana Joule (P = R·I²). Ny fanaovana arakaraka ny faharetan\'ny dingana dia mampitahy ny dingana lava milamina sy ny fohy mandrisika ho an\'ny dingana tsirairay.\n\nMampiseho ny dose isan-dingana (ahoavana ankavia) sy ny isa mameno avy amin\'ny dingana 1 ka hatramin\'ny N (ahoavana ankavanana, tsipika volomboasary voasaraka) ny grafika.</string>
+    <string name="import_warn_title">Import ny archive EUC SoH</string>
+    <string name="import_warn_body">Ny archive nataon\'i EUC SoH ihany no azo atao. Hozahina ny archive alohan\'ny fanesorana — ny archive rehetra tsy mahomby amin\'ny fanamarinana dia hala.</string>
+    <string name="import_warn_filename_example">WheelName_SoH_YYYYMMDD_HHMMSS.zip</string>
+    <string name="import_warn_continue">Safidy archive</string>
+    <string name="import_extracting_title">Manesorana ny archive…</string>
+    <string name="onboarding_next">Manaraka</string>
+    <string name="onboarding_prev">Mialoha</string>
+    <string name="onboarding_finish">Vita</string>
+    <string name="onboarding_skip">Anasakana</string>
+    <string name="onboarding_welcome_title">Tongasoa ao anaty EUC SoH Analyzer</string>
+    <string name="onboarding_welcome_body">Manazava ny rakitry ny dia EUC ao anaty fitaovanao ity fampiharana ity hanaraka ny fahasalaman\'ny batery sy ny electronics herinaratra arakaraka ny fotoana.\nAndao hitsidika fohy ny endri-javatra lehibe.</string>
+    <string name="onboarding_scan_title">Skaopy ny rakitrao</string>
+    <string name="onboarding_scan_body">Tsindrio Havaozina hitady ny rakitra WheelLog, EUC World ary DarknessBot ao anaty fitaovanao.\nHiseho ao anaty lisitra ambany ny kodiana hita.</string>
+    <string name="onboarding_info_title">Vakio ny fizarana fampahalalana</string>
+    <string name="onboarding_info_body">Vakio ny fizarana fampahalalana mba hataony ny fomba fiasan\'ny fampiharana, sy izay isainy amin\'ny antsipiriany.</string>
+    <string name="onboarding_darknessbot_title">Toggle DarknessBot</string>
+    <string name="onboarding_darknessbot_body">Enoy ity switch ity mba hampidirana ny rakitra DarknessBot (.dbb) ao anaty famakiana.\nNote: voafetra ny fahamarinan\'ny angona DarknessBot ho an\'ny marika kodiana sasany.</string>
+    <string name="onboarding_import_title">Import ny archive EUC SoH</string>
+    <string name="onboarding_import_body">Safidio archive EUC SoH hampidirana angona ao anaty telefaoninao sy hampidirana ny tantaran\'ny kodiana ao anaty famakiana</string>
+    <string name="onboarding_analyze_title">Manazava kodiana</string>
+    <string name="onboarding_analyze_body">Safidio kodiana avy amin\'ny lisitra, avy eo tsindrio ny bokotra Manazava hanomboka ny famakiana SoH. Hiseho ny vokany rehefa vita ny fanodinana.</string>
+    <string name="onboarding_export_title">Export ny vokanao</string>
+    <string name="onboarding_results_files_title">Antsipiriany ny rakitra</string>
+    <string name="onboarding_results_files_body">Tsindrio ny bokotra rakitra haseho ny rakitra ampiasaina / ehalo ho an\'ny famakiana.</string>
+    <string name="onboarding_results_charts_title">Grafika</string>
+    <string name="onboarding_results_charts_body">Tsindrio ny bokotra Grafika haseho ny grafika Gaussian, Trend, CUSUM ary Inflexion ho an\'ny fomba fanaon\'ny kodiana.</string>
+    <string name="onboarding_results_export_pdf_title">Export PDF</string>
+    <string name="onboarding_results_export_pdf_body">Tsindrio ny sary PDF hanafaka PDF ahitana ny vokan\'ny famakiana amin\'ny antsipiriany, anisan\'izany ny angona sy ny sary grafika rehetra.</string>
+    <string name="onboarding_results_export_csv_title">Export CSV</string>
+    <string name="onboarding_results_export_csv_body">Tsindrio ny sary CSV hanafaka CSV misy ny fifangaroan\'ny famakiana.</string>
+    <string name="onboarding_results_export_archive_title">Export ny archive</string>
+    <string name="onboarding_results_export_archive_body">Tsindrio ny sary archive hanafaka ZIP ahitana ny rapport PDF, ny angona CSV ary ny sary grafika rehetra.</string>
+    <string name="onboarding_results_export_share_title">Sarahana ny vokany</string>
+    <string name="onboarding_results_export_share_body">Rehefa nahavita rakitra (csv, pdf na zip) ianao, dia afaka sarahana amin\'ny bokotra fizarana izany. Ny bokotra fizarana dia mizara ny rakitra farany natao ihany</string>
+    <string name="onboarding_help_cd">Aseho ny taratasy fanampiana</string>
+    <string name="onboarding_export_body">Aorian\'ny famakiana, dia afaka manafaka ny vokanao ho PDF, CSV na archive feno i EUC SoH avy amin\'ny efitr\'ny vokanao.</string>
+    <string name="onboarding_results_welcome_title">Topy maso manontolo amin\'ny vokany</string>
+    <string name="onboarding_results_welcome_body">Mampiseho ny fomba fanao SoH amin\'ny kodiana voafidy ity efitra ity.\nAfaka jereo ny angona antsipiriany, ny grafika ary ny export rapport.</string>
+    <string name="info_s3_tech">R_pack_nominal = S × r_cell / P\n\nS = isan\'ny sela andaniny (avy amin\'ny voltaika ambony indrindra amin\'ny pakete)\nP = isan\'ny tariby sela ampitahina (azo ovaina, 1 ho default)\nr_cell = rezistansa anatiny DC mahazatra ho an\'ny sela vaovao amin\'ny simika hita\n\nAzo apetaka amin\'ny box configuration MOSFET ny sanda P. Tsy misy fiantraikany amin\'ny famakiana ny rezistansa — ny mpitombo ny mariky ny alarmy R_nominal ihany.</string>
+    <string name="info_m3_tech">R_mosfet_hot = R_ds(on)_25°C × (1 + α × (T_tabilao − 25)) + R_tariby\n\nR_ds(on)_25°C = rezistansa état-on avy amin\'ny takelaka angona MOSFET (nadiridridina tao amin\'ny settings)\nα = coefficient termika lineaire (0.007 /°C ho default ho an\'ny MOSFET Si)\nR_tariby = heveritra ny rezistansan\'ny tariby (azo ovaina)\n\nSatria konstanta miorina ny R_ds(on)_25°C, dia tsy manaraka ny fahatapahan\'ny transistors ny R_mosfet_hot. Miseho ho toy ny R_eq_median miakatra ny fahalovana marina raha ny R_mosfet_hot mitoetra mitovy.</string>
+    <string name="info_s6_mosfet_body">Voaisa foana ny R_eq_median. Avy eo natao ho amin\'ny 25°C amin\'ny Arrhenius mba hanome reqMedian25C — izany no fototra ho an\'ny entana mitovy amin\'ny rafitra manontolo (sela + MOSFET + tariby) voamarina avy amin\'ny hafanana.\n\nVoaisa ihany ny R_batt (ny rezistansan\'ny batery voasaraka amin\'ny sisa) rehefa voafaritra ny parameatra MOSFET:\nR_mosfet(T) = R_ds(on)_25°C × (1 + α × (T − 25)) + R_tariby\nR_batt = max(0, R_eq_median − R_mosfet(T_tabilao))\nR_batt_median_25C = fanamarinana Arrhen\'ny R_batt\n\nTsy misy configuration MOSFET, dia tsy aseho ny R_batt na R_batt_median_25C. Tsy mino R_eq ≈ R_batt ny code — tsy manandrana ny fizarana akory.</string>
+    <string name="import_reading_manifest">Mamaky ny archive…</string>
+    <string name="import_success_title">Nahomby ny import</string>
+    <string name="import_success_body">Kodiana nampidirina: %1$s</string>
+    <string name="import_error_title">Tsy nahomby ny import</string>
+    <string name="import_error_manifest_missing">Tsy misy manifest ao anaty archive ity. Tsy i EUC SoH no namorona azy na simba ny archive.</string>
+    <string name="import_error_hmac_invalid">Tsy marina ny sonin\'ny archive. Mety niova ivelan\'i EUC SoH ny archive.</string>
+    <string name="import_error_file_corrupted">Nisy rakitra iray na maromaro tao anaty archive izay simba. Tsy mifanaraka ny SHA-256 checksum.</string>
+    <string name="import_error_unsupported_version">Voasoratra amin\'ny dikan-teny vaovao kokon\'ny fampiharana ity archive ity. Ampidiro i EUC SoH hanokafy azy.</string>
+    <string name="import_error_unexpected_entry">Misy rakitra ao anaty archive izay tsy voalazan\'ny manifest. Mety nampiasaina tsy ara-dalàna.</string>
+    <string name="unknown_wheel">kodiana tsy fantatra</string>
+    <string name="info_s6_title">Ahoana no famakiana ny fomba fanao</string>
 </resources>

@@ -113,4 +113,152 @@
     <string name="mosfet_current_nparallel">Równolegle: %1$dP</string>
     <string name="analyzing_phase">Analiza</string>
     <string name="calibrating_phase">Kalibracja</string>
+
+    <!-- Translations of the info screen, onboarding and import texts -->
+    <string name="analyze_button_mock">Analizuj</string>
+    <string name="info_title">O EUC SoH</string>
+    <string name="offline_claim">Prywatność przede wszystkim</string>
+    <string name="offline_claim_exlain">EUC SoH skupia się na liczeniu statystyk z lokalnego parsowania logów EUC. Wszystko dzieje się i pozostaje na Twoim urządzeniu.</string>
+    <string name="offline_claim_text" formatted="false">EUC SoH działa w 100% offline</string>
+    <string name="offline_claim_b1">Brak zbierania danych</string>
+    <string name="offline_claim_b2">Brak wymiany sieciowej</string>
+    <string name="offline_claim_b3">Brak zamkniętego oprogramowania </string>
+    <string name="offline_claim_b4">Brak stron trzecich</string>
+    <string name="info_s1_title">Co to narzędzie robi — a czego nie robi</string>
+    <string name="info_s1_does">EUC SoH czyta logi CSV tworzone przez WheelLog lub EUC World i śledzi zachowanie Twojego pakietu baterii na przestrzeni tysięcy kilometrów. Jego główne pytanie: czy przepychanie prądu staje się coraz trudniejsze? Jak stara bateria AA, która nadal wskazuje 1,5 V, ale nie zapali już jasnej diody LED, starzejący się pakiet EUC traci zdolność czystego oddawania prądu: napięcie bardziej spada pod obciążeniem, rośnie temperatura. EUC SoH mierzy ten dryf przejazd po przejeździe i ostrzega, gdy przekracza istotne progi.</string>
+    <string name="info_s1_does_not_title">Czego NIE robi:</string>
+    <string name="info_s1_limit1">Nie przewiduje dokładnego pozostałego czasu życia.</string>
+    <string name="info_s1_limit2">Nie zastępuje badań praktycznych (oscyloskop, kontrolowany cykl ładowania/rozładowania ani narzędzie diagnostyczne BMS — systemu zarządzania baterią).</string>
+    <string name="info_s1_limit3">Nie porównuje Twojego koła z kołami innych riderów: każde koło jest własnym odniesieniem.</string>
+    <string name="info_s1_limit4">Wskaźniki są względne, a nie bezwzględne: wysokie R_eq nie oznacza, że bateria jest zła sama w sobie — tylko że odeszła od własnego przeszłego poziomu odniesienia. A R_eq to proxy, a nie zmierzona rezystancja: jest wywodzone z tego, jak bardzo napięcie pakietu zapada pod obciążeniem, więc traktuj je jako wskaźnik tego, jak trudno przepchnąć prąd przez cały obwód mocy, a nie jako omy, które sprawdziłbyś multimetrem.</string>
+    <string name="info_s2_title">Jak reagować na wyniki</string>
+    <string name="info_s2_intro">Alarmy porównują każdy nowy przejazd z historią tego samego koła. Aplikacja liczy średnią i typowy rozrzut ze wszystkich poprzednich przejazdów i pokazuje, jak daleko najnowsze wartości leżą od tego poziomu odniesienia:</string>
+    <string name="info_s2_alarm_danger_label">Zagrożenie — wyraźnie nienormalne</string>
+    <string name="info_s2_alarm_danger_desc">Wartość jest daleko poza normalnym zakresem dla tego koła. Ogranicz agresywną jazdę (mocne przyspieszanie, jazda z niskim poziomem baterii), sprawdź złącza i rozważ profesjonalny przegląd przed dłuższą trasą.</string>
+    <string name="info_s2_alarm_orange_label">Ostrzeżenie — wczesny dryf</string>
+    <string name="info_s2_alarm_orange_desc">Wartość oddala się od swojego poziomu odniesienia. Nic pilnego, ale warto mieć na oku. Sprawdzaj częściej.</string>
+    <string name="info_s2_alarm_green_label">Normalnie — w oczekiwanym zakresie</string>
+    <string name="info_s2_alarm_green_desc">Metryki w oczekiwanym zakresie dla historii tego koła.</string>
+    <string name="info_s2_action">Gdy alarm zagrożenia zadziała na R_eq lub R_batt: unikaj jazdy prawie pustą baterią i unikaj długotrwałego ciężkiego wysiłku (stroma podjazdy, duży ładunek). Użyj wykresów trendu i CUSUM (algorytm statystyczny, który wyłapuje, gdy powolny dryf staje się istotny), aby znaleźć, kiedy degradacja się zaczęła.</string>
+    <string name="info_s3_title">Skąd aplikacja wie, jak wygląda „normalna” rezystancja</string>
+    <string name="info_s3_intro">Żeby ocenić, czy zmierzona rezystancja jest alarmująca, aplikacja potrzebuje odniesienia: co zmierzyłby zdrowy nowy pakiet tego samego typu? Szacuje go automatycznie z maksymalnego napięcia widzianego w Twoich logach — nie trzeba ręcznie wprowadzać modelu ogniwa. Wyższe napięcie pakietu oznacza więcej ogniw w szeregu, a to oznacza wyższą rezystancję całkowitą.\n\nZ tego maksymalnego napięcia aplikacja wywodzi liczbę ogniw w szeregu i szuka typowej rezystancji wewnętrznej nowych ogniw danej chemii (format 18650 lub 21700) z publicznych kart katalogowych.</string>
+    <string name="info_s3_formula">R_pack_nominal = S × r_cell / P\n\ngdzie S = liczba ogniw w szeregu, P = liczba gałęzi równoległych (konfigurowalne, domyślnie 1)</string>
+    <string name="info_s3_detail">Ta wartość odniesienia działa jako bezwzględna siatka bezpieczeństwa: nawet jeśli Twoje koło zawsze mierzyło wysoko (czyli statystyczny poziom odniesienia jest już przesunięty), zadziała alarm, jeśli R_eq przekroczy konfigurowalną wielokrotność oczekiwanego wartości nowego pakietu (domyślnie 1,8×). Tak wyłapuje się koła, które były już zdegradowane, gdy zacząłeś logować.</string>
+    <string name="info_s3_example_title">Przykład</string>
+    <string name="info_s3_example">Koło 100 V ma zwykle 24S ogniw. Przy r_cell = 80 mΩ (nowe 21700) i P = 1: R_nominal = 24 × 0,080 / 1 = 1,92 Ω. Zmierzone R_eq_median 3,5 Ω to ~1,8× wartości nominalnej, co wywoła alarm bezwzględny.</string>
+    <string name="info_s3_note">Wartość P ustawia się w oknie konfiguracji MOSFET (pole „N ogniw równolegle”). Nie wpływa na obliczanie rezystancji — tylko na próg alarmu R_nominal.</string>
+    <string name="info_s4_title">Kluczowe metryki i jak je czytać</string>
+    <string name="info_m1_name">R_eq_median (mΩ)</string>
+    <string name="info_m1_desc">Główna liczba zdrowia — wskaźnik proxy, a nie rezystancja, którą zmierzyłbyś multimetrem. Śledzi, jak bardzo cały obwód mocy stawia opływ przepływowi prądu podczas przejazdu — jak tarcie w rurze. Wyżej = więcej rezystancji = więcej napięcia traconego pod obciążeniem = mniej zapasu bezpieczeństwa.\n\nLiczone jako mediana wszystkich próbek o wysokiej prędkości i wysokim obciążeniu w przejeździe.</string>
+    <string name="info_m1_interp">R_eq_median jest głównym wyzwalaczem alarmów. Wyłapuje degradację niezależnie od pochodzenia — ogniwa, tranzystory mocy (MOSFET) albo okablowanie — ale nie mówi, co zawodzi.\n\nAby przypisać dryf: rosnące SAG i R_batt wskazują na ogniwa; rosnące temp_board_max przy stabilnym SAG wskazuje na MOSFET-y. Pozostałe metryki wyjaśniają to, co podsumowuje R_eq_median.</string>
+    <string name="info_m2_name">R_batt_median_25C (mΩ)</string>
+    <string name="info_m2_desc">Rezystancja samych ogniw — z odejmowanym wkładem tranzystorów mocy (MOSFET) i okablowania. Skorygowana do 25°C, żeby przejazdy zimowe i letnie były porównywalne.\n\nDostępne tylko, jeśli wprowadziłeś parametry MOSFET w ustawieniach. Bez nich pokazywane jest R_eq_median_25C — obejmuje cały obwód.</string>
+    <string name="info_m2_interp">Powolny wzrost na setkach przejazdów = normalne starzenie ogniw. Nagły skok = możliwa awaria ogniwa, zły konektor albo usterka BMS (systemu zarządzania baterią). Płasko, podczas gdy R_eq rośnie = ogniwa są w porządku; spójrz na MOSFET-y albo okablowanie.</string>
+    <string name="info_m3_name">R_mosfet_hot (mΩ)</string>
+    <string name="info_m3_desc">Szacowana rezystancja tranzystorów mocy (MOSFET) w ich temperaturze pracy. Liczona z rezystancji w stanie przewodzenia z karty katalogowej, którą wprowadziłeś, przeskalowana o to, jak bardzo rezystancja rośnie z temperaturą. To stały model — nie aktualizuje się w miarę starzenia tranzystorów.</string>
+    <string name="info_m3_interp">Ponieważ R_ds(on)_25°C jest stałą w modelu, R_mosfet_hot nie śledzi bezpośrednio starzenia MOSFET-ów. To, co wyłapuje, to wahania termiczne wokół tego stałego poziomu odniesienia.\n\nRealna degradacja MOSFET-ów (wzrost rezystancji w stanie przewodzenia przez zużycie tlenku, zmęczenie wiązań itp.) pojawi się jako rosnące R_eq_median w czasie — nie w samym R_mosfet_hot.\n\nDiagnostyczny podpis awarii MOSFET: R_eq_median rośnie + temp_board_max rośnie przy porównywalnych warunkach mocy + SAG pozostaje względnie stabilne (ogniwa nadal zdrowe). Jeśli SAG i R_batt też rosną, degradacja jest szersza.</string>
+    <string name="info_m4_name">sag_95p / sag_max (V)</string>
+    <string name="info_m4_desc">Jak bardzo napięcie spada pod mocnym obciążeniem. Jak ściskanie sztywnej butelki wody: postarzały pakiet musi mocniej pracować, żeby przepchnąć ten sam prąd, i napięcie bardziej się zapada. Mierzone jako różnica między napięciem spoczynkowym a faktycznym napięciem w momentach dużego zapotrzebowania.</string>
+    <string name="info_m4_interp">Wysokie sag zmniejsza dystans między faktycznym napięciem a progiem odcięcia firmware. Szczególnie niebezpieczne przy niskiej baterii albo w zimie — firmware może niespodziewanie odciąć zasilanie przy mocnym przyspieszaniu.</string>
+    <string name="info_m5_name">v_min_strong (V)</string>
+    <string name="info_m5_desc">Najniższe napięcie, do jakiego doszedł pakiet w momencie mocnego obciążenia. Im bliżej napięcia odcięcia Twojego firmware, tym mniej zapasu przed nagłym odcięciem zasilania.</string>
+    <string name="info_m5_interp">Spada w czasie = maleje zapas bezpieczeństwa. Wartość poniżej progu odcięcia Twojego firmware oznacza, że nagłe odcięcie zasilania jest możliwe przy mocnym przyspieszaniu.</string>
+    <string name="info_m6_name">temp_board_max (°C)</string>
+    <string name="info_m6_desc">Najwyższa temperatura, do jakiej rozgrzała się płytka kontrolera podczas przejazdu. Używana jako proxy temperatury wewnątrz tranzystorów mocy, które pracują goręcej niż powierzchnia płytki i nie da się ich zmierzyć bezpośrednio z logów.</string>
+    <string name="info_m6_interp">Wzrostowy trend przy podobnej intensywności jazdy oznacza, że ciepło narasta szybciej niż wcześniej — znak zdegradowanej przewodności cieplnej (wyschnięta pasta termoprzewodząca, postarzałe tranzystory). Wysokie utrzymujące się temperatury przyspieszają awarię.</string>
+    <string name="info_m7_name">i_95p / i_max (A)</string>
+    <string name="info_m7_desc">Jak mocno pakiet jest elektrycznie eksploatowany. Wysoki prąd = duży stres zarówno ogniw, jak i tranzystorów mocy.</string>
+    <string name="info_m7_interp">Alarmy na tych metrykach wskazują na nietypowo agresywne sesje jazdy (duże przyspieszenie, stromy teren). Wysokie prądy przyspieszają degradację zarówno baterii, jak i MOSFET-ów.</string>
+    <string name="info_footer">EUC SoH to open-source’owe oprogramowanie badawcze. Wyniki są tylko orientacyjne. Zawsze stawiaj bezpieczeństwo na pierwszym miejscu i konsultuj się z wykwalifikowanym technikiem przy decyzjach serwisowych.</string>
+    <string name="info_m8_name">I_phase2_Int (A²·s/km)</string>
+    <string name="info_m8_desc">Miara całkowitego obciążenia cieplnego przepuszczonego przez stopień mocy na przejazd. Podwojenie prądu poczwórnie zwiększa ciepło (efekt prąd²) — więc krótka agresywna sesja może nieść więcej ciężaru cieplnego niż długa spokojna. Znormalizowana na kilometr dla uczciwego porównania przejazdów.</string>
+    <string name="info_m8_interp">Każdy punkt to jeden przejazd. Pik oznacza, że ta sesja była intensywna elektrycznie. Kreskowana linia (prawa oś) kumuluje całkowitą dawkę cieplną od przejazdu 1 do dziś — użyj jej, by ocenić ogólną historię obciążeń swojego koła.\n\nDostępne tylko, gdy Twoja aplikacja logująca zapisuje prąd fazowy (EUC World lub WheelLog z włączoną tą kolumną).</string>
+    <string name="info_s5_title">Czytanie wykresów: przykłady</string>
+    <string name="info_graph_ok_title">Normalny profil — stabilne koło</string>
+    <string name="info_graph_ok_desc">R_eq_median fluctuuje wokół płaskiego poziomu odniesienia na przestrzeni tysięcy kilometrów. Punkty zostają wewnątrz zielono-pomarańczowego pasma bez trendu wzrostowego. Tak wygląda zdrowy, stabilny pakiet.</string>
+    <string name="info_graph_ko_title">Nienormalny profil — wyraźny dryf</string>
+    <string name="info_graph_ko_desc">R_eq_median stabilnie rośnie z ~0,12 Ω do ponad 0,40 Ω na 27 000 km, przekraczając pasmo ostrzeżenia i w końcu próg Zagrożenia. Ostatnie sesje ostro wyskakują. To przyspieszająca degradacja — tempo wzrostu ma znaczenie tak samo jak wartość bezwzględna.</string>
+    <string name="info_graph_legend_green">Zielona linia: pasmo −1σ (poniżej średniej)</string>
+    <string name="info_graph_legend_orange">Pomarańczowa linia: próg +1σ (wczesne ostrzeżenie)</string>
+    <string name="info_graph_legend_red">Czerwona kreskowana linia: próg Zagrożenia (µ + 2σ albo bezwzględny)</string>
+    <string name="files_open_with">Otwórz za pomocą…</string>
+    <string name="darknessbot_toggle_label">Dołącz pliki DarknessBot (.dbb)</string>
+    <string name="darknessbot_warning_title">Dane DarknessBot — ograniczona dokładność</string>
+    <string name="darknessbot_warning_body">DarknessBot nie rozróżnia prądu fazowego od prądu baterii. Jeśli Twoje koło udostępnia prąd fazowy (w szczególności Gotway/Begode), obliczenia R_eq i R_batt będą fizycznie niepoprawne.\n\nWłączaj tylko dla eksploracji — nie używaj do diagnozowania realnego stanu zdrowia baterii.</string>
+    <string name="darknessbot_warning_confirm">Włącz mimo to</string>
+    <string name="darknessbot_warning_cancel">Anuluj</string>
+    <string name="import_archive_button">Importuj archiwum</string>
+    <string name="import_confirm_title">Importuj archiwum</string>
+    <string name="import_confirm_file">Plik: %1$s</string>
+    <string name="import_confirm_wheel_mac">MAC koła: %1$s</string>
+    <string name="import_confirm_file_count">Plików w archiwum: %1$d</string>
+    <string name="import_confirm_no_manifest">To archiwum nie zawiera poprawnego manifestu. Nie zostało utworzone przez EUC SoH.</string>
+    <string name="import_confirm_warning">Importuj tylko archiwa utworzone przez EUC SoH (format nazwy: WheelName_SoH_YYYYMMDD_HHMMSS.zip). Integralność archiwum zostanie sprawdzona przed wypakowaniem.</string>
+    <string name="import_confirm_extract">Wypakuj</string>
+    <string name="import_reading_manifest">Odczyt archiwum…</string>
+    <string name="import_success_title">Import zakończony</string>
+    <string name="import_success_body">Zaimportowane koło: %1$s</string>
+    <string name="import_error_title">Import nieudany</string>
+    <string name="import_error_manifest_missing">To archiwum nie zawiera manifestu. Nie zostało utworzone przez EUC SoH albo archiwum jest uszkodzone.</string>
+    <string name="import_error_hmac_invalid">Podpis archiwum jest nieprawidłowy. Archiwum mogło zostać zmodyfikowane poza EUC SoH.</string>
+    <string name="import_error_file_corrupted">Jeden lub więcej plików w archiwum jest uszkodzonych. Suma kontrolna SHA-256 się nie zgadza.</string>
+    <string name="info_s6_title">Jak liczone są metryki</string>
+    <string name="info_s6_req_title">R_eq — proxy obciążenia równoważnego</string>
+    <string name="info_req_proxy_note">R_eq to nie rezystancja, którą zmierzyłbyś multimetrem. Jest wywodzona z tego, jak bardzo napięcie pakietu zapada, gdy koło pobiera prąd, więc skupia ogniwa, tranzystory mocy, okablowanie i złącza w jednej liczbie — i zmienia się też z temperaturą, stanem naładowania i tym, jak mocno jedziesz. Artykuł, na którym opiera się ta aplikacja, nazywa to Equivalent Load Proxy (ELP) dokładnie z tego powodu. Traktuj to jako wskaźnik śledzony względem własnej historii, a nie jako bezwzględną rezystancję w omach.</string>
+    <string name="info_s6_req_body">Prawo Ohma: spadek napięcia = prąd × rezystancja. Gdy koło pobiera prąd, napięcie pakietu zapada poniżej tego, które miałby w spoczynku. Im większy zapad przy tym samym prądzie, tym wyższa rezystancja.\n\nDla każdego przejazdu aplikacja wybiera próbki przy prędkości &gt; 20 km/h z istotnym poborem prądu:\n\nR_eq = (V_idle − V_measured) / |I_battery|\n\nV_idle to lokalne napięcie spoczynkowe (odtworzone z krótkich momentów niskiego prądu podczas przejazdu). R_eq_median to mediana wszystkich wartości na próbkę w przejeździe.</string>
+    <string name="info_s6_vidle_title">V_idle — lokalne napięcie biegu jałowego</string>
+    <string name="info_s6_vidle_body">Napięcie spoczynkowe baterii zmienia się w miarę rozładowania (efekt stanu naładowania). Użycie jednego napięcia z początku przejazdu wprowadzałoby błędy na długich sesjach.\n\nAplikacja znajduje krótkie momenty, w których prąd jest bliski zeru (|I| &lt; 3 A przez co najmniej 5 s, bez gwałtownych skoków napięcia) i interpoluje przez nie gładką krzywą. To daje lokalne napięcie spoczynkowe dla każdego momentu przejazdu, naturalnie śledząc SoC bez jawnego pomiaru SoC.</string>
+    <string name="info_s6_mosfet_title">R_mosfet i R_batt — rozdzielenie rezystancji</string>
+    <string name="info_s6_mosfet_body">R_eq_median jest zawsze liczony. Następnie normalizowany jest do 25°C przez Arrheniusa, dając reqMedian25C — to skorygowane temperaturowo proxy obciążenia równoważnego całego obwodu (ogniwa + MOSFET + okablowanie).\n\nR_batt (rezystancja baterii wyizolowana z reszty) jest liczony tylko, gdy parametry MOSFET są skonfigurowane:\nR_mosfet(T) = R_ds(on)_25°C × (1 + α × (T − 25)) + R_wiring\nR_batt = max(0, R_eq_median − R_mosfet(T_board))\nR_batt_median_25C = korekta Arrheniusa dla R_batt\n\nBez konfiguracji MOSFET R_batt i R_batt_median_25C nie są pokazywane. Kod nie zakłada R_eq ≈ R_batt — po prostu nie próbuje rozdzielenia.</string>
+    <string name="info_s6_arrhenius_title">Korekta temperatury do 25°C</string>
+    <string name="info_s6_arrhenius_body">Zimna bateria mierzy wyższą rezystancję wewnętrzną niż ciepła — nawet w idealnym stanie. Żeby przejazdy były porównywalne między porami roku, R_batt jest korygowany do temperatury odniesienia 25°C.\n\nKorekta używa równania Arrheniusa (standardowy model chemiczny tego, jak szybkości — i rezystancja — zmieniają się z temperaturą):\n\nR_25°C = R_measured / exp((Ea/R_gas) × (1/T_meas − 1/298.15))\n\nEa (energia aktywacji) ma domyślnie 20 kJ/mol, typowe dla Li-ion. Jeśli Twoje logi obejmują co najmniej 5 °C zmian temperatury, aplikacja może skalibrować Ea automatycznie z własnej historii jazdy.</string>
+    <string name="info_s6_i2int_title">I_phase2_Int — dawka cieplna</string>
+    <string name="info_s6_i2int_body">Ta metryka całkuje kwadrat prądu fazowego po czasie trwania przejazdu:\n\nI²_int = (∫ I_phase² dt) / T_ride\n\nCałka liczona jest regułą trapezów z użyciem rzeczywistych znaczników czasu, gdy są dostępne, albo z zapasowym krokiem 0,1 s. Podniesienie prądu do kwadratu czyni go proporcjonalnym do grzania Joule’a — podwojenie prądu poczwórnie zwiększa ciepło. Normalizacja przez czas przejazdu czyni porównywalnymi na poziomie przejazdu długą spokojną i krótką agresywną jazdę.\n\nWykres pokazuje zarówno dawkę na przejazd (lewa oś), jak i sumę skumulowaną od przejazdu 1 do N (prawa oś, szara kreskowana linia).\n\nI_phase2_Int jest dostępne tylko, gdy Twój rejestrator zapisuje prąd fazowy (EUC World lub WheelLog z włączoną tą kolumną).</string>
+    <string name="info_expand_label">Szczegóły techniczne</string>
+    <string name="info_collapse_label">Ukryj szczegóły</string>
+    <string name="info_s3_tech">R_pack_nominal = S × r_cell / P\n\nS = liczba ogniw w szeregu (wyprowadzona z maksymalnego napięcia pakietu)\nP = liczba gałęzi ogniw równoległych (konfigurowalne, domyślnie 1)\nr_cell = typowa rezystancja wewnętrzna DC nowego ogniwa wykrytej chemii\n\nWartość P ustawia się w oknie konfiguracji MOSFET. Nie wpływa na obliczanie rezystancji — tylko na mnożnik progu alarmu R_nominal.</string>
+    <string name="info_m3_tech">R_mosfet_hot = R_ds(on)_25°C × (1 + α × (T_board − 25)) + R_wiring\n\nR_ds(on)_25°C = rezystancja w stanie przewodzenia z karty katalogowej MOSFET (wprowadzana w ustawieniach)\nα = liniowy współczynnik termiczny (domyślnie 0,007 /°C dla MOSFET-ów krzemowych)\nR_wiring = oszacowanie rezystancji okablowania (konfigurowalne)\n\nPonieważ R_ds(on)_25°C jest stałą, R_mosfet_hot nie śledzi starzenia tranzystorów. Realna degradacja pojawia się jako rosnące R_eq_median, gdy R_mosfet_hot pozostaje płaskie.</string>
+    <string name="info_s6_mosfet_tech">R_eq_median jest zawsze liczony. Normalizowany jest do 25°C przez Arrheniusa, dając R_eq_median_25C.\n\nGdy parametry MOSFET są skonfigurowane:\n  R_mosfet(T) = R_ds(on)_25°C × (1 + α × (T − 25)) + R_wiring\n  R_batt = max(0, R_eq_median − R_mosfet(T_board))\n  R_batt_median_25C = korekta Arrheniusa dla R_batt\n\nBez konfiguracji MOSFET R_batt i R_batt_median_25C nie są liczone — kod nie zakłada R_eq ≈ R_batt.</string>
+    <string name="info_s6_i2int_tech">I²_int = (∫ I_phase² dt) / T_ride\n\nCałka liczona jest regułą trapezów z użyciem rzeczywistych znaczników czasu, gdy są dostępne, albo z zapasowym krokiem 0,1 s. Podniesienie prądu do kwadratu czyni metrykę proporcjonalną do grzania Joule’a (P = R·I²). Normalizacja przez czas przejazdu czyni porównywalnymi na poziomie przejazdu długie spokojne jazdy z krótkimi agresywnymi.\n\nWykres pokazuje zarówno dawkę na przejazd (lewa oś), jak i sumę skumulowaną od przejazdu 1 do N (prawa oś, szara kreskowana linia).</string>
+    <string name="import_warn_title">Importuj archiwum EUC SoH</string>
+    <string name="import_warn_body">Importować można tylko archiwa wyeksportowane przez EUC SoH. Archiwum zostanie zweryfikowane przed wypakowaniem — każde archiwum, które nie przejdzie weryfikacji, zostanie odrzucone.</string>
+    <string name="import_warn_filename_example">WheelName_SoH_YYYYMMDD_HHMMSS.zip</string>
+    <string name="import_warn_continue">Wybierz archiwum</string>
+    <string name="import_extracting_title">Wypakowywanie archiwum…</string>
+    <string name="onboarding_next">Dalej</string>
+    <string name="onboarding_prev">Wstecz</string>
+    <string name="onboarding_finish">Zakończ</string>
+    <string name="onboarding_skip">Pomiń</string>
+    <string name="onboarding_welcome_title">Witaj w EUC SoH Analyzer</string>
+    <string name="onboarding_welcome_body">Ta aplikacja analizuje Twoje logi przejazdów EUC, żeby śledzić z czasem stan zdrowia baterii i elektroniki mocy.\nZróbmy szybki przegląd głównych funkcji.</string>
+    <string name="onboarding_scan_title">Skanuj swoje logi</string>
+    <string name="onboarding_scan_body">Dotknij Odśwież, aby wyszukać pliki logów WheelLog, EUC World i DarknessBot na urządzeniu.\nWykryte koła pojawią się na liście poniżej.</string>
+    <string name="onboarding_info_title">Przeczytaj sekcję informacyjną</string>
+    <string name="onboarding_info_body">Przeczytaj sekcję informacyjną, żeby zrozumieć, jak działa aplikacja i co dokładnie oblicza.</string>
+    <string name="onboarding_darknessbot_title">Przełącznik DarknessBot</string>
+    <string name="onboarding_darknessbot_body">Włącz ten przełącznik, aby dołączyć pliki DarknessBot (.dbb) do analizy.\nUwaga: dane DarknessBot mają ograniczoną dokładność dla niektórych marek kół.</string>
+    <string name="onboarding_import_title">Importuj archiwum EUC SoH</string>
+    <string name="onboarding_import_body">Wybierz archiwum EUC SoH, aby zaimportować dane do telefonu i dołączyć historię koła do analizy</string>
+    <string name="onboarding_analyze_title">Zanalizuj koło</string>
+    <string name="onboarding_analyze_body">Wybierz koło z listy, a następnie dotknij przycisku Analizuj, aby rozpocząć analizę SoH. Wyniki pojawią się po zakończeniu przetwarzania.</string>
+    <string name="onboarding_export_title">Wyeksportuj swoje wyniki</string>
+    <string name="onboarding_export_body">Po analizie możesz wyeksportować wyniki jako PDF, CSV albo pełne archiwum ZIP z ekranu wyników.</string>
+    <string name="onboarding_results_welcome_title">Przegląd wyników</string>
+    <string name="onboarding_results_welcome_body">Ten ekran pokazuje metryki SoH wybranego koła.\nMożesz zobaczyć szczegółowe dane, wykresy i eksportować raporty.</string>
+    <string name="onboarding_results_files_title">Szczegóły plików</string>
+    <string name="onboarding_results_files_body">Dotknij przycisku plików, aby zobaczyć pliki logów użyte albo odrzucone do analizy.</string>
+    <string name="onboarding_results_charts_title">Wykresy</string>
+    <string name="onboarding_results_charts_body">Dotknij przycisku Wykresy, aby zobaczyć wykresy Gaussowska, Trend, CUSUM i Zgięcie dla metryk Twojego koła.</string>
+    <string name="onboarding_results_export_pdf_title">Eksport PDF</string>
+    <string name="onboarding_results_export_pdf_body">Dotknij ikony PDF, aby wyeksportować PDF ze szczegółowymi wynikami analizy, włącznie z danymi i wszystkimi obrazami wykresów.</string>
+    <string name="onboarding_results_export_csv_title">Eksport CSV</string>
+    <string name="onboarding_results_export_csv_body">Dotknij ikony CSV, aby wyeksportować CSV z podsumowaniem analizy.</string>
+    <string name="onboarding_results_export_archive_title">Eksport archiwum</string>
+    <string name="onboarding_results_export_archive_body">Dotknij ikony archiwum, aby wyeksportować ZIP z raportem PDF, danymi CSV i wszystkimi obrazami wykresów.</string>
+    <string name="onboarding_results_export_share_title">Udostępnij wyniki</string>
+    <string name="onboarding_results_export_share_body">Gdy wygenerujesz plik (csv, pdf albo zip), możesz udostępnić go przyciskiem Udostępnij. Przycisk Udostępnij udostępnia tylko ostatnio wygenerowany plik</string>
+    <string name="onboarding_help_cd">Pokaż przewodnik powitalny</string>
+    <string name="import_error_unsupported_version">To archiwum zostało zapisane przez nowszą wersję aplikacji. Zaktualizuj EUC SoH, aby je otworzyć.</string>
+    <string name="import_error_unexpected_entry">Archiwum zawiera plik, którego nie deklaruje jego manifest. Mógł zostać zmodyfikowany.</string>
+    <string name="unknown_wheel">nieznane koło</string>
 </resources>

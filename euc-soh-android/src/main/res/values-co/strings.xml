@@ -113,4 +113,150 @@
     <string name="mosfet_current_nparallel">Parallelu: %1$dP</string>
     <string name="analyzing_phase">Analisi in corsu</string>
     <string name="calibrating_phase">Calibrazione in corsa</string>
+    <string name="analyze_button_mock">Analizà</string>
+    <string name="info_title">A propositu d\'EUC SoH</string>
+    <string name="offline_claim">A prima a a privacy</string>
+    <string name="offline_claim_exlain">EUC SoH s\'cuntra nant\'à u calculu di statistiche da l\'analisi di registri lucali EUC. Tuttu si passa è stà nant\'à u vostru apparechju.</string>
+    <string name="offline_claim_text" formatted="false">EUC SoH funziona à u 100% senza cunnessione</string>
+    <string name="offline_claim_b1">Nisuna culletta di dati</string>
+    <string name="offline_claim_b2">Nisunu scambiu di rete</string>
+    <string name="offline_claim_b3">Nisun software chjusu</string>
+    <string name="offline_claim_b4">Nisuna terza parte</string>
+    <string name="info_s1_title">Ciò chì stu strumentu face — è ciò chì ù face micca</string>
+    <string name="info_s1_does">EUC SoH leghje i registri CSV prudutti da WheelLog o EUC World è seguita u cumpurtamentu di u vostru pacchettu di batterie nant\'à millaia di chilometri. A so quistione principale: hè diventatu più diffìcile fà passà a corrente in u pacchettu? Cum\'è una pila AA vechja chì mostra sempre 1,5 V ma ù pò più accende un LED luminosu, un pacchettu EUC chì invecchia perde a capacità di dà a corrente bè — a tensione cala di più sottu carica, u calore cresce. EUC SoH misura sta deriva viaghju dopu viaghju è v\'avvisa quand\'ella passa e soglie significative.</string>
+    <string name="info_s1_does_not_title">Ciò chì ù FACE micca:</string>
+    <string name="info_s1_limit1">Ù predice micca una durata di vita esatta.</string>
+    <string name="info_s1_limit2">Ù rimpiazza micca e prove pratiche (oscilloscopiu, ciclu di carica/scarica cuntrullatu, o un strumentu di diagnosticu BMS — sistema di gestione di a batteria).</string>
+    <string name="info_s1_limit3">Ù paragone micca a vostra rota à quelle di l\'altri piloti — ogni rota hè a so propria riferenza.</string>
+    <string name="info_s1_limit4">L\'indicatori sò relativi, micca assoluti: un R_eq altu ù significa micca chì a batteria hè cattiva in sè — solu ch\'ella hà derivatu da a so propria basa passata. È R_eq hè un indicatore, micca una resistenza misurata: hè deduttu da quantu a tensione di u pacchettu cala sottu carica, dunqu leghjitelu cum\'è un indice di quantu tuttu u circuitu di putenza hè diffìcile da fà passà a corrente, micca cum\'è ohmi chì pudereste verificà cù un multimetru.</string>
+    <string name="info_s2_title">Cumu agisce à partesi da i risultati</string>
+    <string name="info_s2_intro">L\'alarme paragunan ogni viaghju novu à a storia di a listessa rota. L\'applicazione calcula una media è una dispersione tipica di tutti i viaghji passati, è marca quantu l\'ultimi valori si scostanu da quella basa:</string>
+    <string name="info_s2_alarm_danger_label">Periculu — chjaramente anurmale</string>
+    <string name="info_s2_alarm_danger_desc">U valore hè assai fora di a gamma nurmale per sta rota. Riducite a guida aggressiva (accelerazioni forti, guida cù una batteria scarica), verificate i cunnettori, è cunsiderate una ispezione prufessiunale prima di ogni longu viaghju.</string>
+    <string name="info_s2_alarm_orange_label">Avertimentu — deriva lesta</string>
+    <string name="info_s2_alarm_orange_desc">U valore deriva luntanu da a so basa. Nisgunt\'urgenza, ma vale a pena di fà ci attenzione. Verificate più spessu.</string>
+    <string name="info_s2_alarm_green_label">Nurmale — in a gamma attesa</string>
+    <string name="info_s2_alarm_green_desc">Metriche in a gamma attesa per a storia di sta rota.</string>
+    <string name="info_s2_action">Quandu un\'alarma di periculu scatta nant\'à R_eq o R_batt: evitate di guidà cù una batteria quasi vuota, evitate a guida dura sustenuta (ripide forte, carica pesante). Aduprate e grafiche di tendenza è CUSUM (un algoritmu statisticu chì rileva quand\'una deriva lenta diventa significativa) per truvà quand\'a degradazione hà cuminciatu.</string>
+    <string name="info_s3_title">Cumu l\'applicazione sà chj\'è l\'aspettu di una resistenza « nurmale »</string>
+    <string name="info_s3_intro">Per sapè s\'è a vostra resistenza misurata da alarmà, l\'applicazione hà bisognu di una riferenza: chè misurerebbe un pacchettu novu è sanu di u listessu tipu? U stima automaticamente à partesi da a tensione massima vista in i vostri registri — nisun bisognu d\'inserisce u mudellu di cella manualmente. Una tensione di pacchettu più alta significa più celle in serie, è dunqu una resistenza tutale più alta.\n\nDa quella tensione massima, l\'applicazione deduce u numeru di celle in serie è cerca una resistenza interna tipica per celle nove di quella chimica (formatu 18650 o 21700) da e schede tecniche publiche.</string>
+    <string name="info_s3_formula">R_pack_nominal = S × r_cell / P\n\ninduve S = numeru di celle in serie, P = numeru di celle in parallelu (cunfigurabile, predefinitu 1)</string>
+    <string name="info_s3_detail">Stu valore di riferenza agisce cum\'è una rete di sicurezza assoluta: ancu s\'è a vostra rota hà sempre misuratu altu (dunqu a basa statistica hè digià spostata), un\'alarma scatta s\'è R_eq supera un multiplice cunfigurabile di u valore aspittatu di un pacchettu novu (predefinitu 1,8×). Què piglia e rote chì eranu digià degradate quandu avete cuminciatu à registrà.</string>
+    <string name="info_s3_example_title">Esempiu</string>
+    <string name="info_s3_example">Una rota da 100V hà tipicamente celle 24S. Cù r_cell = 80 mΩ (21700 nova) è P = 1: R_nominal = 24 × 0,080 / 1 = 1,92 Ω. Un R_eq_median misuratu di 3,5 Ω saria ~1,8× u nominale, ciò chì scaterebbe l\'alarma assoluta.</string>
+    <string name="info_s3_note">U valore P pò esse definitu in a finestra di cunfigurazione MOSFET (campu \"N celle in parallelu\"). Ù affetta micca u calculu di a resistenza — solu a soglia d\'alarma R_nominal.</string>
+    <string name="info_s4_title">Metriche chjave è cumu leghjele</string>
+    <string name="info_m1_name">R_eq_median (mΩ)</string>
+    <string name="info_m1_desc">U numeru principale di salute — un indice indicativu, micca una resistenza chì pudereste misurà cù un multimetru. Ellu seguita quantu tuttu u circuitu di putenza resiste à u flussu di corrente durante un viaghju — cum\'è una frizione in un tubu. Più altu = più resistenza = più tensione persa sottu carica = menu margine di sicurezza.\n\nCalculatu cum\'è a mediana di tutti i campioni à alta velocità è alta carica di un viaghju.</string>
+    <string name="info_m1_interp">R_eq_median hè u detonatore d\'alarma principale. Cattura a degradazione quale ch\'ella sia l\'origine — celle, transistor di putenza (MOSFET), o cablaggio — ma vi dice micca chè hè chì fiasca.\n\nPer attribuisce a deriva: SAG è R_batt chì crescenu puntanu à e celle; temp_board_max chì cresce cù un SAG stabile punta à i MOSFET. L\'altre metriche spieganu ciò chì R_eq_median riassume.</string>
+    <string name="info_m2_name">R_batt_median_25C (mΩ)</string>
+    <string name="info_m2_desc">A resistenza di e celle solu — cù u cuntributu di i transistor di putenza (MOSFET) è di u cablaggio suttrattu. Curretta di a temperatura à 25°C per chì i viaghji d\'inguernu è d\'estate sianu cunfruntabili.\n\nDispunibule solu s\'è avete inseritu i parametri MOSFET in i parametri. Senza què, R_eq_median_25C hè mustratu à u so postu — include u circuitu sanu.</string>
+    <string name="info_m2_interp">Crescita lenta nant\'à centuia di viaghji = invecchiamentu nurmale di e celle. Saltu subitu = pussìbile fiascu di cella, cunnettore cattivu, o fiascu di u BMS (sistema di gestione di a batteria). Piatu mentre R_eq cresce = e celle vanu bè, guardate i MOSFET o u cablaggio.</string>
+    <string name="info_m3_name">R_mosfet_hot (mΩ)</string>
+    <string name="info_m3_desc">Resistenza stimata di i transistor di putenza (MOSFET) à a so temperatura di funziunamentu. Calculata da a resistenza di cunduzione di a scheda tecnica ch\'avete inseritu, scalata da quant\'è a resistenza cresce cù u calore. Hè un mudellu fissu — ù s\'aggiorna micca quand\'i transistor invecchianu.</string>
+    <string name="info_m3_interp">Perchè R_ds(on)_25°C hè una custante fissa in u mudellu, R_mosfet_hot ù seguita micca direttamente l\'invecchiamentu di i MOSFET. Ciò chì cattura hè a variazione termica intornu à quella basa fissa.\n\nA degradazione reale di i MOSFET (resistenza di statu cunduttore aumentata per usura di l\'ossidu, fatica di i fili di ligame, ecc.) apparirà in R_eq_median chì cresce cù u tempu — micca in R_mosfet_hot solu.\n\nA firma diagnostica di un fiascu MOSFET hè: R_eq_median in tendenza à cresce + temp_board_max in crescita cù cundizioni di putenza cunfruntabili + SAG chì resta relativamente stabile (celle ancu sane). S\'è SAG è R_batt crescenu ancu elli, a degradazione hè più diffusa.</string>
+    <string name="info_m4_name">sag_95p / sag_max (V)</string>
+    <string name="info_m4_desc">Quantu a tensione cala sottu carica forte. Cum\'è strincà una buttiglia d\'acqua rigida: un pacchettu chì invecchia deve travaglià di più per fà passà a listessa corrente, è a tensione si cullassa di più. Misuratu cum\'è u fossu trà a tensione di riposu è a tensione attuale durante i mumenti di dumanda alta.</string>
+    <string name="info_m4_interp">Un sag altu riduce u fossu trà a tensione attuale è a soglia di tagliu di u firmware. Assai periculosu cù a batteria scarica o cù tempu fretu — u firmware pò taglià a corrente in modu inaspettatu durante una accelerazione forte.</string>
+    <string name="info_m5_name">v_min_strong (V)</string>
+    <string name="info_m5_desc">A tensione più bassa chì u pacchettu hà righjuntu durante un mumentu di carica forte. Più si avvicina à a vostra soglia di tagliu di firmware, menu margine avete prima di un tagliu subitu di corrente.</string>
+    <string name="info_m5_interp">In diminuzione cù u tempu = margine di sicurezza chì si stringe. Un valore chì cala sottu a soglia di tagliu di u vostru firmware significa chì un tagliu subitu di corrente hè pussìbile durante un\'accelerazione forte.</string>
+    <string name="info_m6_name">temp_board_max (°C)</string>
+    <string name="info_m6_desc">A temperatura più alta chì a scheda di u controller hà righjuntu durante un viaghju. Aduprata cum\'è indicatore di a temperatura dentru à i transistor di putenza, chì funzionanu più caldi di a superficia di a scheda ma ù ponu esse misurati direttamente da i registri.</string>
+    <string name="info_m6_interp">Una tendenza à cresce cù una intensità di guida simile significa chì u calore si accumuleghja più lestu chè prima — un segnu di una cunduttività termica degradata (pasta termica secca, transistor chì invecchianu). Temperature alte sustenute acceleranu u fiascu.</string>
+    <string name="info_m7_name">i_95p / i_max (A)</string>
+    <string name="info_m7_desc">Quantu u pacchettu hè spintu elettricamente. Currente alta = stress altu sia per e celle chè per i transistor di putenza.</string>
+    <string name="info_m7_interp">Alarme nant\'à ste metriche indicanu sessioni di guida inusualmente aggressive (accelerazione alta, terrenu ripidu). Currenti alte acceleranu sia a degradazione di a batteria chè di i MOSFET.</string>
+    <string name="info_footer">EUC SoH hè un software di ricerca à fonte aperta. I risultati sò indicativi solu. Dat sempre priorità à a sicurezza è cunsultate un tecnicu qualificatu per e decisioni di manutenzione.</string>
+    <string name="info_m8_name">I_phase2_Int (A²·s/km)</string>
+    <string name="info_m8_desc">Una misura di u caricu termicu tutale messu per mezu di u stadiu di putenza per viaghju. Duplicà a corrente quadruplica u calore (effettu corrente²) — dunqu una sessione corta è aggressiva pò purtà più pesu termicu chè una longa è calma. Nurmalizata per chilometru per un paragone ghjustu trà viaghji.</string>
+    <string name="info_m8_interp">Ogni puntu hè un viaghju. Un piccu significa chì quella sessione era elettricamente intensa. A linea tratteggiata (asse destra) accumuleghja a dosa termica tutale da u viaghju 1 à oghje — adupratela per valutà a storia tutale di u stress di a vostra rota.\n\nDispunibule solu quand\'a vostra applicazione di registri registra a corrente di fase (EUC World o WheelLog cù quella culumna attivata).</string>
+    <string name="info_s5_title">Lettura di e grafiche: esempii</string>
+    <string name="info_graph_ok_title">Prufilu nurmale — rota stabile</string>
+    <string name="info_graph_ok_desc">R_eq_median fluttua intorn\'à una basa piatta nant\'à millaia di chilometri. I punti fermanu in a banda verde-aranciu senza tendenza à cresce. Hè què ch\'è l\'aspettu di un pacchettu sanu è stabile.</string>
+    <string name="info_graph_ko_title">Prufilu anurmale — deriva chjara</string>
+    <string name="info_graph_ko_desc">R_eq_median cresce regularmente da ~0,12 Ω à più di 0,40 Ω nant\'à 27 000 km, attraversa a banda d\'avvertimentu è à a fine a soglia di Periculu. L\'ultime sessioni facenu picchi forti. Hè una degradazione accelerata — a velocità di crescita importa quant\'è u valore assolutu.</string>
+    <string name="info_graph_legend_green">Linea verde: banda −1σ (sottu à a media)</string>
+    <string name="info_graph_legend_orange">Linea aranciu: soglia +1σ (avvertimentu lestu)</string>
+    <string name="info_graph_legend_red">Linea tratteggiata rossa: soglia di Periculu (µ + 2σ o assoluta)</string>
+    <string name="files_open_with">Apre cù…</string>
+    <string name="darknessbot_toggle_label">Include i schedari DarknessBot (.dbb)</string>
+    <string name="darknessbot_warning_title">Dati DarknessBot — precisione limitata</string>
+    <string name="darknessbot_warning_body">DarknessBot ù distingue micca a corrente di fase da a corrente di batteria. S\'è a vostra rota espone a corrente di fase (Gotway/Begode in particulare), i calculi R_eq è R_batt saran fisicamente incorretti.\n\nAttivatelu solu per l\'esplorazione — ù l\'aduprate micca per diagnosticà u statu di salute reale di a batteria.</string>
+    <string name="darknessbot_warning_confirm">Attivate quantunque</string>
+    <string name="darknessbot_warning_cancel">Anullà</string>
+    <string name="import_archive_button">Impurtà un archiniu</string>
+    <string name="import_confirm_title">Impurtà un archiniu</string>
+    <string name="import_confirm_file">Schedariu: %1$s</string>
+    <string name="import_confirm_wheel_mac">MAC di a rota: %1$s</string>
+    <string name="import_confirm_file_count">Schedarii in l\'archiniu: %1$d</string>
+    <string name="import_confirm_no_manifest">St\'archiniu ù cuntene micca un manifestu validu. Ù hè statu creatu da EUC SoH.</string>
+    <string name="import_confirm_warning">Impurtate solu archinii creati da EUC SoH (formatu di nome di schedariu: WheelName_SoH_YYYYMMDD_HHMMSS.zip). L\'integrità di l\'archiniu serà verificata prima di l\'estrazione.</string>
+    <string name="import_confirm_extract">Estrae</string>
+    <string name="import_reading_manifest">Lettura di l\'archiniu…</string>
+    <string name="import_success_title">Impurtazione riesciuta</string>
+    <string name="import_success_body">Rota impurtata: %1$s</string>
+    <string name="import_error_title">Impurtazione fiascata</string>
+    <string name="import_error_manifest_missing">St\'archiniu ù cuntene micca un manifestu. Ù hè statu creatu da EUC SoH o l\'archiniu hè curruttu.</string>
+    <string name="import_error_hmac_invalid">A firma di l\'archiniu hè invalida. L\'archiniu pò esse statu mudificatu fora d\'EUC SoH.</string>
+    <string name="import_error_file_corrupted">Unu o più schedarii in l\'archiniu sò currutti. A somma di cuntrollu SHA-256 ù currisponde micca.</string>
+    <string name="import_error_unsupported_version">St\'archiniu hè statu scrittu da una versione più recente di l\'applicazione. Aghjurnate EUC SoH per apre lu.</string>
+    <string name="import_error_unexpected_entry">L\'archiniu cuntene un schedariu chì u so manifestu ù dichjara micca. Pò esse statu manumessu.</string>
+    <string name="unknown_wheel">roca scunusciuta</string>
+    <string name="info_s6_title">Cumu e metriche sò calculate</string>
+    <string name="info_s6_req_title">R_eq — indicatore di carica equivalente</string>
+    <string name="info_req_proxy_note">R_eq ù hè una resistenza chì pudereste misurà cù un multimetru. Hè deduttu da quantu a tensione di u pacchettu cala mentre a rota tira corrente, dunqu raggrupa e celle, i transistor di putenza, u cablaggio è i cunnettori in un numeru unicu — è si move ancu cù a temperatura, u statu di carica è quant\'è avete guidatu forte. L\'articulu nant\'à u quale sta applicazione si basa u chjama l\'Equivalent Load Proxy (ELP) per esattamente sta ragione. Trattitelu cum\'è un indice chì seguitate contr\'à a vostra propria storia, micca cum\'è una resistenza assoluta in ohmi.</string>
+    <string name="info_s6_req_body">Legge d\'Ohm: caduta di tensione = corrente × resistenza. Quand\'a rota tira corrente, a tensione di u pacchettu cala sottu à ciò ch\'ella saria à riposu. Più a caduta hè grande per a listessa corrente, più a resistenza hè alta.\n\nPer ogni viaghju, l\'applicazione sceglie i campioni à una velocità &gt; 20 km/h cù una corrente significativa:\n\nR_eq = (V_idle − V_misurata) / |I_batteria|\n\nV_idle hè a tensione di riposu lucale (ricostruita da mumenti brevi di corrente bassa durante u viaghju). R_eq_median hè a mediana di tutti i valori per campione di u viaghju.</string>
+    <string name="info_s6_vidle_title">V_idle — tensione lucale à vacante</string>
+    <string name="info_s6_vidle_body">A tensione di riposu di una batteria cambia mentre si scarica (effettu di statu di carica). Aduprà una tensione unica da l\' principiu di un viaghju introducebbe errori nant\'à sessioni longhe.\n\nL\'applicazione trova mumenti brevi induve a corrente hè vicina à zeru (|I| &lt; 3 A per almenu 5 s, nisuna variazione di tensione brusca) è interpuleghja una curva liscia per mezu di elli. Què dà una tensione di riposu lucale per ogni mumentu di u viaghju, seguendu u SoC naturalmente senza una misura SoC esplicita.</string>
+    <string name="info_s6_mosfet_title">R_mosfet è R_batt — spartisce a resistenza</string>
+    <string name="info_s6_mosfet_body">R_eq_median hè sempre calculatu. Hè poi nurmalizatu à 25°C via Arrhenius per dà reqMedian25C — què hè l\'indicatore di carica equivalente currettu di a temperatura di u circuitu sanu (celle + MOSFET + cablaggio).\n\nR_batt (a resistenza di a batteria isolata da u restu) hè calculata solu quand\'i parametri MOSFET sò cunfigurati:\nR_mosfet(T) = R_ds(on)_25°C × (1 + α × (T − 25)) + R_cablaggio\nR_batt = max(0, R_eq_median − R_mosfet(T_scheda))\nR_batt_median_25C = currezzione Arrhenius di R_batt\n\nSenza cunfigurazione MOSFET, R_batt è R_batt_median_25C ù sò mustrati. U codice ù assume micca R_eq ≈ R_batt — ù prova solu micca a spartizione.</string>
+    <string name="info_s6_arrhenius_title">Currezzione di a temperatura à 25°C</string>
+    <string name="info_s6_arrhenius_body">Una batteria fredda mostra una resistenza interna più alta chè una calda — ancu in perfetta salute. Per rende i viaghji cunfruntabili trà e stagioni, R_batt hè currettu à una temperatura di riferenza di 25°C.\n\nA currezzione usa l\'equazione d\'Arrhenius (un mudellu di chimica standard per sapè cumu i ritmi — è a resistenza — cambianu cù a temperatura):\n\nR_25°C = R_misurata / exp((Ea/R_gas) × (1/T_meas − 1/298,15))\n\nEa (energia d\'attivazione) hè per predefinitu 20 kJ/mol, tipicu per Li-ion. S\'è i vostri registri coprenu almenu 5°C di variazione di temperatura, l\'applicazione pò calibrà Ea automaticamente da a vostra propria storia di guida.</string>
+    <string name="info_s6_i2int_title">I_phase2_Int — dosa termica</string>
+    <string name="info_s6_i2int_body">Sta metrica integra u quadratu di a corrente di fase nant\'à a durata di u viaghju:\n\nI²_int = (∫ I_fase² dt) / T_viaghju\n\nL\'integrale hè calculata cù a regula di u trapeziu aduprendu i timestamp attuali quand\'elli sò dispunibuli, o un ripiegu di 0,1 s. Quadrà a corrente rende propurziunale à u riscaldamentu Joule — duplicà a corrente quadruplica u calore. Nurmalizà per a durata di u viaghju face chì un viaghju longu è calmu è un viaghju cortu è aggressivu sianu cunfruntabili per viaghju.\n\nA grafica mostra sia a dosa per viaghju (asse manca) sia una somma cumulativa da u viaghju 1 à N (asse destra, linea grigia tratteggiata).\n\nI_phase2_Int hè dispunibule solu quand\'u vostru registradore registra a corrente di fase (EUC World o WheelLog cù quella culumna attivata).</string>
+    <string name="info_expand_label">Dettagli tecnichi</string>
+    <string name="info_collapse_label">Ammuccià i dettagli</string>
+    <string name="info_s3_tech">R_pack_nominal = S × r_cell / P\n\nS = numeru di celle in serie (deduttu da a tensione massima di u pacchettu)\nP = numeru di stringhe di celle in parallelu (cunfigurabile, predefinitu 1)\nr_cell = resistenza interna DC tipica per una cella nova di a chimica rilevata\n\nU valore P pò esse definitu in a finestra di cunfigurazione MOSFET. Ù affetta micca u calculu di a resistenza — solu u multiplice di a soglia d\'alarma R_nominal.</string>
+    <string name="info_m3_tech">R_mosfet_hot = R_ds(on)_25°C × (1 + α × (T_scheda − 25)) + R_cablaggio\n\nR_ds(on)_25°C = resistenza di statu cunduttore da a scheda tecnica MOSFET (inserita in i parametri)\nα = coefficiente termicu lineare (predefinitu 0,007 /°C per MOSFET Si)\nR_cablaggio = stima di a resistenza di u cablaggio (cunfigurabile)\n\nPerchè R_ds(on)_25°C hè una custante fissa, R_mosfet_hot ù seguita micca l\'invecchiamentu di i transistor. A degradazione reale appare cum\'è R_eq_median chì cresce mentre R_mosfet_hot resta piatu.</string>
+    <string name="info_s6_mosfet_tech">R_eq_median hè sempre calculatu. Hè nurmalizatu à 25°C via Arrhenius per dà R_eq_median_25C.\n\nQuand\'i parametri MOSFET sò cunfigurati:\n  R_mosfet(T) = R_ds(on)_25°C × (1 + α × (T − 25)) + R_cablaggio\n  R_batt = max(0, R_eq_median − R_mosfet(T_scheda))\n  R_batt_median_25C = currezzione Arrhenius di R_batt\n\nSenza cunfigurazione MOSFET, R_batt è R_batt_median_25C ù sò calculati — u codice ù assume micca R_eq ≈ R_batt.</string>
+    <string name="info_s6_i2int_tech">I²_int = (∫ I_fase² dt) / T_viaghju\n\nL\'integrale hè calculata cù a regula di u trapeziu aduprendu i timestamp attuali quand\'elli sò dispunibuli, o un ripiegu di 0,1 s. Quadrà a corrente rende a metrica propurziunale à u riscaldamentu Joule (P = R·I²). Nurmalizà per a durata di u viaghju rende i viaghji longhi è calmi è i corti è aggressivi cunfruntabili per viaghju.\n\nA grafica mostra sia a dosa per viaghju (asse manca) sia una somma cumulativa da u viaghju 1 à N (asse destra, linea grigia tratteggiata).</string>
+    <string name="import_warn_title">Impurtà un archiniu EUC SoH</string>
+    <string name="import_warn_body">Solu l\'archinii esportati da EUC SoH ponu esse impurtati. L\'archiniu serà verificatu prima di l\'estrazione — ogni archiniu chì fiasca a verificazione serà rifiutatu.</string>
+    <string name="import_warn_filename_example">WheelName_SoH_YYYYMMDD_HHMMSS.zip</string>
+    <string name="import_warn_continue">Sceglie un archiniu</string>
+    <string name="import_extracting_title">Estrazione di l\'archiniu…</string>
+    <string name="onboarding_next">Dopu</string>
+    <string name="onboarding_prev">Precedente</string>
+    <string name="onboarding_finish">Finisce</string>
+    <string name="onboarding_skip">Saltà</string>
+    <string name="onboarding_welcome_title">Benvenutu in EUC SoH Analyzer</string>
+    <string name="onboarding_welcome_body">Sta applicazione analizeghja i vostri registri di guida EUC per seguità a salute di a batteria è di l\'elettronica di putenza cù u tempu.\nFemu un giru rapidu di e funziunalità principali.</string>
+    <string name="onboarding_scan_title">Scansione di i vostri registri</string>
+    <string name="onboarding_scan_body">Tucate Aghjurnà per circà schedarii di registru WheelLog, EUC World è DarknessBot nant\'à u vostru apparechju.\nE rote rilevate appareranu in a lista quì sottu.</string>
+    <string name="onboarding_info_title">Leghje a sezione d\'informazione</string>
+    <string name="onboarding_info_body">Leghjite a sezione d\'informazione per capisce cumu funziona l\'applicazione, è chè calcula in dettagliu.</string>
+    <string name="onboarding_darknessbot_title">Interruttore DarknessBot</string>
+    <string name="onboarding_darknessbot_body">Attivate stu interruttore per include i schedarii DarknessBot (.dbb) in l\'analisi.\nNota: i dati DarknessBot anu una precisione limitata per certe marche di rote.</string>
+    <string name="onboarding_import_title">Impurtà un archiniu EUC SoH</string>
+    <string name="onboarding_import_body">Sceglite un archiniu EUC SoH per impurtà dati nant\'à u vostru telefunu è include a storia di a rota in l\'analisi</string>
+    <string name="onboarding_analyze_title">Analizà una rota</string>
+    <string name="onboarding_analyze_body">Sceglite una rota da a lista, poi tucate u buttone Analizà per cumincià l\'analisi SoH. I risultati appareranu una volta chì l\'elaborazione hè compia.</string>
+    <string name="onboarding_export_title">Esportà i vostri risultati</string>
+    <string name="onboarding_export_body">Dopu l\'analisi, pudete esportà i risultati cum\'è PDF, CSV o un archiniu ZIP cumpletu da a schermata di risultati.</string>
+    <string name="onboarding_results_welcome_title">Panoramica di i risultati</string>
+    <string name="onboarding_results_welcome_body">Sta schermata mostra e metriche SoH per a rota selezionata.\nPudete vede i dati dettagliati, e grafiche è esportà rapporti.</string>
+    <string name="onboarding_results_files_title">Dettagli di i schedarii</string>
+    <string name="onboarding_results_files_body">Tucate u buttone di i schedarii per vede i schedarii di registru chì sò usati / rifiutati per l\'analisi.</string>
+    <string name="onboarding_results_charts_title">Grafiche</string>
+    <string name="onboarding_results_charts_body">Tucate u buttone Grafiche per vede e grafiche Gaussiana, Tendenza, CUSUM è Inflexione per e metriche di a vostra rota.</string>
+    <string name="onboarding_results_export_pdf_title">Esportà PDF</string>
+    <string name="onboarding_results_export_pdf_body">Tucate l\'icona PDF per esportà un PDF chì cuntene i risultati di l\'analisi in dettagliu, cumpresi i dati è tutte l\'imaghjini di e grafiche.</string>
+    <string name="onboarding_results_export_csv_title">Esportà CSV</string>
+    <string name="onboarding_results_export_csv_body">Tucate l\'icona CSV per esportà un CSV cù u riassuntu di l\'analisi.</string>
+    <string name="onboarding_results_export_archive_title">Esportà l\'archiniu</string>
+    <string name="onboarding_results_export_archive_body">Tucate l\'icona di l\'archiniu per esportà un ZIP chì cuntene u rapportu PDF, i dati CSV è tutte l\'imaghjini di e grafiche.</string>
+    <string name="onboarding_results_export_share_title">Sparte i risultati</string>
+    <string name="onboarding_results_export_share_body">Una volta chì avete generatu un schedariu (csv, pdf o zip), pudete spartelu cù u buttone di spartera. U buttone di spartera sparte solu l\'ultimu schedariu generatu</string>
+    <string name="onboarding_help_cd">Mustrà a guida d\'inizializazione</string>
 </resources>
